@@ -1,1 +1,0 @@
-[keyboard shortcuts](module_viewer_keyboard_shortcuts)
