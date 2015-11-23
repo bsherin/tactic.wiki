@@ -1,5 +1,5 @@
 Using Tactic
-* [Module Viewer]
+* [Module Viewer](Module Viewer)
 
 Creating Tiles
 * [Tile Structure](Tile Structure)
