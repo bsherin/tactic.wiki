@@ -1,0 +1,80 @@
+There are two parts to the tile API.
+
+(1) The structure/basic architecture of tiles and how they are integrated into the system.
+(2) The commands available to programmers that can be used within the structure of the tile.
+
+In this issue, I'll just discuss (1). In a separate issue I'll discuss (2)
+
+Every user tile is a subclass of TileBase, which is itself a subclass of threading.Thread. Each tile has a queue to which events are added by the system. It periodically checks this queue to for events to handle.
+
+The simplest user tile subclasses TileBase and includes a method named render_content. This method will be called by the system whenever the tile receives a RefreshTile event from the system.
+
+       @user_tile
+       class MyTile(Tilebase):
+
+           def render_content(self):
+                  # user code here
+               return new_html
+
+The method render_template should return html that will be displayed in the body of the tile. The decorator @user_tile informs the system that the following class is a tile that should be displayed in the menu of user tiles available for the user.
+
+A more elaborate tile might look like this:
+
+    @user_tile
+    class MyTile(TileBase):
+
+        @property
+        def options(self):
+            return  [
+            {"name": "number_to_show", "type": "text"," placeholder": self.to_show},
+            {"name": "text_source", "type": "column_select", "placeholder": self.text_source},
+            {"name": "my_list", "type": "custom_list", "placeholder": self.my_list, "special_list": mylist}
+        ]
+
+        def render_content(self):
+            # user code here
+            return new_html
+
+The new ingredient here is options. Each tile can include a property named options that defines what fields will be displayed on the back of the tile. This property should be a list of dicts. Each dict should have three keys: name, type, and placeholder. name informs the name of the field, type is the type, and placeholder is the initial value. At present there are 6 types:
+
+* *text*. A single line text field.
+* *int*. An integer.
+* *textarea*. A multi-line text field.
+* *column_select*. Displays a popup list with the names of the columns in the table.
+* *document_select*. Displays a popup list with the names of the documents in the collection.
+* *tokenizer_select*. Displays a popup list of available tokenizers.
+* *list_select*. Displays a popup list of the users lists.
+* *palette_select*. Displays a popup list of available matplotlib color palettes. These can be used in tandem with with ColorMapper.
+* *pipe_select*. Displays a popup list of available variables exported by other tiles.
+* *custom_list*. Displays a popup list of special list. Requires an extra attribute in option dict named "special_list."
+* *weight_function_select*. Displays a popup list of available weight functions.
+* *boolean*. Displays a checkbox.
+
+By default, when the user clicks “submit” on the back of the tile, the values in each of the fields will be stored in variables in the tile. For example, if a user has an option field named “participant,” then the value entered there by the user will be stored in self.participant in the tile (when the user clicks submit).   More on this below.
+
+I suspect that a large fraction of user tiles will look like the second example above. But there are more elaborate possibilities. The full list of events handled by tiles follow. When each of these events is received, a method within the tile is called. Each of these is handled, in some manner, by TileBase (although sometimes it does nothing). But they can also be handled by a user tile to introduce custom behavior.
+
+* *RefreshTile*. When a tile receives this event, it calls render_content(). This does nothing by default.
+* *UpdateOptions*. This event is generated when the user clicks submit on the back of the tile. When a tile receives this event, it calls update\_options(form\_data), with form_data being a dictionary containing the data in the fields. The version of update_options in TileBase takes these values and assigns them to attributes of the tile. In the case of list_select, tokenizer_select, pip_select, and weight_function_select, the name of the relevant resource attribute will contain the name of the resource as a string. One of the functions must be used to access the string associated with the resource. In the case of the int option, update_options converts this to an int.
+* *TileButtonClick*. This event is generated when the user clicks a button within the body of a tile (i.e., one that was placed there by a call to render_content). When this event is generated, TileBase calls handle\_button\_click(value, doc\_name, active\_row\_index), where value is the button value. By default, this does nothing.
+* *CellChange*. This event is generated when the user changes the content of a cell in the table. When it receives this event, it calls handle\_cell\_change(column\_header, row\_index, old\_content, new\_content, doc\_name). column\_header is the name of the column; row\_index is the row number; old\_content is the text that was previously in the cell; new\_content is the new text in the cell.
+* *TextSelect*. This event is generated when the user highlights text in a cell. TileBase calls handle\_text\_select(selected\_text, doc\_name, active\_row\_index). By default this does nothing.
+* *PipeUpdate*. This event is generated when a pipe property (a tile’s exported property value) is updated. It calls handle\_pipe\_update(pipe\_name).
+* *TileWordClick*. This event is generated when the user clicks on a word anywhere on the front of a tile. (I think the text has to be on an element of class .word-clickable.) This calls handle\_tile\_word\_click(clicked\_word, doc\_name, active\_row\_index). By default this searches the visible table for any appearances of click\_word and highlights them.
+* *TileRowClick*. Generated when user clicks a table cell on a tile that is of class .row-clickable. This calls handle\_tile\_row\_click(clicked\_row, doc\_name, active\_row\_index). clicked_row has a list of text of the cells in the row.
+* *TileCellClick*. Generated when user clicks a table cell on a tile that is of class .cell-clickable. This calls handle\_tile\_cell\_click(clicked\_text, doc\_name, active\_row\_index). clicked_text is the text content of the cell.
+* *TileSizeChange*. This event is generated when the user changes the size of the tile. By default, when this this event is generated, self.width and self.height are changed to the new values. Then handle\_size\_change() is called.
+
+In addition, there are some events that I think it is unlikely that the user will want to mess with
+    
+* *ShowFront*. By default this shows the tile’s front by calling this.show\_front().
+* *StartSpinner, StopSpinner*. By default, these start and stop the tile spinners (the animations showing that the tile is busy working on something). To do this, TileBase calls self.start\_spinner() and self.stop\_spinner()
+* *RefreshTileFromSave*. By default, this tells the tile to use the html in self.current\_html for the front side of the tile.
+* *RebuildTileForms*. This tells the tile to rebuild the html for the back side of the tile.
+
+Finally, truly advanced users might want to mess with a tile’s handle\_event method. Every time that the tile detects an event it calls handle\_event(event\_name, data), where event\_name is the name of the event, and data is a dictionary containing any associated data. A user tile can have its own handle\_event method. If so, in most cases the thing to do will be to pass events on to TileBase.
+
+    def handle_event(self, event_name, data=None):
+        if event_name == "TextSelect":
+            self.selected_text = data["selected_text"]
+        TileBase.handle_event(self, event_name, data)
