@@ -1,4 +1,4 @@
-Welcome to the tactic wiki!
+Welcome to the TacticText wiki!
 
 Documentation
 
