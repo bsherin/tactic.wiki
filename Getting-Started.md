@@ -1,4 +1,4 @@
-## Creating your first collection
+### Creating your first collection
 
 After you log in, you should be taken automatically to the resource management page. To get started using tactic, you need to load in some data. 
 
