@@ -4,5 +4,5 @@ Documentation
 
 * [Tile Structure](Tile Structure)
 * [Tile Commands] (Tile Commands)
-* [Module Viewer Instructions](module_viewer_instructions)
+* [Module Viewer](Module Viewer)
 * [Matplotlib Figures](Matplotlib Figures)
