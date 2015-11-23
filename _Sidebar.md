@@ -4,4 +4,5 @@ Using Tactic
 Creating Tiles
 * [Tile Structure](Tile Structure)
 * [Tile Commands](Tile Commands)
+* [Matplotlib Figures](Matplotlib Figures)
 
