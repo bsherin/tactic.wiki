@@ -6,3 +6,6 @@ The top left resource module is for managing your collections. Click "browse" to
 
 Next click "Add File" to upload the files you just selected. You'll be prompted for a name for your new collection. After you hit return, the name of your new collection should appear in the list below.
 
+### Working with your collection
+
+To view your collection, select it in the list and click the blue "Load" button. A new web browser tab should open and you should see a table with your data.
