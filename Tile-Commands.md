@@ -115,7 +115,7 @@ Sets the cells in the row using corresponding entries in the row\_dictionary. Th
 Sets the entire column in a document using the list. Note that, by default, no CellChange events are generated.
 
 ------------------
-
+<a name="Filtering"></a>
 ## Filtering and iteration
 
     TileBase.get_matching_rows(filter_function, document_name)
