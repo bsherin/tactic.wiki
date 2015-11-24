@@ -186,6 +186,7 @@ Returns the text currently highlighted by the user
 
 ------------------
 
+    TileBase.dm(message_string)
     TileBase.display_message(message_string)
 
 Displays a status message somewhere on the screen. The idea is that this will be useful for debuggin tiles.
