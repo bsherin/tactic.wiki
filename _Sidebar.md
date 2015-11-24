@@ -5,5 +5,10 @@
 Creating Tiles
 * [Tile Structure](Tile Structure)
 * [Tile Commands](Tile Commands)
-    * [Basic Data Access](Tile-Commands#basic-data-access-and-setting) 
+    * [Refreshing](Tile-Commands#refreshing-a-tile)
+    * [Basic Data Access](Tile-Commands#basic-data-access-and-setting)
+    * [Filtering and Iteration](Tile-Commands#filtering-and-iteration)
+    * [Plots](Tile-Commands#plots)
+    * [Other](Tile-Commands#other)
+
 * [Matplotlib Figures](Matplotlib Figures)
