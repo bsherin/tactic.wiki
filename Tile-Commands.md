@@ -2,7 +2,6 @@ This is the second part of the Tile API. These are the commands that we want to 
 
 Note that all of these need to be accessed from within a tile using self.function(). The reason is that each tile has information about which table it is attached to. Keep in mind that a user might have multiple windows open and that there may be many users using the server at once.
 [filtering](#filtering-and-iteration)
-[filtering](##filtering-and-iteration)
 
 ## Refreshing a Tile
 
