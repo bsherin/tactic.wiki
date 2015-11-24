@@ -5,6 +5,7 @@ Note that all of these need to be accessed from within a tile using self.functio
 Contents
 * [Refreshing a Tile](#refreshing-a-tile)
 * [Filtering and Iteration](#filtering-and-iteration)
+* [basic data access](Tile-Commands#basic-data-access-and-setting)
 
 ## Refreshing a Tile
 
