@@ -5,6 +5,5 @@ Using Tactic
 Creating Tiles
 * [Tile Structure](Tile Structure)
 * [Tile Commands](Tile Commands)
-
-** [Filtering and Iteration](#filtering-and-iteration) 
+** [Basic Data Access](Tile-Commands#basic-data-access-and-setting) 
 * [Matplotlib Figures](Matplotlib Figures)
