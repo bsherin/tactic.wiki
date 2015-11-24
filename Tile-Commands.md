@@ -1,10 +1,9 @@
 This is the second part of the Tile API. These are the commands that we want to make available to programmers of new tiles. There's still a lot to figure out here.
 
-[Go to filtering](#Filtering)
-
 Note that all of these need to be accessed from within a tile using self.function(). The reason is that each tile has information about which table it is attached to. Keep in mind that a user might have multiple windows open and that there may be many users using the server at once.
 
-## Refreshing a tile
+<a name="Refreshing a Tile"></a>
+## Refreshing a Tile
 
     TileBase.start_spinner()
     TileBase.stop_spinner()
@@ -117,7 +116,7 @@ Sets the cells in the row using corresponding entries in the row\_dictionary. Th
 Sets the entire column in a document using the list. Note that, by default, no CellChange events are generated.
 
 ------------------
-<a name="Filtering"></a>
+<a name="filtering-and-iteration"></a>
 ## Filtering and iteration
 
     TileBase.get_matching_rows(filter_function, document_name)
