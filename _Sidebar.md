@@ -1,4 +1,4 @@
-* Using Tactic
+Using Tactic
 * [Getting Started](Getting Started)
 * [Module Viewer](Module Viewer)
 
