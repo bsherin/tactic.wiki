@@ -189,7 +189,14 @@ Makes a simple line plot.
 ```python
     ArrayHeatmap(data_array, palette_name, **kwargs)
 ```
-Available keyword args are: title, value_range, xticks, xlabels, yticks, ylabels.
+Available keyword args are: title, value_range, xticks, xlabels, yticks, labels.
+
+```python
+    self.create_figure_html(MplFigureInstance)
+```
+Given a MplFigure instance this generates html that can be included in a tile to display the figure.
+
+-------------------
 
 ## Other
 
@@ -217,12 +224,7 @@ Displays a status message somewhere on the screen. The idea is that this will be
 When a tile includes a list, tokenizer, pipe, or weight_function as one of the options that appears on the back of a tile, then update_options places the name of the relevant resource in the attribute made available to the tile. These commands make return the object associated with the name.
 
 ------------------
-```python
-    self.create_figure_html(MplFigureInstance)
-```
-Given a MplFigure instance this generates html that can be included in a tile to display the figure.
 
--------------------
 ```python
     self.build_html_table_from_data_list(data_list, title=None, row_clickable=False):
 ```
