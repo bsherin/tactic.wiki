@@ -11,8 +11,8 @@ Contents
 
 ## Refreshing a Tile
 
-    TileBase.start_spinner()
-    TileBase.stop_spinner()
+    self.start_spinner()
+    self.stop_spinner()
 
 These start and stop the spinning animation on the tile.
 
