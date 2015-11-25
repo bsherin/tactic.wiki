@@ -65,22 +65,28 @@ I suspect that a large fraction of user tiles will look like the second example 
 * *TileButtonClick*. This event is generated when the user clicks a button within the body of a tile (i.e., one that was placed there by a call to render_content). When this event is generated, TileBase calls `handle_button_click(value, doc_name, active_row_index)`, where value is the button value. By default, this does nothing.
 * *CellChange*. This event is generated when the user changes the content of a cell in the table. When it receives this event, it calls `handle_cell_change(column_header, row_index, old_content, new_content, doc_name)`. column\_header is the name of the column; row\_index is the row number; old\_content is the text that was previously in the cell; new\_content is the new text in the cell.
 * *TextSelect*. This event is generated when the user highlights text in a cell. TileBase calls `handle_text_select(selected_text, doc_name, active_row_index)`. By default this does nothing.
-* *PipeUpdate*. This event is generated when a pipe property (a tile’s exported property value) is updated. It calls handle\_pipe\_update(pipe\_name).
-* *TileWordClick*. This event is generated when the user clicks on a word anywhere on the front of a tile. (I think the text has to be on an element of class .word-clickable.) This calls handle\_tile\_word\_click(clicked\_word, doc\_name, active\_row\_index). By default this searches the visible table for any appearances of click\_word and highlights them.
-* *TileRowClick*. Generated when user clicks a table cell on a tile that is of class .row-clickable. This calls handle\_tile\_row\_click(clicked\_row, doc\_name, active\_row\_index). clicked_row has a list of text of the cells in the row.
-* *TileCellClick*. Generated when user clicks a table cell on a tile that is of class .cell-clickable. This calls handle\_tile\_cell\_click(clicked\_text, doc\_name, active\_row\_index). clicked_text is the text content of the cell.
-* *TileSizeChange*. This event is generated when the user changes the size of the tile. By default, when this this event is generated, self.width and self.height are changed to the new values. Then handle\_size\_change() is called.
+* *PipeUpdate*. This event is generated when a pipe property (a tile’s exported property value) is updated. It calls `handle_pipe_update(pipe_name)`. (I think this might not be implemented yet.)
+* *TileWordClick*. This event is generated when the user clicks on a word anywhere on the front of a tile. (I think the text has to be on an element of class .word-clickable.) This calls `handle_tile_word_click(clicked_word, doc_name, active_row_index)`. By default this searches the visible table for any appearances of click\_word and highlights them.
+* *TileRowClick*. Generated when user clicks a table cell on a tile that is of class .row-clickable. This calls `handle_tile_row_click(clicked_row, doc_name, active_row_index)`. clicked_row has a list of text of the cells in the row.
+* *TileCellClick*. Generated when user clicks a table cell on a tile that is of class .cell-clickable. This calls `handle_tile_cell_click(clicked_text, doc_name, active_row_index)`. clicked_text is the text content of the cell.
+* *TileSizeChange*. This event is generated when the user changes the size of the tile. By default, when this this event is generated, self.width and self.height are changed to the new values. Then `handle_size_change()` is called.
 
 In addition, there are some events that I think it is unlikely that the user will want to mess with
     
-* *ShowFront*. By default this shows the tile’s front by calling this.show\_front().
-* *StartSpinner, StopSpinner*. By default, these start and stop the tile spinners (the animations showing that the tile is busy working on something). To do this, TileBase calls self.start\_spinner() and self.stop\_spinner()
-* *RefreshTileFromSave*. By default, this tells the tile to use the html in self.current\_html for the front side of the tile.
+* *ShowFront*. By default this shows the tile’s front by calling `this.show_front()`.
+* *StartSpinner, StopSpinner*. By default, these start and stop the tile spinners (the animations showing that the tile is busy working on something). To do this, TileBase calls `self.start_spinner()` and `self.stop_spinner()`
+* *RefreshTileFromSave*. By default, this tells the tile to use the html in `self.current_html` for the front side of the tile.
 * *RebuildTileForms*. This tells the tile to rebuild the html for the back side of the tile.
 
-Finally, truly advanced users might want to mess with a tile’s handle\_event method. Every time that the tile detects an event it calls handle\_event(event\_name, data), where event\_name is the name of the event, and data is a dictionary containing any associated data. A user tile can have its own handle\_event method. If so, in most cases the thing to do will be to pass events on to TileBase.
+## Working directly with events
+Truly advanced users might want to mess with a tile’s handle_event method. Every time that the tile receives an event it calls `handle_event(event_name, data)`, where event_name is the name of the event, and data is a dictionary containing any associated data. A user tile can have its own handle_event method. If so, in most cases the thing to do will be to pass events on to TileBase, like so:
 
+```python
     def handle_event(self, event_name, data=None):
         if event_name == "TextSelect":
             self.selected_text = data["selected_text"]
         TileBase.handle_event(self, event_name, data)
+```
+You can also, if you choose, post events directly to a tiles events queue:
+
+
