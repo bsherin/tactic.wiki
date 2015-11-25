@@ -74,97 +74,101 @@ Returns a list containing the column names of the specified document.
 
 ------------------
 
-    TileBase.get_number_rows(document_name)
-
+```python
+    self.get_number_rows(document_name)
+```
 Returns the number of rows in the specified document.
 
 ------------------
 
-    TileBase.get_row(document_name, row_id)
-
+```python
+    self.get_row(document_name, row_id)
+```
 Returns the specified row as a dict. The keys are the column headers.
 
 ------------------
-
-    TileBase.get_cell(document_name, row_id, column_name)
-    
+```python
+    self.get_cell(document_name, row_id, column_name)
+```    
 Returns the text in the specified cell. **row_id** should be the same as the value in \_\_id\_\_. Right now we are also assuming that is the same as the row number in the table.
 
 ------------------
-
-    TileBase.get_column_data(column_name, document_name)
-    
+```python
+    self.get_column_data(column_name, document_name)
+```    
 Get all contents of a column as a list. If document_name is not provided or is None then the content of the column from all documents is returned as one long list.
 
 ------------------
-    TileBase.get_column_data_dict(column_name)
-
+```python
+    self.get_column_data_dict(column_name)
+```
 Returns a dictionary. The keys of the dictionary are the document names. Each value is a list corresponding to the values in column_name for the document.
 
 ------------------
-
-    TileBase.set_cell(document_name, row_id, column_name, text, cellchange=True)
-    
+```python
+    self.set_cell(document_name, row_id, column_name, text, cellchange=True)
+```    
 Sets the text in the specified cell. By default generates a CellChange event.
 
 **row_id** should be the same as the value in \_\_id\_\_. Right now we are also assuming that is the same as the row number in the table.
 
 ------------------
-
-    TileBase.set_cell_background(document_name, row_id, column_name, color)
-    
+```python
+    self.set_cell_background(document_name, row_id, column_name, color)
+```    
 Sets the the background color of the specified cell to the given color. The color is used in an expression of the form: $(el).css("background-color", color). So color has to be something that can appear in that expression. ColorMapper.color_from_val() generates the right sort of thing.
 
 **row_id** should be the same as the value in \_\_id\_\_. Right now we are also assuming that is the same as the row number in the table.
 
 
 ------------------
-
-    TileBase.set_row(document_name, row_id, row_dictionary, cellchange=True)
-    
+```python
+    self.set_row(document_name, row_id, row_dictionary, cellchange=True)
+```    
 Sets the cells in the row using corresponding entries in the row\_dictionary. The row\_dictionary should have keys that correspond to column names. If some column names don't appear in the dictionary then nothing is done to those columns. By default, generates a CellChange event for each change.
 
 ------------------
-
-    TileBase.set_column_data(document_name, column_name, data_list, cellchange=False)
-    
+```python
+    self.set_column_data(document_name, column_name, data_list, cellchange=False)
+```    
 Sets the entire column in a document using the list. Note that, by default, no CellChange events are generated.
 
 ------------------
 ## filtering-and-iteration
 
-    TileBase.get_matching_rows(filter_function, document_name)
-
+```python
+    self.get_matching_rows(filter_function, document_name)
+```
 Returns a list of the matching rows. filter\_function should take a dict (corresponding to a row) as an argument, and should output a boolean. If document_name is missing or None then this will look across all documents in the collection.
 
 ------------------
-
-    TileBase.display_matching_rows(filter_function, document_name)
-    
+```python
+    self.display_matching_rows(filter_function, document_name)
+```    
 Will cause the table to only display rows matching the filter_function. If document_name is missing or None then this will apply to all documents in the collection.
 
 ------------------
-
-    TileBase.clear_table_highlighting()
- 
+```python
+    self.clear_table_highlighting()
+``` 
 Clears a main table highlighting.
 
 ------------------
-
-    TileBase.highlight_matching_text(text)
- 
+```python
+    self.highlight_matching_text(text)
+``` 
 Highlights matching text in the main table.
 
 ------------------
-
-    TileBase.display_all_rows()
-  
+```python
+    self.display_all_rows()
+```  
 Will cause the table to display all rows.
 
 ------------------
-
-    TileBase.apply_to_rows(func, document_name)
- 
+```python
+    self.apply_to_rows(func, document_name)
+``` 
 Applies the specified func to each row. func should expect a dict corresponding to the row as an input and it should return a dict corresponding to the modified row as output. If document_name is missing or None then this will apply to all documents in the collection.
 
 ------------------
@@ -173,59 +177,62 @@ Applies the specified func to each row. func should expect a dict corresponding 
 
 ------------------
 
-Matplotlib figure are subclasses of MplFigure. See the documentation on MplFigure classes. MplFigure has a single method available: convert_figure_to_image().
+Matplotlib figures are subclasses of MplFigure. See the documentation on MplFigure classes. MplFigure has a single method available: convert_figure_to_image().
 
 MplFigure subclasses that are available now are:
 
+```python
     GraphList(value_list, xlabels=None)
-
+```
 Makes a simple line plot.
 
+```python
     ArrayHeatmap(data_array, palette_name, **kwargs)
-
+```
 Available keyword args are: title, value_range, xticks, xlabels, yticks, ylabels.
 
 ## Other
 
 ------------------
 
-    TileBase.get_selected_text()
-    
+```python
+    self.get_selected_text()
+```    
 Returns the text currently highlighted by the user
 
 ------------------
-
-    TileBase.dm(message_string)
-    TileBase.display_message(message_string)
-
+```python
+    self.dm(message_string)
+    self.display_message(message_string)
+```
 Displays a status message somewhere on the screen. The idea is that this will be useful for debuggin tiles.
 
 ------------------
-
-    TileBase.get_user_list(list_name)
-    TileBase.get_tokenizer(tokenizer_name)
-    TileBase.get_pipe_value(pipe_name)
-    TileBase.get_weight_function(weight_function_name)
-
+```python
+    self.get_user_list(list_name)
+    self.get_tokenizer(tokenizer_name)
+    self.get_pipe_value(pipe_name)
+    self.get_weight_function(weight_function_name)
+```
 When a tile includes a list, tokenizer, pipe, or weight_function as one of the options that appears on the back of a tile, then update_options places the name of the relevant resource in the attribute made available to the tile. These commands make return the object associated with the name.
 
 ------------------
-
-    TileBase.create_figure_html(MplFigureInstance)
-
+```python
+    self.create_figure_html(MplFigureInstance)
+```
 Given a MplFigure instance this generates html that can be included in a tile to display the figure.
 
 -------------------
-
-    TileBase.build_html_table_from_data_list(data_list, title=None, row_clickable=False):
-
+```python
+    self.build_html_table_from_data_list(data_list, title=None, row_clickable=False):
+```
 Returns html for a table given data in the form of a list of lists. The first row is treated as the heading row. A title can optionally be given. If row_clickable is True then if the user clicks a row in the table then a TileRowClick event will be generated for the tile and handle_tile_row_click will be called by default. Otherwise, when a user clicks in a cell a TileCellClick event is generated and handle_tile_cell_click will be called by default.
 
 -------------------
-
+```python
     ColorMapper(bottom_val, top_val, color_palette_name)
     ColorMapper.color_from_val(val)
-
+```
 ColorMapper is a class for creating mappings between values and colors. ColorMapper() creates the class instance. bottom_val and top_val specify the value range. color_palette_name is the name of the matplotlib color_palette. These can be selected by the user using the palette_select option type.
 
 -------------------
