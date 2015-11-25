@@ -56,6 +56,8 @@ The new ingredient here is options. Each tile can include a property named optio
 
 By default, when the user clicks “submit” on the back of the tile, the values in each of the fields will be stored in variables in the tile. For example, if a user has an option field named “participant,” then the value entered there by the user will be stored in self.participant in the tile (when the user clicks submit).   More on this below.
 
+
+## Events and default handlers
 I suspect that a large fraction of user tiles will look like the second example above. But there are more elaborate possibilities. The full list of events handled by tiles follow. When each of these events is received, a method within the tile is called. Each of these is handled, in some manner, by TileBase (although sometimes it does nothing). But they can also be handled by a user tile to introduce custom behavior.
 
 * *RefreshTile*. When a tile receives this event, it calls render_content(). This does nothing by default.
