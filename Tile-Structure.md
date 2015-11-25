@@ -37,6 +37,8 @@ A more elaborate tile might look like this:
             # user code here
             return new_html
 ```
+
+## Options
 The new ingredient here is options. Each tile can include a property named options that defines what fields will be displayed on the back of the tile. This property should be a list of dicts. Each dict should have three keys: name, type, and placeholder. name informs the name of the field, type is the type, and placeholder is the initial value. At present there are 6 types:
 
 * *text*. A single line text field.
