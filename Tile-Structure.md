@@ -9,12 +9,13 @@ Every user tile is a subclass of TileBase, which is itself a subclass of threadi
 
 The simplest user tile subclasses TileBase and includes a method named render_content. This method will be called by the system whenever the tile receives a RefreshTile event from the system.
 
-       @user_tile
-       class MyTile(Tilebase):
-
-           def render_content(self):
-                  # user code here
-               return new_html
+``` python
+    @user_tile
+    class MyTile(Tilebase):
+        def render_content(self):
+            # user code here
+            return new_html
+```
 
 The method render_template should return html that will be displayed in the body of the tile. The decorator @user_tile informs the system that the following class is a tile that should be displayed in the menu of user tiles available for the user.
 
