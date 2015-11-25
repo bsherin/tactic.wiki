@@ -175,8 +175,6 @@ Applies the specified func to each row. func should expect a dict corresponding 
 
 ## Plots
 
-------------------
-
 Matplotlib figures are subclasses of MplFigure. See the documentation on MplFigure classes. MplFigure has a single method available: convert_figure_to_image().
 
 MplFigure subclasses that are available now are:
@@ -186,10 +184,14 @@ MplFigure subclasses that are available now are:
 ```
 Makes a simple line plot.
 
+***
+
 ```python
     ArrayHeatmap(data_array, palette_name, **kwargs)
 ```
 Available keyword args are: title, value_range, xticks, xlabels, yticks, labels.
+
+***
 
 ```python
     self.create_figure_html(MplFigureInstance)
