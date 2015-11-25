@@ -9,7 +9,6 @@ Contents
 * [Plots](Tile-Commands#plots)
 * [Other](Tile-Commands#other)
 
-== Section test ==
 ## Refreshing a Tile
 
 ```python
@@ -20,13 +19,17 @@ These start and stop the spinning animation on the tile.
 
 ------------------
 
-    TileBase.refresh_tile_now(new_html=None)
+```python
+    self.refresh_tile_now(new_html=None)
+```
 
 Updates the front of the tile using the passed html. If new_html is None then render_content is called to generate the html to be displayed.
 
 -------------------
 
-    TileBase.spin_and_refresh()
+```python
+    self.spin_and_refresh()
+```
 
 Starts the spinner, refreshes the tile, then stops the spinner.
 
