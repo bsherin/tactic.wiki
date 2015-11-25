@@ -17,7 +17,7 @@ Contents
 ```
 These start and stop the spinning animation on the tile.
 
-------------------
+***
 
 ```python
     self.refresh_tile_now(new_html=None)
