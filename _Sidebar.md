@@ -6,6 +6,7 @@ Creating Tiles
 * [Tile Structure](Tile Structure)
     * [Tile Options](Tile-Structure#options)
     * [Events and handlers](Tile-Structure#events-and-default-handlers)
+    * [Working directly with events](Tile-Structure#working-directly-with-events)
 * [Tile Commands](Tile Commands)
     * [Refreshing](Tile-Commands#refreshing-a-tile)
     * [Basic Data Access](Tile-Commands#basic-data-access-and-setting)
