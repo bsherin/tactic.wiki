@@ -10,5 +10,6 @@ Creating Tiles
     * [Filtering and Iteration](Tile-Commands#filtering-and-iteration)
     * [Plots](Tile-Commands#plots)
     * [Other](Tile-Commands#other)
+    * [Imported libraries] (Tile-Commands#imported-libraries)
 
 * [Matplotlib Figures](Matplotlib Figures)
