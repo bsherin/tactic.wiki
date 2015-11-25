@@ -9,6 +9,7 @@ Contents
 * [Plots](Tile-Commands#plots)
 * [Other](Tile-Commands#other)
 
+== Section test ==
 ## Refreshing a Tile
 
 ```python
