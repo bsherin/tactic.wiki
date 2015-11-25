@@ -11,9 +11,10 @@ Contents
 
 ## Refreshing a Tile
 
+```python
     self.start_spinner()
     self.stop_spinner()
-
+```
 These start and stop the spinning animation on the tile.
 
 ------------------
