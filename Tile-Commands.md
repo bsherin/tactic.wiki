@@ -61,14 +61,15 @@ Returns all of the data in the document represented as a dictionary. The keys of
 
 ------------------
 
-     TileBase.get_document_data_as_list(document_name)
-
+```python
+   self.get_document_data_as_list(document_name)
+```
 Returns all of the data in the document represented as a list, where each item corresponds to a row.
 
 ------------------
-
-    TileBase.get_column_names(document_name)
-
+```python
+   self.get_column_names(document_name)
+```
 Returns a list containing the column names of the specified document.
 
 ------------------
