@@ -39,21 +39,24 @@ Starts the spinner, refreshes the tile, then stops the spinner.
 
 ------------------
 
-    TileBase.get_document_names()
+```python
+    self.get_document_names()
+```
 
 Returns a list of all document names in the current collection.
 
 ------------------
 
-
-    TileBase.get_current_document_name()
-
+```python
+    self.get_current_document_name()
+```
 Returns the name of the current document.
 
 ------------------
 
-     TileBase.get_document_data(document_name)
-
+```python
+   self.get_document_data(document_name)
+```
 Returns all of the data in the document represented as a dictionary. The keys of the dictionary are the values of the \_\_id\_\_ field for each row, represented as integers.
 
 ------------------
