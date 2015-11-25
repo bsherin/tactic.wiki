@@ -89,4 +89,6 @@ Truly advanced users might want to mess with a tile’s handle_event method. Eve
 ```
 You can also, if you choose, post events directly to a tiles events queue:
 
-
+```python
+  self.post_event(event_name, data=None)
+```
