@@ -241,20 +241,9 @@ ColorMapper is a class for creating mappings between values and colors. ColorMap
 
 -------------------
 
-## Other parts of the namespace
+## Imported libraries that are available to tiles
 
-Currently nltk, numpy, and matplotlib are in the namespace and available to tiles. I think ultimately we will want a lot more. We are going to need to think what sorts of analysis and visualization libraries we want to make available to tiles. Right now there are a few of my own modules loaded. But this needs to be thought about.
+* nltk
+* numpy
+* matplotlib
 
-We're also going to want some unique capabilities, such as the ability to highlight text in the table in different colors. This might require some special colormap facilities.
-
-## Still more questions
-
-We're probably going to want to make it easy for the user to tokenize all text in a column, to apply a stop_list. More generally, we'll want some good classes for managing vocabularies. Right now my standard Vocabulary class is there. We might want to use that. Alternatively we might decide that nltk's frequency distribution tools are all that is needed.
-
-Another big question: Do we want a tile to be able to create an entirely new document? Seems like there's no reason not to allow this. This would be one way that a tile could re-chunkify the data.
-
-We might also want to facility re-chunkifying in other ways.
-
-Special functions for managing timecodes.
-
-Right now the system treats every cell as if it just contains text. It's up to the tile programmer to treat cells differently. Do we want to make it possible to attach types to columns?
