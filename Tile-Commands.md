@@ -1,6 +1,6 @@
 This is the second part of the Tile API. These are the commands that we want to make available to programmers of new tiles. 
 
-Note that all of these need to be accessed from within a tile using self.function(). The reason is that each tile has information about which table it is attached to. Keep in mind that a user might have multiple windows open and that there may be many users using the server at once.
+Note that all of these need to be accessed from within a tile using self.function(). The reason is that each tile (each instance of `TileBase`) that is created contains contextual information about the environment in which it is operating. Keep in mind that a user might have multiple windows open and that there may be many users using the server at once. So tile can't go throwing their weight around willy-nilly.
 
 Contents
 * [Refreshing a Tile](#refreshing-a-tile)
@@ -246,4 +246,3 @@ ColorMapper is a class for creating mappings between values and colors. ColorMap
 * nltk
 * numpy
 * matplotlib
-
