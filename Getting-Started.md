@@ -8,6 +8,6 @@ Alternatively, you can upload one of your own datasets. To do that, click "brows
 
 Next click "Add File" to upload the files you just selected. You'll be prompted for a name for your new collection. After you hit return, the name of your new collection should appear in the list below.
 
-### Working with your collection
+#### Working with your collection
 
 To view your collection, select it in the list and click the blue "Load" button. A new web browser tab should open and you should see a table with your data.
