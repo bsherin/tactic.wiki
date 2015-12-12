@@ -4,6 +4,8 @@ You can navigate the documentation that exists with the links below or the navig
 
 You might want to start with [Getting Started](Getting Started).
 
+***
+
 #### Contents
 
 Using Tactic
