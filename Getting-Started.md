@@ -1,8 +1,10 @@
 #### Creating your first collection
 
-After you log in, you should be taken automatically to the resource management page. To get started using tactic, you need to load in some data. 
+After you log in, you should be taken automatically to the resource management page. To get started using tactic, you need to load in some data.
 
-The top left resource module is for managing your collections. Click "browse" to select some data files from your local machine. Data must be in the form of a CSV file or plain text file. (Data in a text file is treated as a series of rows of text with rows separated by newlines.) You can select any number of files and these files will be the "documents" in your "collection."
+The fastest way to get started with some data is to grab some public data from the shared repository, which provides resources that can be used anyone. Click the blue "Toggle Repository" button. Then select one of the data collections from the list that appears. Finally, click "Copy to Library" and the collection will be added to your own personal library.
+
+Alternatively, you can upload one of your own datasets. To do that, click "browse" to select some data files from your local machine. Data must be in the form of a CSV files or plain text file. (Data in a text file is treated as a series of rows of text with rows separated by newlines.) You can select any number of files and these files will be the "documents" in your new "collection."
 
 Next click "Add File" to upload the files you just selected. You'll be prompted for a name for your new collection. After you hit return, the name of your new collection should appear in the list below.
 
