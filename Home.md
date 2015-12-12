@@ -1,6 +1,6 @@
 Welcome to the TacticText wiki!
 
-You can navigate the documentation that exists with the links below or the navigation panel at the right.
+You can navigate the documentation that exists with the links below or the sidebar at the right.
 
 You might want to start with [Getting Started](Getting Started).
 
