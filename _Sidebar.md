@@ -1,6 +1,7 @@
 Using Tactic
 * [Getting Started](Getting Started)
 * [Module Viewer](Module Viewer)
+    * [Keyboard Shortcuts](Module Viewer Keyboard Shortcuts)
 
 Creating Tiles
 * [Tile Structure](Tile Structure)
