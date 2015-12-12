@@ -17,7 +17,7 @@ The simplest user tile subclasses `TileBase` and includes a method named `render
             return new_html
 ```
 
-The method render_template should return html that will be displayed in the body of the tile. The decorator @user_tile informs the system that the following class is a tile that should be displayed in the menu of user tiles available for the user.
+The method render_template should return html that will be displayed in the body of the tile. The decorator `@user_tile` informs the system that the following class is a tile that should be displayed in the menu of user tiles available for the user.
 
 A more elaborate tile might look like this:
 
