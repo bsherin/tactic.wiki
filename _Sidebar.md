@@ -1,5 +1,9 @@
 Using Tactic
 * [Getting Started](Getting Started)
+* Resource library
+* Main interface
+    * The table
+    * Tiles
 * [Module Viewer](Module Viewer)
     * [Keyboard Shortcuts](Module Viewer Keyboard Shortcuts)
 
