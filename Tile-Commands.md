@@ -120,12 +120,19 @@ Sets the the background color of the specified cell to the given color. The colo
 
 **row_id** should be the same as the value in \_\_id\_\_. Right now we are also assuming that is the same as the row number in the table.
 
+------------------
+```python
+    self.set_cell_background(document_name, row_id, column_name, color)
+```    
+Sets the the background color of the specified cell to the given color. The color is used in an expression of the form: $(el).css("background-color", color). So color has to be something that can appear in that expression. ColorMapper.color_from_val() generates the right sort of thing.
+
+**row_id** should be the same as the value in \_\_id\_\_. Right now we are also assuming that is the same as the row number in the table.
 
 ------------------
 ```python
-    self.set_row(document_name, row_id, row_dictionary, cellchange=True)
+    self.color_cell_text(document_name, row_id, column_name, tokenized_text, color_dict)
 ```    
-Sets the cells in the row using corresponding entries in the row\_dictionary. The row\_dictionary should have keys that correspond to column names. If some column names don't appear in the dictionary then nothing is done to those columns. By default, generates a CellChange event for each change.
+Highlights the words in the target cell. Color dict has a dictionary that maps words to colors.
 
 ------------------
 ```python
