@@ -212,6 +212,20 @@ Given a MplFigure instance this generates html that can be included in a tile to
 ------------------
 
 ```python
+    self.go_to_document(document_name)
+```    
+Shows the named document in the table.
+
+------------------
+
+```python
+    self.go_to_row_in_document(document_name, row_id)
+```    
+Shows the named document and highlights the named row.
+
+------------------
+
+```python
     self.get_selected_text()
 ```    
 Returns the text currently highlighted by the user
