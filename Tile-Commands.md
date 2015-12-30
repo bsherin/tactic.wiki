@@ -249,7 +249,7 @@ When a tile includes a list, tokenizer, pipe, or weight_function as one of the o
 ------------------
 
 ```python
-    self.build_html_table_from_data_list(data_list, title=None, row_clickable=False):
+    self.build_html_table_from_data_list(data_list, title=None, row_clickable=False, sortable=True):
 ```
 Returns html for a table given data in the form of a list of lists. The first row is treated as the heading row. A title can optionally be given. If row_clickable is True then if the user clicks a row in the table then a TileRowClick event will be generated for the tile and handle_tile_row_click will be called by default. Otherwise, when a user clicks in a cell a TileCellClick event is generated and handle_tile_cell_click will be called by default.
 
