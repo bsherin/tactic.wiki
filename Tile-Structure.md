@@ -39,7 +39,7 @@ A more elaborate tile might look like this:
 ```
 
 ## Options
-The new ingredient here is options. Each tile can include a property named options that defines what fields will be displayed on the back of the tile. This property should be a list of dicts. Each dict should have two keys: name and type. name has the name of the field and type is the type. At present there are 6 types:
+The new ingredient here is options. Each tile can include a property named options that defines what fields will be displayed on the back of the tile. This property should be a list of dicts. Each dict should have two keys: `name` and `type`. `name` has the name of the field and `type` is the type. Obviously. At present there are 6 types:
 
 * *text*. A single line text field.
 * *int*. An integer.
