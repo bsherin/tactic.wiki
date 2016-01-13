@@ -28,9 +28,9 @@ A more elaborate tile might look like this:
         @property
         def options(self):
             return  [
-            {"name": "number_to_show", "type": "text"," placeholder": self.to_show},
-            {"name": "text_source", "type": "column_select", "placeholder": self.text_source},
-            {"name": "my_list", "type": "custom_list", "placeholder": self.my_list, "special_list": mylist}
+            {"name": "number_to_show", "type": "text"},
+            {"name": "text_source", "type": "column_select"},
+            {"name": "my_list", "type": "custom_list", "special_list": mylist}
         ]
 
         def render_content(self):
@@ -39,7 +39,7 @@ A more elaborate tile might look like this:
 ```
 
 ## Options
-The new ingredient here is options. Each tile can include a property named options that defines what fields will be displayed on the back of the tile. This property should be a list of dicts. Each dict should have three keys: name, type, and placeholder. name informs the name of the field, type is the type, and placeholder is the initial value. At present there are 6 types:
+The new ingredient here is options. Each tile can include a property named options that defines what fields will be displayed on the back of the tile. This property should be a list of dicts. Each dict should have two keys: name and type. name has the name of the field and type is the type. At present there are 6 types:
 
 * *text*. A single line text field.
 * *int*. An integer.
@@ -54,8 +54,7 @@ The new ingredient here is options. Each tile can include a property named optio
 * *weight_function_select*. Displays a popup list of available weight functions.
 * *boolean*. Displays a checkbox.
 
-By default, when the user clicks “submit” on the back of the tile, the values in each of the fields will be stored in variables in the tile. For example, if a user has an option field named “participant,” then the value entered there by the user will be stored in self.participant in the tile (when the user clicks submit).   More on this below.
-
+By default, when the user clicks “submit” on the back of the tile, the values in each of the fields will be stored in variables in the tile. For example, if a user has an option field named “participant,” then the value entered there by the user will be stored in self.participant in the tile (when the user clicks submit). More on this below.
 
 ## Events and default handlers
 I suspect that a large fraction of user tiles will look like the second example above. But there are more elaborate possibilities. The full list of events handled by tiles follow. When each of these events is received, a method within the tile is called. Each of these is handled, in some manner, by TileBase (although sometimes it does nothing). But they can also be handled by a user tile to introduce custom behavior.
