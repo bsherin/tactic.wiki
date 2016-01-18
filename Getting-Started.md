@@ -24,5 +24,6 @@ Next click "Add File" to upload the files you just selected. You'll be prompted 
 To view your collection, select it in the list and click the blue "Load" button. A new web browser tab should open and you should see a table with your data.
 
 <p align="center">
-<img src="https://github.com/bsherin/tactic/blob/master/documentation_resources/images/load_collection" width="500" >
+<img src="https://github.com/bsherin/tactic/blob/master/documentation_resources/images/load_collection.png" width="500" >
 </p>
+
