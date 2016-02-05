@@ -1,4 +1,4 @@
-Every user tile is a subclass of `TileBase`, which is itself a subclass of `threading.Thread`. Each tile has a queue to which events are added by the system. It periodically checks this queue to for events to handle.
+Every user tile is a subclass of `TileBase`, which is itself a subclass of `gevent.Greenlet`. Each tile has a queue to which events are added by the system. It periodically checks this queue to for events to handle.
 
 The simplest user tile subclasses `TileBase` and includes a method named `render_content`. This method will be called by the system whenever the tile receives a RefreshTile event from the system.
 
