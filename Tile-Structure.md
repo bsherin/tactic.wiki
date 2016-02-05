@@ -32,7 +32,7 @@ A more elaborate tile might look like this:
 ```
 
 ## Options
-The new ingredient here is options. Each tile can include a property named options that defines what fields will be displayed on the back of the tile. This property should be a list of dicts. Each dict should have two keys: `name` and `type`. `name` has the name of the field and `type` is the type. Obviously. At present there are 6 types:
+The new ingredient here is options. Each tile can include a property named 'options' that defines what fields will be displayed on the back of the tile. This property should be a list of dicts. Each dict should have two keys: `name` and `type`. `name` has the name of the field and `type` is the type. Obviously. At present the option types are:
 
 * *text*. A single line text field.
 * *int*. An integer.
@@ -47,14 +47,15 @@ The new ingredient here is options. Each tile can include a property named optio
 * *weight_function_select*. Displays a popup list of available weight functions.
 * *boolean*. Displays a checkbox.
 
-By default, when the user clicks “submit” on the back of the tile, the values in each of the fields will be stored in variables in the tile. For example, if a user has an option field named “participant,” then the value entered there by the user will be stored in self.participant in the tile (when the user clicks submit). More on this below.
+By default, when the user clicks “submit” on the back of the tile, the values in each of the fields will be stored as properties in the tile instance. For example, if a user has an option field named “participant,” then the value entered there by the user will be stored in 'self.participant' in the tile (when the user clicks submit). More on this below.
 
 ## Events and default handlers
-I suspect that a large fraction of user tiles will look like the second example above. But there are more elaborate possibilities. The full list of events handled by tiles follow. When each of these events is received, a method within the tile is called. Each of these is handled, in some manner, by TileBase (although sometimes it does nothing). But they can also be handled by a user tile to introduce custom behavior.
+I suspect that a large fraction of user tiles will look like the second example above. But there are more elaborate possibilities. The full list of events handled by tiles follows. When each of these events is received, a method within the tile is called. Each of these events is handled, in some manner, by TileBase (although sometimes it does nothing). But they can also be handled by a user tile to introduce custom behavior.
 
 * *RefreshTile*. When a tile receives this event, it calls `render_content()`. This does nothing by default.
 * *UpdateOptions*. This event is generated when the user clicks submit on the back of the tile. When a tile receives this event, it calls `update_options(form_data)`, with form_data being a dictionary containing the data in the fields. The version of update_options in TileBase takes these values and assigns them to attributes of the tile. In the case of list_select, tokenizer_select, pip_select, and weight_function_select, the name of the relevant resource attribute will contain the name of the resource as a string. One of the functions must be used to access the string associated with the resource. In the case of the int option, update_options converts this to an int. The default version of update_options also shows the front the tile, then does a spin_and_refresh.
 * *TileButtonClick*. This event is generated when the user clicks a button within the body of a tile (i.e., one that was placed there by a call to render_content). When this event is generated, TileBase calls `handle_button_click(value, doc_name, active_row_index)`, where value is the button value. By default, this does nothing.
+* *TileTextAreaChange*. This event is generated when the user changes the contents of a textarea DOM element on the front of the tile. When this event is generated, TileBase call 'handle_textarea_change(value)' where value is the current contents of the text area. By default, this does nothing.
 * *CellChange*. This event is generated when the user changes the content of a cell in the table. When it receives this event, it calls `handle_cell_change(column_header, row_index, old_content, new_content, doc_name)`. column\_header is the name of the column; row\_index is the row number; old\_content is the text that was previously in the cell; new\_content is the new text in the cell.
 * *TextSelect*. This event is generated when the user highlights text in a cell. TileBase calls `handle_text_select(selected_text, doc_name, active_row_index)`. By default this does nothing.
 * *PipeUpdate*. This event is generated when a pipe property (a tile’s exported property value) is updated. It calls `handle_pipe_update(pipe_name)`. (I think this might not be implemented yet.)
