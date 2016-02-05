@@ -7,7 +7,7 @@ Using Tactic
 * [Module Viewer](Module Viewer)
     * [Keyboard Shortcuts](Module Viewer Keyboard Shortcuts)
 
-Creating Tiles
+Programming Tiles
 * [Tile Structure](Tile Structure)
     * [Tile Options](Tile-Structure#options)
     * [Events and handlers](Tile-Structure#events-and-default-handlers)
