@@ -12,6 +12,7 @@ Creating Tiles
     * [Tile Options](Tile-Structure#options)
     * [Events and handlers](Tile-Structure#events-and-default-handlers)
     * [Working directly with events](Tile-Structure#working-directly-with-events)
+* [Matplotlib Tiles](Matplotlib Tiles)
 * [Tile Commands](Tile Commands)
     * [Refreshing](Tile-Commands#refreshing-a-tile)
     * [Basic Data Access](Tile-Commands#basic-data-access-and-setting)
