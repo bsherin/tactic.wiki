@@ -1,10 +1,3 @@
-There are two parts to the tile API.
-
-(1) The structure/basic architecture of tiles and how they are integrated into the system.
-(2) The commands available to programmers that can be used within the structure of the tile.
-
-In this page, I'll just discuss (1). Then, in the next page, [Tile Commands](Tile Commands), I'll discuss (2).
-
 Every user tile is a subclass of `TileBase`, which is itself a subclass of `threading.Thread`. Each tile has a queue to which events are added by the system. It periodically checks this queue to for events to handle.
 
 The simplest user tile subclasses `TileBase` and includes a method named `render_content`. This method will be called by the system whenever the tile receives a RefreshTile event from the system.
