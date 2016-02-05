@@ -122,14 +122,6 @@ Sets the the background color of the specified cell to the given color. The colo
 
 ------------------
 ```python
-    self.set_cell_background(document_name, row_id, column_name, color)
-```    
-Sets the the background color of the specified cell to the given color. The color is used in an expression of the form: $(el).css("background-color", color). So color has to be something that can appear in that expression. ColorMapper.color_from_val() generates the right sort of thing.
-
-**row_id** should be the same as the value in \_\_id\_\_. Right now we are also assuming that is the same as the row number in the table.
-
-------------------
-```python
     self.color_cell_text(document_name, row_id, column_name, tokenized_text, color_dict)
 ```    
 Highlights the words in the target cell. Color dict has a dictionary that maps words to colors.
