@@ -4,4 +4,4 @@ Next, suppose you go to your tile library and click **load** to load a tile. Imm
 
 This has an impact on what happens if you **save a project.** Right now, when you save a project, the project makes a note of all of the tiles that are open in the user environment. Then, if the project is loaded some time later, it will make sure that all of these tiles are available in the user environment. If they are not, it will load them. Note that it finds the tiles by name, it does not use a saved version of the tile code.
 
-If you edit a loaded tile in the module viewer
+Suppose you **edit a previously loaded tile** in the module viewer, then click "save and load." In that case, any new versions of this tile will have the new version of the code. Existing tiles will not be modified. 
