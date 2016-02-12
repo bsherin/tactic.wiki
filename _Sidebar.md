@@ -6,7 +6,7 @@ Using Tactic
     * Tiles
 * [Module Viewer](Module Viewer)
     * [Keyboard Shortcuts](Module Viewer Keyboard Shortcuts)
-* [How Tile Loading Works](How Tile Loading Works)
+* [Which tiles are available when](Which tiles are available when)
 
 Programming Tiles
 * [Tile Structure](Tile Structure)
