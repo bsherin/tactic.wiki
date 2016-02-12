@@ -16,6 +16,7 @@ Using Tactic
     * Adding and using tiles
 * Using the [Module Viewer](Module Viewer)
     * [Keyboard Shortcuts](Module Viewer Keyboard Shortcuts)
+* [How Tile Loading Works](How Tile Loading Works)
 
 Creating and Modifying Tiles
 * [Tile Structure](Tile Structure)
