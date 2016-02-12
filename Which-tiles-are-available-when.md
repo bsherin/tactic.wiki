@@ -4,6 +4,8 @@ If you open up a project window, before explicitly loading any tiles from your l
 
 Next, suppose you go to your tile library and click **load** to load a tile. Immediately, the tile menus in every open project window will be updated to include the new tile. The new tile is available universally, across all of your open projects.
 
+If you load a tile, and an existing tile has the same name, then the old tile will be overwritten. But note: The name of a tile comes from the name of the tile class, not the name of the module. It has to be this way since it's possible to have multiple tile classes inside a module.
+
 This has an impact on what happens if you **save a project.** Right now, when you save a project, the project makes a note of all of the tiles that are open in the user environment. Then, if the project is loaded some time later, it will make sure that all of these tiles are available in the user environment. If they are not, it will load them. Note that it finds the tiles by name in your library, it does not use a saved version of the tile code.
 
 If you go to your tile library, and click **unload**, this will clear all of the tiles that you intentionally loaded.
