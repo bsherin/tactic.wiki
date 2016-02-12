@@ -6,7 +6,6 @@ Using Tactic
     * Tiles
 * [Module Viewer](Module Viewer)
     * [Keyboard Shortcuts](Module Viewer Keyboard Shortcuts)
-
 * [How Tile Loading Works](How Tile Loading Works)
 
 Programming Tiles
