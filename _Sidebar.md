@@ -11,6 +11,7 @@ Using Tactic
 Programming Tiles
 * [Tile Structure](Tile Structure)
     * [Tile Options](Tile-Structure#options)
+    * Making tiles savable
     * [Events and handlers](Tile-Structure#events-and-default-handlers)
     * [Working directly with events](Tile-Structure#working-directly-with-events)
 * [Matplotlib Tiles](Matplotlib Tiles)
