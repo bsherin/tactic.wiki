@@ -21,6 +21,6 @@ Programming Tiles
     * [Filtering and Iteration](Tile-Commands#filtering-and-iteration)
     * [Plots](Tile-Commands#plots)
     * [Other](Tile-Commands#other)
-    * [Imported libraries] (Tile-Commands#imported-libraries)
-        * Available scientific libraries
-        * How to use import statements in tiles
+* [Imported libraries] (Tile-Commands#imported-libraries)
+    * Available scientific libraries
+    * How to use import statements in tiles
