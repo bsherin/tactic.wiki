@@ -11,9 +11,7 @@ You might want to start with [Getting Started](Getting Started).
 Using Tactic
 * [Getting Started](Getting Started)
 * Using the resource library and repository
-* Working with the main interface
-    * Working with the data table
-    * Adding and using tiles
+* Working with the [Main interface](Main interface)
 * Using the [Module Viewer](Module Viewer)
     * [Keyboard Shortcuts](Module Viewer Keyboard Shortcuts)
 * [Which tiles are available when](Which tiles are available when)
