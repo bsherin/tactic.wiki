@@ -9,7 +9,7 @@ Using Tactic
 Programming Tiles
 * [Tile Structure](Tile Structure)
     * [Tile Options](Tile-Structure#options)
-    * [category, exports, inits, save_attrs](Tile-Structure#category,-exports)
+    * [category, exports, inits, save_attrs](Tile-Structure#category-exports-inits-save_attrs)
     * [Events and handlers](Tile-Structure#events-and-default-handlers)
     * [Working directly with events](Tile-Structure#working-directly-with-events)
 * [Matplotlib Tiles](Matplotlib Tiles)
