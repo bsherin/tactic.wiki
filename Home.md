@@ -16,7 +16,7 @@ Using Tactic
     * [Keyboard Shortcuts](Module Viewer Keyboard Shortcuts)
 * [Which tiles are available when](Which tiles are available when)
 
-Creating and Modifying Tiles
+Programming Tiles
 * [Tile Structure](Tile Structure)
     * [Tile Options](Tile-Structure#options)
     * [Category, exports, inits, save_attrs](Tile-Structure#category-exports-inits-save_attrs)
