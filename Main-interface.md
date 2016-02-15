@@ -14,4 +14,4 @@ You can resize columns by clicking on the lines that separate them. You can also
 <img src="https://github.com/bsherin/tactic/blob/master/documentation_resources/images/tile_top_img.png" width="500">
 </p>
 
-There are also buttons at the top of a tile. The button in the top-left corner shrinks the tile so that only the top panel is visible.
+There are also buttons at the top of a tile. The button in the top-left corner shrinks the tile so that only the top panel is visible. The "recreate from library" button is probably the only one that needs explanation. That refreshes the tile, but it does so by grabbing the current version of the code from the library. Then it reruns the tile, keeping the options the same. This is intended for the situation in which you are making changes to a tile's code, and then wanting to rerun it to see the effects.
