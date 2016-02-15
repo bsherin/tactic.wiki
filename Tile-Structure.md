@@ -49,7 +49,7 @@ The new ingredient here is options. Each tile can include a property named 'opti
 
 By default, when the user clicks “submit” on the back of the tile, the values in each of the fields will be stored as properties in the tile instance. For example, if a user has an option field named “participant,” then the value entered there by the user will be stored in 'self.participant' in the tile (when the user clicks submit). More on this below.
 
-## Category
+## Category, exports
 
 A still elaborate tile might look like this:
 
