@@ -19,7 +19,7 @@ Using Tactic
 Creating and Modifying Tiles
 * [Tile Structure](Tile Structure)
     * [Tile Options](Tile-Structure#options)
-    * [category, exports, inits, save_attrs](Tile-Structure#category-exports-inits-save_attrs)
+    * [Category, exports, inits, save_attrs](Tile-Structure#category-exports-inits-save_attrs)
     * [Events and handlers](Tile-Structure#events-and-default-handlers)
     * [Working directly with events](Tile-Structure#working-directly-with-events)
 * [Tile Commands](Tile Commands)
