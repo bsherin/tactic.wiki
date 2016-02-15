@@ -21,7 +21,7 @@ A more elaborate tile might look like this:
         @property
         def options(self):
             return  [
-            {"name": "number_to_show", "type": "text"},
+            {"name": "number_to_show", "type": "int"},
             {"name": "text_source", "type": "column_select"},
             {"name": "my_list", "type": "custom_list", "special_list": mylist}
         ]
@@ -48,6 +48,44 @@ The new ingredient here is options. Each tile can include a property named 'opti
 * *boolean*. Displays a checkbox.
 
 By default, when the user clicks “submit” on the back of the tile, the values in each of the fields will be stored as properties in the tile instance. For example, if a user has an option field named “participant,” then the value entered there by the user will be stored in 'self.participant' in the tile (when the user clicks submit). More on this below.
+
+## Category, exports, inits, saveattrs
+
+A still elaborate tile might look like this:
+
+```python
+    @user_tile
+    class MyTile(TileBase):
+        category = "utility"
+        exports = ["result"]
+
+        def __init__(self, main_id, tile_id, tile_name=None):
+            TileBase.__init__(self, main_id, tile_id, tile_name)
+            self.number_to_show = 5
+            self.result = None
+            self.save_attrs += ["result"]
+            return
+    
+        @property
+        def options(self):
+            return  [
+            {"name": "number_to_show", "type": "int"},
+            {"name": "text_source", "type": "column_select"},
+            {"name": "my_list", "type": "custom_list", "special_list": mylist}
+        ]
+
+        def render_content(self):
+            # user code here
+            self.result = "Result computed from somewhere"
+            return new_html
+```
+
+There are several new things here.
+
+* *category*. Specifying the category, as shown above, determines the menu that the tile will appear in. This can be anything you want. If you don't specify anything, it will appear in a menu titled "Basic." 
+* *exports*. This is a list of the names of the tile parameters that you want to make available as pipes to other tiles.
+* *inits*. You can determine the initial value for an option by initializing the relevant variable in the __init__ method. In the above example, this was done for the parameter named 'number_to_show'.
+* *save_attrs*. This specifies the names of the parameters of the tile that will be saved when the project is saved. Tactic automatically adds a number of parameters to this list, including some that are crucial to the functioning of any tile, as well as all of the options for the tile. So you should generally add to this list, rather than replace it wholesale.
 
 ## Events and default handlers
 I suspect that a large fraction of user tiles will look like the second example above. But there are more elaborate possibilities. The full list of events handled by tiles follows. When each of these events is received, a method within the tile is called. Each of these events is handled, in some manner, by TileBase (although sometimes it does nothing). But they can also be handled by a user tile to introduce custom behavior.
