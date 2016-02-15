@@ -1,7 +1,7 @@
 Using Tactic
 * [Getting Started](Getting Started)
 * Resource library
-* Main interface
+* [Main interface](Main interface)
     * The table
     * Tiles
 * [Module Viewer](Module Viewer)
