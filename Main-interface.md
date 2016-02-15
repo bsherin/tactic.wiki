@@ -6,6 +6,8 @@ Use the Project menu to save the current state of a project. You can also export
 <img src="https://github.com/bsherin/tactic/blob/master/documentation_resources/images/mainwindow_top_img.png" width="750">
 </p>
 
+There are some useful buttons at the top of the panel that holds the table.
+
 <p align="center">
 <img src="https://github.com/bsherin/tactic/blob/master/documentation_resources/images/tile_top_img.png" width="500">
 </p>
