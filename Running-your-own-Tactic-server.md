@@ -38,3 +38,5 @@ You'll have to edit the first and last lines so that they contain the correct pa
 (7) Go to a browser and enter 127.0.0.1:5000. You should see the prompt to log in. Since there aren't any user accounts, you can't log in yet. So, click the "register button" to create an account. The first thing you should do is to create an account with the username "repository" since this is essentially the admin account. If you set ANYONE_CAN_REGISTER=False then the repository user can still create new accounts, but no one else can.
 
 (8) The one remaining problem is that the repository on your local machine isn't populated. There's no simple fix for this right now. There is a snapshot of the repository tiles inside the tactic_app/repository_tiles in the github repository you downloaded. You can put them into your local repository by hand. But they will be missing the metadata. This is something to think about. The right fix might be to allow a local server to still use a remote repository.
+
+A pointer: If you're running into trouble, then you might want to look at the code inside tactic_app/__init__.py. That's where some of the relevant startup action happens.
