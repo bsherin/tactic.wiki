@@ -1,6 +1,6 @@
 This is some preliminary documentation for running your own Tactic server. I haven't tried this myself so it very well might not work. But this should get you started. The directions I have here assume that what you're trying to do is to both run and access the server on your own machine.
 
-(1) Install and startup a MongoDb server.
+(1) Install and start a MongoDb server.
 
 (2) Download the zip of the Tactic repository from Github.
 
