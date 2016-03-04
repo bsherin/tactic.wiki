@@ -6,6 +6,8 @@ Using Tactic
     * [Keyboard Shortcuts](Module Viewer Keyboard Shortcuts)
 * [Which tiles are available when](Which tiles are available when)
 
+[Running Tactic your own server](Running Tactic your own server)
+
 Programming Tiles
 * [Tile Structure](Tile Structure)
     * [Tile Options](Tile-Structure#options)
