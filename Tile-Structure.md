@@ -37,6 +37,7 @@ The new ingredient here is options. Each tile can include a property named 'opti
 * *text*. A single line text field.
 * *int*. An integer.
 * *textarea*. A multi-line text field.
+* *codearea*. This is functionally the same as a textarea option. But it displays as syntax-highlighted python code.
 * *column_select*. Displays a popup list with the names of the columns in the table.
 * *document_select*. Displays a popup list with the names of the documents in the collection.
 * *tokenizer_select*. Displays a popup list of available tokenizers.
