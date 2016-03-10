@@ -241,9 +241,10 @@ When a tile includes a list, tokenizer, pipe, or weight_function as one of the o
 ------------------
 
 ```python
-    self.build_html_table_from_data_list(data_list, title=None, row_clickable=False, sortable=True):
+    self.build_html_table_from_data_list(data_list, title=None, click_type="word-clickable", sortable=True):
 ```
-Returns html for a table given data in the form of a list of lists. The first row is treated as the heading row. A title can optionally be given. If row_clickable is True then if the user clicks a row in the table then a TileRowClick event will be generated for the tile and handle_tile_row_click will be called by default. Otherwise, when a user clicks in a cell a TileCellClick event is generated and handle_tile_cell_click will be called by default.
+Returns html for a table given data in the form of a list of lists. The first row is treated as the heading row. A title can optionally be given. click_type can be "word-clickable", "element-clickable", or "row-clickable". If it's word-clickable or element-clickable, then every <td> in the table is assigned the corresponding class, and hence will lead to generating a TileWordClick or TileElementClick event when clicked. If the click_type is row-clickable, then the <tr> of each row is assigned a row-clickable class (and will lead to the generation of TileRowClick events.)
+
 
 -------------------
 ```python
