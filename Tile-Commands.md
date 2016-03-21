@@ -224,10 +224,11 @@ Returns the text currently highlighted by the user
 
 ------------------
 ```python
-    self.dm(message_string)
-    self.display_message(message_string)
+    self.log_it(html_string)
+    self.dm(html_string)
+    self.display_message(html_string)
 ```
-Displays a status message somewhere on the screen. The idea is that this will be useful for debuggin tiles.
+Adds the given html to the log (formerly called the console). These commands all do the same thing. `display_message` and `dm` are the old names. `log_it` is the new name of the command the was added when the name of the console was change to log.
 
 ------------------
 ```python
