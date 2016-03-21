@@ -27,7 +27,7 @@ The "recreate from library" button need a bit of explanation. That refreshes the
 At the bottom of the main interface is the log. The top of the log looks like this.
 
 <p align="center">
-<img src="https://github.com/bsherin/tactic/blob/master/documentation_resources/images/console_top_img.png" width="500">
+<img src="https://github.com/bsherin/tactic/blob/master/documentation_resources/images/console_top_img.png" width="750">
 </p>
 
 As mentioned above, if you click the log button on a tile, then the tile will send some sort of information to the log. That's useful for tracking what you're doing over time. The top of the Log has a button the can be used to add an editable text field to the bottom of the console. Note that the content of the Log is saved when a project is saved. In addition, there's a mysterious button that opens the log in a separate browser tab. The purpose of this separate viewer is to make it easier to capture the Log for use in other applications. For example, using Evernote's capture plugins for browsers produces nice results. It is possible to make some changes to the log in this separate tab. However, changes made there are *not* saved when you save the project.
