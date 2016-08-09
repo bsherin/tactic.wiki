@@ -130,7 +130,7 @@ Highlights the words in the target cell. Color dict has a dictionary that maps w
 ```python
     self.set_column_data(document_name, column_name, column_data, cellchange=False)
 ```    
-Sets the column in a document using column_data. column_data can be either a dict or a list. If it's a dict, then the keys are interpreted as the row. If it's a list, then the ordinal position in the list is interpreted as the row_id.
+Sets the column in a document using column_data. column_data can be either a dict or a list. If it's a dict, then the keys are interpreted as the row_id. If it's a list, then the ordinal position in the list is interpreted as the row_id.
 
 ------------------
 ## filtering-and-iteration
