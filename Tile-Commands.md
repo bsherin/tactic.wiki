@@ -4,7 +4,8 @@ Note that all of these need to be accessed from within a tile using self.functio
 
 Contents
 * [Refreshing a Tile](#refreshing-a-tile)
-* [basic data access](Tile-Commands#basic-data-access-and-setting)
+* [Data access](Tile-Commands#data-access)
+* [Data setting](Tile-Commands#data-setting)
 * [Filtering and Iteration](#filtering-and-iteration)
 * [Plots](Tile-Commands#plots)
 * [Other](Tile-Commands#other)
