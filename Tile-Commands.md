@@ -36,7 +36,7 @@ Starts the spinner, refreshes the tile, then stops the spinner.
 
 -------------------
 
-## Data access
+## Data Access
 
 ------------------
 
