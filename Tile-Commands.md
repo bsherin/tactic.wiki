@@ -35,7 +35,7 @@ Starts the spinner, refreshes the tile, then stops the spinner.
 
 -------------------
 
-## Basic data access and setting
+## Data access
 
 ------------------
 
@@ -105,6 +105,11 @@ Get all contents of a column as a list. If document_name is not provided or is N
 Returns a dictionary. The keys of the dictionary are the document names. Each value is a list corresponding to the values in column_name for the document.
 
 ------------------
+
+## Data Setting
+
+------------------
+
 ```python
     self.set_cell(document_name, row_id, column_name, text, cellchange=True)
 ```    
