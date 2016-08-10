@@ -110,7 +110,20 @@ Returns a dictionary. The keys of the dictionary are the document names. Each va
 ```    
 Sets the text in the specified cell. By default generates a CellChange event.
 
-**row_id** should be the same as the value in \_\_id\_\_. Right now we are also assuming that is the same as the row number in the table.
+**row_id** should be the same as the value in \_\_id\_\_.
+
+------------------
+```python
+    self.set_document(document_name, new_data_dict, cellchange=False)
+```    
+This is a general utility for setting document data. **new_data_dict** is a dictionary where the keys are row ids and the values are row dictionaries. These row dictionaries should have keys that correspond to columns in the data table. If only some data is specified in **new_data_dict** then only those values will be changed.
+
+------------------
+```python
+    self.set_column_data(document_name, column_name, column_data, cellchange=False)
+```    
+Sets the column in a document using column_data. column_data can be either a dict or a list. If it's a dict, then the keys are interpreted as the row_id. If it's a list, then the ordinal position in the list is interpreted as the row_id.
+
 
 ------------------
 ```python
@@ -125,12 +138,6 @@ Sets the the background color of the specified cell to the given color. The colo
     self.color_cell_text(document_name, row_id, column_name, tokenized_text, color_dict)
 ```    
 Highlights the words in the target cell. Color dict has a dictionary that maps words to colors.
-
-------------------
-```python
-    self.set_column_data(document_name, column_name, column_data, cellchange=False)
-```    
-Sets the column in a document using column_data. column_data can be either a dict or a list. If it's a dict, then the keys are interpreted as the row_id. If it's a list, then the ordinal position in the list is interpreted as the row_id.
 
 ------------------
 ## filtering-and-iteration
@@ -166,7 +173,7 @@ Will cause the table to display all rows.
 
 ------------------
 ```python
-    self.apply_to_rows(func, document_name)
+    self.apply_to_rows(func, document_name=None, cellchange=False)
 ``` 
 Applies the specified func to each row. func should expect a dict corresponding to the row as an input and it should return a dict corresponding to the modified row as output. If document_name is missing or None then this will apply to all documents in the collection.
 
