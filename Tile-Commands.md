@@ -67,45 +67,47 @@ For freeform documents, the document is returned as a string.
 ```python
    self.get_document_data_as_list(document_name)
 ```
-Returns all of the data in the document represented as a list. For table documents, each item corresponds to a row. For freeform documents, each item corresponds to a line.
+Returns all of the data in the document represented as a list. 
+
+For table documents, each item corresponds to a row. For freeform documents, each item corresponds to a line.
 
 ------------------
 ```python
    self.get_column_names(document_name)
 ```
-Returns a list containing the column names of the specified document.
+Returns a list containing the column names of the specified document. (Table documents only.)
 
 ------------------
 
 ```python
     self.get_number_rows(document_name)
 ```
-Returns the number of rows in the specified document for table documents. For freeformm documents, returns the number of lines.
+Returns the number of rows in the specified document for table documents. For freeform documents, returns the number of lines.
 
 ------------------
 
 ```python
     self.get_row(document_name, row_id)
 ```
-For table documents, the specified row is returned. For freeform documents, the specified line is returned. self.get_line is a synonym.
+For table documents, the specified row is returned. For freeform documents, the specified line is returned. **self.get_line** is a synonym.
 
 ------------------
 ```python
     self.get_cell(document_name, row_id, column_name)
 ```    
-Returns the text in the specified cell. **row_id** should be the same as the value in \_\_id\_\_. Right now we are also assuming that is the same as the row number in the table.
+Returns the text in the specified cell. **row_id** should be the same as the value in \_\_id\_\_. Right now we are also assuming that is the same as the row number in the table. (Table documents only.)
 
 ------------------
 ```python
     self.get_column_data(column_name, document_name)
 ```    
-Get all contents of a column as a list. If document_name is not provided or is None then the content of the column from all documents is returned as one long list.
+Get all contents of a column as a list. If document_name is not provided or is None then the content of the column from all documents is returned as one long list. (Table documents only.)
 
 ------------------
 ```python
     self.get_column_data_dict(column_name)
 ```
-Returns a dictionary. The keys of the dictionary are the document names. Each value is a list corresponding to the values in column_name for the document.
+Returns a dictionary. The keys of the dictionary are the document names. Each value is a list corresponding to the values in column_name for the document. (Table documents only.)
 
 ------------------
 
@@ -116,7 +118,7 @@ Returns a dictionary. The keys of the dictionary are the document names. Each va
 ```python
     self.set_cell(document_name, row_id, column_name, text, cellchange=True)
 ```    
-Sets the text in the specified cell. By default generates a CellChange event.
+Sets the text in the specified cell. By default generates a CellChange event. (Table documents only.)
 
 **row_id** should be the same as the value in \_\_id\_\_.
 
@@ -132,7 +134,7 @@ For freeform documents, **new_data** should be a string.
 ```python
     self.set_column_data(document_name, column_name, column_data, cellchange=False)
 ```    
-Sets the column in a document using column_data. column_data can be either a dict or a list. If it's a dict, then the keys are interpreted as the row_id. If it's a list, then the ordinal position in the list is interpreted as the row_id.
+Sets the column in a document using column_data. column_data can be either a dict or a list. If it's a dict, then the keys are interpreted as the row_id. If it's a list, then the ordinal position in the list is interpreted as the row_id. (Table documents only.)
 
 
 ------------------
@@ -141,13 +143,13 @@ Sets the column in a document using column_data. column_data can be either a dic
 ```    
 Sets the the background color of the specified cell to the given color. The color is used in an expression of the form: $(el).css("background-color", color). So color has to be something that can appear in that expression. ColorMapper.color_from_val() generates the right sort of thing.
 
-**row_id** should be the same as the value in \_\_id\_\_. Right now we are also assuming that is the same as the row number in the table.
+**row_id** should be the same as the value in \_\_id\_\_. Right now we are also assuming that is the same as the row number in the table. (Table documents only.)
 
 ------------------
 ```python
     self.color_cell_text(document_name, row_id, column_name, tokenized_text, color_dict)
 ```    
-Highlights the words in the target cell. Color dict has a dictionary that maps words to colors.
+Highlights the words in the target cell. Color dict has a dictionary that maps words to colors. (Table documents only.)
 
 ------------------
 ## filtering-and-iteration
@@ -155,15 +157,15 @@ Highlights the words in the target cell. Color dict has a dictionary that maps w
 ```python
     self.get_matching_rows(filter_function, document_name)
 ```
-For table docs, filter\_function should take a dict (corresponding to a row) as an argument, and should output a boolean. If document_name is missing or None then this will look across all documents in the collection. Returns a list of the matching rows. 
+For table docs, **filter\_function** should take a dict (corresponding to a row) as an argument, and should output a boolean. If document_name is missing or None then this will look across all documents in the collection. Returns a list of the matching rows. 
 
-For freeform docs, filter\_function should take a string (corresponding to a line) as an argument, and should return a boolean. It returns a list of the matching lines.
+For freeform docs, **filter\_function** should take a string (corresponding to a line) as an argument, and should return a boolean. It returns a list of the matching lines.
 
 ------------------
 ```python
     self.display_matching_rows(filter_function, document_name)
 ```    
-Will cause the table to only display rows matching the filter_function. If document_name is missing or None then this will apply to all documents in the collection.
+Will cause the table to only display rows matching the filter_function. If document_name is missing or None then this will apply to all documents in the collection. (Table documents only.)
 
 ------------------
 ```python
@@ -181,7 +183,7 @@ Highlights matching text in the main table.
 ```python
     self.display_all_rows()
 ```  
-Will cause the table to display all rows.
+Will cause the table to display all rows. (Table documents only.)
 
 ------------------
 ```python
@@ -189,7 +191,7 @@ Will cause the table to display all rows.
 ``` 
 Applies the specified func to each row. func should expect a dict corresponding to the row as an input and it should return a dict corresponding to the modified row as output. If document_name is missing or None then this will apply to all documents in the collection.
 
-Doesn't work with freeform documents.
+(Table documents only.)
 
 ------------------
 
