@@ -155,7 +155,9 @@ Highlights the words in the target cell. Color dict has a dictionary that maps w
 ```python
     self.get_matching_rows(filter_function, document_name)
 ```
-Returns a list of the matching rows. filter\_function should take a dict (corresponding to a row) as an argument, and should output a boolean. If document_name is missing or None then this will look across all documents in the collection.
+For table docs, filter\_function should take a dict (corresponding to a row) as an argument, and should output a boolean. If document_name is missing or None then this will look across all documents in the collection. Returns a list of the matching rows. 
+
+For freeform docs, filter\_function should take a string (corresponding to a line) as an argument, and should return a boolean. It returns a list of the matching lines.
 
 ------------------
 ```python
