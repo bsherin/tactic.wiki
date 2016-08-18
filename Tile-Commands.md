@@ -122,9 +122,11 @@ Sets the text in the specified cell. By default generates a CellChange event.
 
 ------------------
 ```python
-    self.set_document(document_name, new_data_dict, cellchange=False)
+    self.set_document(document_name, new_data, cellchange=False)
 ```    
-This is a general utility for setting document data. **new_data_dict** is a dictionary where the keys are row ids and the values are row dictionaries. These row dictionaries should have keys that correspond to columns in the data table. If only some data is specified in **new_data_dict** then only those values will be changed.
+This is a general utility for setting document data. For table documents, **new_data** should be a dictionary where the keys are row ids and the values are row dictionaries. These row dictionaries should have keys that correspond to columns in the data table. If only some data is specified in **new_data_dict** then only those values will be changed.
+
+For freeform documents, **new_data** should be a string.
 
 ------------------
 ```python
@@ -185,6 +187,8 @@ Will cause the table to display all rows.
 ``` 
 Applies the specified func to each row. func should expect a dict corresponding to the row as an input and it should return a dict corresponding to the modified row as output. If document_name is missing or None then this will apply to all documents in the collection.
 
+Doesn't work with freeform documents.
+
 ------------------
 
 ## Plots
@@ -228,7 +232,7 @@ Shows the named document in the table.
 ```python
     self.go_to_row_in_document(document_name, row_id)
 ```    
-Shows the named document and highlights the named row.
+For table documents, this shows the named document and selects the named row. For freeform documents, the corresponding line is scrolled into view.
 
 ------------------
 
