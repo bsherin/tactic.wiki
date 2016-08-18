@@ -58,14 +58,16 @@ Returns the name of the current document.
 ```python
    self.get_document_data(document_name)
 ```
-Returns all of the data in the document represented as a dictionary. The keys of the dictionary are the values of the \_\_id\_\_ field for each row, represented as strings.
+For table-based documents,returns all of the data in the document represented as a dictionary. The keys of the dictionary are the values of the \_\_id\_\_ field for each row, represented as strings.
+
+For freeform documents, the document is returned as a string.
 
 ------------------
 
 ```python
    self.get_document_data_as_list(document_name)
 ```
-Returns all of the data in the document represented as a list, where each item corresponds to a row.
+Returns all of the data in the document represented as a list. For table documents, each item corresponds to a row. For freeform documents, each item corresponds to a line.
 
 ------------------
 ```python
@@ -78,14 +80,14 @@ Returns a list containing the column names of the specified document.
 ```python
     self.get_number_rows(document_name)
 ```
-Returns the number of rows in the specified document.
+Returns the number of rows in the specified document for table documents. For freeformm documents, returns the number of lines.
 
 ------------------
 
 ```python
     self.get_row(document_name, row_id)
 ```
-Returns the specified row as a dict. The keys are the column headers.
+For table documents, the specified row is returned. For freeform documents, the specified line is returned. self.get_line is a synonym.
 
 ------------------
 ```python
