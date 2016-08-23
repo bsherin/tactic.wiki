@@ -46,7 +46,7 @@ The new ingredient here is options. Each tile can include a property named 'opti
 * *custom_list*. Displays a popup list of special list. Requires an extra attribute in option dict named "special_list."
 * *function_select*. Displays a popup list of available user functions. It has an options extract attribute "tag". If tag is given then the list of functions is restricted to those with this tag. 
 * *class_select*. Displays a popup list of available user classes. It has an options extract attribute "tag". If tag is given then the list of classes is restricted to those with this tag. 
-** *boolean*. Displays a checkbox.
+* *boolean*. Displays a checkbox.
 
 By default, when the user clicks “submit” on the back of the tile, the values in each of the fields will be stored as properties in the tile instance. For example, if a user has an option field named “participant,” then the value entered there by the user will be stored in 'self.participant' in the tile (when the user clicks submit). More on this below.
 
