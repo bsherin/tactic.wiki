@@ -9,19 +9,20 @@ Using Tactic
 [Running your own Tactic server](Running your own Tactic server)
 
 Programming Tiles
-* [Tile Structure](Tile Structure)
+
+* [Tile Structure](Tile-Structure)
     * [Tile Options](Tile-Structure#options)
     * [Category, exports, inits, save_attrs](Tile-Structure#category-exports-inits-save_attrs)
     * [Events and handlers](Tile-Structure#events-and-default-handlers)
     * [Working directly with events](Tile-Structure#working-directly-with-events)
-* [Matplotlib Tiles](Matplotlib Tiles)
-* [Tile Commands](Tile Commands)
+* [Matplotlib Tiles](Matplotlib-Tiles)
+* [Tile Commands](Tile-Commands)
     * [Refreshing](Tile-Commands#refreshing-a-tile)
     * [Data Access](Tile-Commands#data-access)
     * [Data Setting](Tile-Commands#data-setting)
     * [Filtering and Iteration](Tile-Commands#filtering-and-iteration)
     * [Plots](Tile-Commands#plots)
     * [Other](Tile-Commands#other)
-* [Imported libraries] (Tile-Commands#imported-libraries)
+* [Imported libraries](Tile-Commands#imported-libraries)
     * Available scientific libraries
     * How to use import statements in tiles

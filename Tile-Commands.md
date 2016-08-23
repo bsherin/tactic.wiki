@@ -3,12 +3,14 @@ This is the second part of the Tile API. These are the commands that we want to 
 Note that all of these need to be accessed from within a tile using self.function(). The reason is that each tile (each instance of `TileBase`) that is created contains contextual information about the environment in which it is operating. Keep in mind that a user might have multiple windows open and that there may be many users using the server at once. So tiles need to operate on their environment using the commands provided by `TileBase`, which in turn make use of this contextual information.
 
 Contents
+
 * [Refreshing a Tile](#refreshing-a-tile)
-* [Data access](Tile-Commands#data-access)
-* [Data setting](Tile-Commands#data-setting)
+* [Data access](#data-access)
+* [Data setting](#data-setting)
 * [Filtering and Iteration](#filtering-and-iteration)
-* [Plots](Tile-Commands#plots)
-* [Other](Tile-Commands#other)
+* [Plots](#plots)
+* [Other](#other)
+
 
 ## Refreshing a Tile
 
@@ -23,7 +25,6 @@ These start and stop the spinning animation on the tile.
 ```python
     self.refresh_tile_now(new_html=None)
 ```
-
 Updates the front of the tile using the passed html. If new_html is None then render_content is called to generate the html to be displayed.
 
 -------------------

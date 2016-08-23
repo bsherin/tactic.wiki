@@ -40,13 +40,13 @@ The new ingredient here is options. Each tile can include a property named 'opti
 * *codearea*. This is functionally the same as a textarea option. But it displays as syntax-highlighted python code.
 * *column_select*. Displays a popup list with the names of the columns in the table.
 * *document_select*. Displays a popup list with the names of the documents in the collection.
-* *tokenizer_select*. Displays a popup list of available tokenizers.
 * *list_select*. Displays a popup list of the users lists.
 * *palette_select*. Displays a popup list of available matplotlib color palettes. These can be used in tandem with with ColorMapper.
 * *pipe_select*. Displays a popup list of available variables exported by other tiles.
 * *custom_list*. Displays a popup list of special list. Requires an extra attribute in option dict named "special_list."
-* *weight_function_select*. Displays a popup list of available weight functions.
-* *boolean*. Displays a checkbox.
+* *function_select*. Displays a popup list of available user functions. It has an options extract attribute "tag". If tag is given then the list of functions is restricted to those with this tag. 
+* *class_select*. Displays a popup list of available user classes. It has an options extract attribute "tag". If tag is given then the list of classes is restricted to those with this tag. 
+** *boolean*. Displays a checkbox.
 
 By default, when the user clicks “submit” on the back of the tile, the values in each of the fields will be stored as properties in the tile instance. For example, if a user has an option field named “participant,” then the value entered there by the user will be stored in 'self.participant' in the tile (when the user clicks submit). More on this below.
 

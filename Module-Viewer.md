@@ -1,1 +1,1 @@
-[keyboard shortcuts](Module Viewer Keyboard Shortcuts)
+[keyboard shortcuts](Module-Viewer-Keyboard-Shortcuts)
