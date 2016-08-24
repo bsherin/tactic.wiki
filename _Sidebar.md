@@ -26,3 +26,5 @@ Programming Tiles
 * [Imported libraries](Tile-Commands#imported-libraries)
     * Available scientific libraries
     * How to use import statements in tiles
+
+[Working With Code Resources](Working-With-Code-Recourse)
