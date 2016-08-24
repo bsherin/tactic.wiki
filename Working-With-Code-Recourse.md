@@ -1,0 +1,1 @@
+There is a type of resource called a "code" resource.
