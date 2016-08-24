@@ -1,0 +1,32 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="JSJQueryEfficiency" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyArgumentEqualDefaultInspection" enabled="true" level="WEAK WARNING" enabled_by_default="true" />
+    <inspection_tool class="PyBehaveInspection" enabled="true" level="WARNING" enabled_by_default="true" />
+    <inspection_tool class="PyClassicStyleClassInspection" enabled="true" level="WARNING" enabled_by_default="true" />
+    <inspection_tool class="PyMissingTypeHintsInspection" enabled="true" level="WEAK WARNING" enabled_by_default="true" />
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="numpy.sqrt" />
+          <option value="numpy.log" />
+          <option value="tactic_app.tile_container_env.matplotlib_utilities.matplotlib" />
+          <option value="tactic_app.tile_container_env.tile_base.TileBase.draw_plot" />
+          <option value="tactic_app.tile_container_env.tile_base.TileBase.create_figure_html" />
+          <option value="wordcloud" />
+          <option value="tactic_app.tile_container_env.tile_env.matplotlib" />
+          <option value="sklearn" />
+          <option value="tactic_app.main_container_env.main.qworker" />
+          <option value="tactic_app.tile_container_env.tile_base.qworker" />
+          <option value="openpyxl.writer" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="SpellCheckingInspection" enabled="false" level="TYPO" enabled_by_default="false">
+      <option name="processCode" value="true" />
+      <option name="processLiterals" value="true" />
+      <option name="processComments" value="true" />
+    </inspection_tool>
+  </profile>
+</component>

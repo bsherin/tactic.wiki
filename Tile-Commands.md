@@ -257,11 +257,11 @@ Adds the given html to the log (formerly called the console). These commands all
 ------------------
 ```python
     self.get_user_list(list_name)
-    self.get_tokenizer(tokenizer_name)
     self.get_pipe_value(pipe_name)
-    self.get_weight_function(weight_function_name)
+    self.get_user_function(function_name)
+    self.get_user_class(class_name)
 ```
-When a tile includes a list, tokenizer, pipe, or weight_function as one of the options that appears on the back of a tile, then update_options places the name of the relevant resource in the attribute made available to the tile. These commands make return the object associated with the name.
+When a tile includes a list, pipe, function, or class as one of the options that appears on the back of a tile, then update_options places the name of the relevant resource in the attribute made available to the tile. These commands return the object associated with the name.
 
 ------------------
 
