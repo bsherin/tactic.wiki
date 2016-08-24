@@ -36,4 +36,4 @@ Programming Tiles
 
 * [Matplotlib Figures](Matplotlib Figures)
 
-[Working With Code Resources](Working-With-Code-Recourse)
+[Working With Code Resources](Working-With-Code-Resources)
