@@ -4,10 +4,6 @@ Use the Project menu to save the current state of a project. You can also export
 
 [mainwindow_top_img](images/mainwindow_top_img.png)
 
-<p align="center">
-<img src="https://github.com/bsherin/tactic/blob/master/documentation_resources/images/mainwindow_top_img.png" width="750">
-</p>
-
 There are some useful buttons at the top of the panel that holds the table. In the top-left corner is a button that shrinks the entire table down to a single small icon. This gives you more space to work with tiles. There's also a popup for selecting which document will be visible, and some search buttons.
 
 You can resize columns by clicking on the lines that separate them. You can also change the area available for the table to display by clicking at the right edge of the table. This doesn't resize the table, it just hides part of it.
