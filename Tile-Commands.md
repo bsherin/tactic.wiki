@@ -256,6 +256,19 @@ Adds the given html to the log (formerly called the console). These commands all
 
 ------------------
 ```python
+    self.get_container_log()
+```
+Returns, as a string, the current contents of the container log file. This is the log file of the container that holds the tile. All error messages go to this file. Also and print statements.
+
+------------------
+```python
+    self.get_function_names(tag=None)
+    self.get_class_names(tag=None)
+```
+Returns a list of the available user function names or class names. This list can be restricted to those with the specified tag. These names can then be used to access the associated function or class with `get_user_function()` or `get_user_class()`.
+
+------------------
+```python
     self.get_user_list(list_name)
     self.get_pipe_value(pipe_name)
     self.get_user_function(function_name)
