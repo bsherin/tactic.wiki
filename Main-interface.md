@@ -12,7 +12,7 @@ You can resize columns by clicking on the lines that separate them. You can also
 
 You can reposition tiles by clicking and dragging in the colored area at the top. You can also resize tiles by clicking and dragging in the lower right-hand corner.
 
-![tile_top_img](images/tile_top_img.png)
+![](imgs/20160826-174851.png)
 
 There are also buttons at the top of a tile. The button in the top-left corner shrinks the tile so that only the top panel is visible. The send-to-log button write a version of the tiles contents to the log, which is visible at the bottom of the  main interface. This will be just a copy of the tile's html unless the programmer of the tile has implemented an overriding method to write something different. (This is explained in the part of the documentation on creating tiles.)
 

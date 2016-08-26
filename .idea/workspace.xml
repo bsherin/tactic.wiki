@@ -2,10 +2,6 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="ffcef146-df1b-436c-b546-e0721a52cc94" name="Default" comment="">
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/imgs/20160826-174452.png" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/imgs/20160826-174600.png" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/imgs/20160826-174834.png" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/imgs/20160826-174851.png" />
       <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
       <change type="MODIFICATION" beforePath="$PROJECT_DIR$/Main-interface.md" afterPath="$PROJECT_DIR$/Main-interface.md" />
     </list>
@@ -108,14 +104,14 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="Tile-Structure.md" pinned="false" current-in-tab="false">
+      <file leaf-file-name="Tile-Structure.md" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/Tile-Structure.md">
           <provider editor-type-id="MarkdownFxPreviewEditor">
             <state />
           </provider>
           <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="1530">
+              <first_editor relative-caret-position="408">
                 <caret line="90" column="30" selection-start-line="90" selection-start-column="30" selection-end-line="90" selection-end-column="30" />
                 <folding>
                   <marker date="1471972775045" expanded="true" signature="467:558" ph="..." />
@@ -131,22 +127,6 @@
                   <marker date="1471972775045" expanded="true" signature="3981:4097" ph="..." />
                   <marker date="1471972775045" expanded="true" signature="10740:10888" ph="..." />
                 </folding>
-              </first_editor>
-              <second_editor />
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file leaf-file-name="Main-interface.md" pinned="false" current-in-tab="true">
-        <entry file="file://$PROJECT_DIR$/Main-interface.md">
-          <provider editor-type-id="MarkdownFxPreviewEditor">
-            <state />
-          </provider>
-          <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
-            <state split_layout="SPLIT">
-              <first_editor relative-caret-position="0">
-                <caret line="0" column="0" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
-                <folding />
               </first_editor>
               <second_editor />
             </state>
@@ -547,7 +527,14 @@
       <option name="project" value="LOCAL" />
       <updated>1472234262788</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Moving images to the wiki project&#10;Updating images">
+      <created>1472248225213</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1472248225213</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="ToolWindowManager">
@@ -590,7 +577,8 @@
     <MESSAGE value="Updated for freeform" />
     <MESSAGE value="Starting on updates for classes and functions" />
     <MESSAGE value="Moving images to the wiki project" />
-    <option name="LAST_COMMIT_MESSAGE" value="Moving images to the wiki project" />
+    <MESSAGE value="Moving images to the wiki project&#10;Updating images" />
+    <option name="LAST_COMMIT_MESSAGE" value="Moving images to the wiki project&#10;Updating images" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager />
@@ -1351,33 +1339,6 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Tile-Structure.md">
-      <provider editor-type-id="MarkdownFxPreviewEditor">
-        <state />
-      </provider>
-      <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="1530">
-            <caret line="90" column="30" selection-start-line="90" selection-start-column="30" selection-end-line="90" selection-end-column="30" />
-            <folding>
-              <marker date="1471972775045" expanded="true" signature="467:558" ph="..." />
-              <marker date="1471972775045" expanded="true" signature="501:558" ph="..." />
-              <marker date="1471972775045" expanded="true" signature="912:1278" ph="..." />
-              <marker date="1471972775045" expanded="true" signature="958:1186" ph="..." />
-              <marker date="1471972775045" expanded="true" signature="980:1185" ph="..." />
-              <marker date="1471972775045" expanded="true" signature="1221:1278" ph="..." />
-              <marker date="1471972775045" expanded="true" signature="3354:4097" ph="..." />
-              <marker date="1471972775045" expanded="true" signature="3475:3668" ph="..." />
-              <marker date="1471972775045" expanded="true" signature="3718:3946" ph="..." />
-              <marker date="1471972775045" expanded="true" signature="3740:3945" ph="..." />
-              <marker date="1471972775045" expanded="true" signature="3981:4097" ph="..." />
-              <marker date="1471972775045" expanded="true" signature="10740:10888" ph="..." />
-            </folding>
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/Tile-Commands.md">
       <provider editor-type-id="MarkdownFxPreviewEditor">
         <state />
@@ -1404,9 +1365,36 @@
       </provider>
       <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="0">
-            <caret line="0" column="0" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <first_editor relative-caret-position="255">
+            <caret line="15" column="0" selection-start-line="15" selection-start-column="0" selection-end-line="15" selection-end-column="0" />
             <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/Tile-Structure.md">
+      <provider editor-type-id="MarkdownFxPreviewEditor">
+        <state />
+      </provider>
+      <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="408">
+            <caret line="90" column="30" selection-start-line="90" selection-start-column="30" selection-end-line="90" selection-end-column="30" />
+            <folding>
+              <marker date="1471972775045" expanded="true" signature="467:558" ph="..." />
+              <marker date="1471972775045" expanded="true" signature="501:558" ph="..." />
+              <marker date="1471972775045" expanded="true" signature="912:1278" ph="..." />
+              <marker date="1471972775045" expanded="true" signature="958:1186" ph="..." />
+              <marker date="1471972775045" expanded="true" signature="980:1185" ph="..." />
+              <marker date="1471972775045" expanded="true" signature="1221:1278" ph="..." />
+              <marker date="1471972775045" expanded="true" signature="3354:4097" ph="..." />
+              <marker date="1471972775045" expanded="true" signature="3475:3668" ph="..." />
+              <marker date="1471972775045" expanded="true" signature="3718:3946" ph="..." />
+              <marker date="1471972775045" expanded="true" signature="3740:3945" ph="..." />
+              <marker date="1471972775045" expanded="true" signature="3981:4097" ph="..." />
+              <marker date="1471972775045" expanded="true" signature="10740:10888" ph="..." />
+            </folding>
           </first_editor>
           <second_editor />
         </state>
