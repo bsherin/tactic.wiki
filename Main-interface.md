@@ -2,6 +2,8 @@ The helpfully-titled "Main" interface is where you do the real work with Tactic.
 
 Use the Project menu to save the current state of a project. You can also export the data table in a few different ways: (1) you can export it as a data collection back to your library, (2) you can export the visible document as a CSV file on your local machine, and (3) you can export all of the documents to an excel file.
 
+[mainwindow_top_img](images/mainwindow_top_img.png)
+
 <p align="center">
 <img src="https://github.com/bsherin/tactic/blob/master/documentation_resources/images/mainwindow_top_img.png" width="750">
 </p>
