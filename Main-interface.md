@@ -2,7 +2,7 @@ The helpfully-titled "Main" interface is where you do the real work with Tactic.
 
 Use the Project menu to save the current state of a project. You can also export the data table in a few different ways: (1) you can export it as a data collection back to your library, (2) you can export the visible document as a CSV file on your local machine, and (3) you can export all of the documents to an excel file.
 
-[mainwindow_top_img](images/mainwindow_top_img.png)
+![mainwindow_top_img](images/mainwindow_top_img.png)
 
 There are some useful buttons at the top of the panel that holds the table. In the top-left corner is a button that shrinks the entire table down to a single small icon. This gives you more space to work with tiles. There's also a popup for selecting which document will be visible, and some search buttons.
 
