@@ -12,11 +12,15 @@ You can resize columns by clicking on the lines that separate them. You can also
 
 You can reposition tiles by clicking and dragging in the colored area at the top. You can also resize tiles by clicking and dragging in the lower right-hand corner.
 
-![](imgs/20160826-174851.png)
+![](imgs/20160829-122449.png)
 
-There are also buttons at the top of a tile. The button in the top-left corner shrinks the tile so that only the top panel is visible. The send-to-log button write a version of the tiles contents to the log, which is visible at the bottom of the  main interface. This will be just a copy of the tile's html unless the programmer of the tile has implemented an overriding method to write something different. (This is explained in the part of the documentation on creating tiles.)
+There are also buttons at the top of a tile. Some of these need some explanation. The **show container log** button displays, within the tile, the log of the docker container within which the tile runs. This will show everything that is written to stderr or stdout. If you use a ```print``` statment the output will appear there. (It's unfortunate that the word "log" means something different in this case.) 
 
-The "recreate from library" button need a bit of explanation. That refreshes the tile, but it does so by grabbing the current version of the code from the library. Then it reruns the tile, keeping the options the same. This is intended for the situation in which you are making changes to a tile's code, and then wanting to rerun it to see the effects.
+The **send to log** button writes a version of the tiles contents to the log, which is visible at the bottom of the  main interface. This will be just a copy of the tile's html unless the programmer of the tile has implemented an overriding method to write something different. (This is explained in the part of the documentation on creating tiles.)
+
+The **log parameters** button displays, in the log at the bottom of the screen, a table containing the values of the various options, as specified on the back of the tile.
+
+The **recreate from library**, refreshes the tile, but it does so by grabbing the current version of the code from the library. Then it reruns the tile, keeping the options the same. This is intended for the situation in which you are making changes to a tile's code, and then wanting to rerun it to see the effects.
 
 ## The Log
 
