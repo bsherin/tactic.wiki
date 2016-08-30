@@ -292,7 +292,7 @@ Returns html for a table given data in the form of a list of lists. The first ro
 ```python
     self.create_collection(name, doc_dict, doc_type="table"):
 ```
-Creates a new collection in the users resource library. **name** is the names for the new collection. **doc_type** specifies whether the type of the document is table or freeform. **doc_dict** is a dictionary in which the keys are names for the individual documents that will comprise the new collection. For freeform documents, the values of this dictionary are strings. For tables, the values are themselves a dictionary in which the keys are the row_ids.
+Creates a new collection in the user's resource library. **name** is the name for the new collection. **doc_type** specifies whether the type of the document is table or freeform. **doc_dict** is a dictionary in which the keys are names for the individual documents that will comprise the new collection. For freeform documents, the values of this dictionary are strings. For tables, the values are themselves a dictionary in which the keys are the row_ids.
 
 -------------------
 
