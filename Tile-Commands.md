@@ -1,4 +1,4 @@
-This is the second part of the Tile API. These are the commands that we want to make available to programmers of new tiles. 
+This is the second part of the Tile API. These are the commands that we want to make available to programmers of new tiles.
 
 Note that all of these need to be accessed from within a tile using self.function(). The reason is that each tile (each instance of `TileBase`) that is created contains contextual information about the environment in which it is operating. Keep in mind that a user might have multiple windows open and that there may be many users using the server at once. So tiles need to operate on their environment using the commands provided by `TileBase`, which in turn make use of this contextual information.
 
@@ -68,7 +68,7 @@ For freeform documents, the document is returned as a string.
 ```python
    self.get_document_data_as_list(document_name)
 ```
-Returns all of the data in the document represented as a list. 
+Returns all of the data in the document represented as a list.
 
 For table documents, each item corresponds to a row. For freeform documents, each item corresponds to a line.
 
@@ -158,7 +158,7 @@ Highlights the words in the target cell. Color dict has a dictionary that maps w
 ```python
     self.get_matching_rows(filter_function, document_name)
 ```
-For table docs, **filter\_function** should take a dict (corresponding to a row) as an argument, and should output a boolean. If document_name is missing or None then this will look across all documents in the collection. Returns a list of the matching rows. 
+For table docs, **filter\_function** should take a dict (corresponding to a row) as an argument, and should output a boolean. If document_name is missing or None then this will look across all documents in the collection. Returns a list of the matching rows.
 
 For freeform docs, **filter\_function** should take a string (corresponding to a line) as an argument, and should return a boolean. It returns a list of the matching lines.
 
@@ -171,13 +171,13 @@ Will cause the table to only display rows matching the filter_function. If docum
 ------------------
 ```python
     self.clear_table_highlighting()
-``` 
+```
 Clears a main table highlighting.
 
 ------------------
 ```python
     self.highlight_matching_text(text)
-``` 
+```
 Highlights matching text in the main table.
 
 ------------------
@@ -189,7 +189,7 @@ Will cause the table to display all rows. (Table documents only.)
 ------------------
 ```python
     self.apply_to_rows(func, document_name=None, cellchange=False)
-``` 
+```
 Applies the specified func to each row. func should expect a dict corresponding to the row as an input and it should return a dict corresponding to the modified row as output. If document_name is missing or None then this will apply to all documents in the collection.
 
 (Table documents only.)
@@ -247,6 +247,7 @@ For table documents, this shows the named document and selects the named row. Fo
 Returns the text currently highlighted by the user
 
 ------------------
+
 ```python
     self.log_it(html_string)
     self.dm(html_string)
@@ -255,12 +256,14 @@ Returns the text currently highlighted by the user
 Adds the given html to the log (formerly called the console). These commands all do the same thing. `display_message` and `dm` are the old names. `log_it` is the new name of the command that was added when the name of the console was change to log.
 
 ------------------
+
 ```python
     self.get_container_log()
 ```
 Returns, as a string, the current contents of the container log file. This is the log file of the container that holds the tile. All error messages go to this file. Also and print statements.
 
 ------------------
+
 ```python
     self.get_function_names(tag=None)
     self.get_class_names(tag=None)
@@ -268,6 +271,7 @@ Returns, as a string, the current contents of the container log file. This is th
 Returns a list of the available user function names or class names. This list can be restricted to those with the specified tag. These names can then be used to access the associated function or class with `get_user_function()` or `get_user_class()`.
 
 ------------------
+
 ```python
     self.get_user_list(list_name)
     self.get_pipe_value(pipe_name)
@@ -283,8 +287,15 @@ When a tile includes a list, pipe, function, or class as one of the options that
 ```
 Returns html for a table given data in the form of a list of lists. The first row is treated as the heading row. A title can optionally be given. click_type can be "word-clickable", "element-clickable", or "row-clickable". If it's word-clickable or element-clickable, then every <td> in the table is assigned the corresponding class, and hence will lead to generating a TileWordClick or TileElementClick event when clicked. If the click_type is row-clickable, then the <tr> of each row is assigned a row-clickable class (and will lead to the generation of TileRowClick events.)
 
+------------------
+
+```python
+    self.create_collection(name, doc_dict, doc_type="table"):
+```
+Creates a new collection in the users resource library. **name** is the names for the new collection. **doc_type** specifies whether the type of the document is table or freeform. **doc_dict** is a dictionary in which the keys are names for the individual documents that will comprise the new collection. For freeform documents, the values of this dictionary are strings. For tables, the values are themselves a dictionary in which the keys are the row_ids.
 
 -------------------
+
 ```python
     ColorMapper(bottom_val, top_val, color_palette_name)
     ColorMapper.color_from_val(val)
