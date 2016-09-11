@@ -1,20 +1,27 @@
-#### Projects that make Tactic work
+Tactic is built on a foundation of many free resources. 
 
+#### System
 * docker
-* Flask
-* Flask-Bootstrap
-* Flask-Login
-* Flask-SocketIO
-* Flask-SSLify
-* Flask-WTF
-* gevent
 * gunicorn
+* mongo
+
+#### Python-related
+* Flask, plus some supporting resources:
+-- Flask-Bootstrap
+-- Flask-Login
+-- Flask-SocketIO
+-- Flask-SSLify
+-- Flask-WTF
+* gevent
+* pymongo
+
+### Scientific computing in Python
 * matplotlib
 * nltk
 * numpy
-* pymongo
 * scikit-learn
 
+### Javascript
 * alertify
 * bootstrap
 * d3.js
