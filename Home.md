@@ -10,7 +10,7 @@ You might want to start with [Getting Started](Getting Started).
 
 Using Tactic
 
-* [Getting Started](Getting-Started)
+* [Getting Started](Getting-Started.md)
 * Using the resource library and repository
 * Working with the [Main interface](Main-interface)
 * Using the [Module Viewer](Module-Viewer)
@@ -37,3 +37,10 @@ Programming Tiles
 * [Matplotlib Figures](Matplotlib Figures)
 
 [Working With Code Resources](Working-With-Code-Resources)
+
+***
+
+#### Projects that make Tactic work
+
+Tactic makes use of a large number of excellent [open-source resources](open-source-resources) 
+
