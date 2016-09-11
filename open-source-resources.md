@@ -1,17 +1,12 @@
 Tactic is built on a foundation of many free resources. 
 
 #### System
-* docker
+* [docker](https://www.docker.com/)
 * gunicorn
 * mongo
 
 #### Python-related
-* Flask, plus some supporting resources:
--- Flask-Bootstrap
--- Flask-Login
--- Flask-SocketIO
--- Flask-SSLify
--- Flask-WTF
+* Flask, plus some supporting resources: Flask-Bootstrap, Flask-Login, Flask-SocketIO, Flask-SSLify, Flask-WTF
 * gevent
 * pymongo
 
