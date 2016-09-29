@@ -2,7 +2,7 @@ The helpfully-titled "Main" interface is where you do the real work with Tactic.
 
 Use the Project menu to save the current state of a project. You can also export the data table in a few different ways: (1) you can export it as a data collection back to your library, (2) you can export the visible document as a CSV file on your local machine, and (3) you can export all of the documents to an excel file.
 
-![mainwindow_top_img](images/mainwindow_top_img.png)
+![](imgs/20160929-094941.png)
 
 There are some useful buttons at the top of the panel that holds the table. In the top-left corner is a button that shrinks the entire table down to a single small icon. This gives you more space to work with tiles. There's also a popup for selecting which document will be visible, and some search buttons.
 
@@ -10,9 +10,11 @@ You can resize columns by clicking on the lines that separate them. You can also
 
 ## Working with tiles
 
-You can reposition tiles by clicking and dragging in the colored area at the top. You can also resize tiles by clicking and dragging in the lower right-hand corner.
+The other menus at the top of the main interface allow you to created analysis tiles. From the "word" menu, you can select the WordFreqDist option to create a tile.
 
-![](imgs/20160829-122449.png)
+![](imgs/20160929-095746.png)
+
+If you then click on the **show/hide options** button, you'll see the options for this tile. Fill these in and click submit to run the tile.
 
 There are also buttons at the top of a tile. Some of these need some explanation. The **show container log** button displays, within the tile, the log of the docker container within which the tile runs. This will show everything that is written to stderr or stdout. If you use a ```print``` statment the output will appear there. (It's unfortunate that the word "log" means something different in this case.) 
 
@@ -21,6 +23,8 @@ The **send to log** button writes a version of the tiles contents to the log, wh
 The **log parameters** button displays, in the log at the bottom of the screen, a table containing the values of the various options, as specified on the back of the tile.
 
 The **recreate from library**, refreshes the tile, but it does so by grabbing the current version of the code from the library. Then it reruns the tile, keeping the options the same. This is intended for the situation in which you are making changes to a tile's code, and then wanting to rerun it to see the effects.
+
+You can reposition tiles by clicking and dragging in the colored area at the top. You can also resize tiles by clicking and dragging in the lower right-hand corner.
 
 ## The Log
 

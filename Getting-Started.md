@@ -18,9 +18,12 @@ For table collecitons, data must be in the form of CSV, tsv, or plain text files
 
 Next click the corresponding import button.. You'll be prompted for a name for your new collection. After you hit return, the name of your new collection should appear in the list below.
 
+Also, before you try to do anything, you should head over to the "code" tab in your resource library. Then import some of the tokenizers from the repository.
+
 #### Working with your collection
 
 To view your collection, select it in the list and click the blue "Load" button. (You can also double_click.) A new web browser tab should open and you should see a table (or freeform document) with your data.
 
 ![](imgs/20160929-094320.png)
 
+Now, head over to the [Main interface](Main interface) section of the documention.
