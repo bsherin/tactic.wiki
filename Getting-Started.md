@@ -4,7 +4,7 @@ After you log in, you should be taken automatically to the resource management p
 
 The fastest way to get started with some data is to grab some public data from the shared repository, which provides resources that can be used anyone. Click "Show/Hide Repository". This will allow you to see resources in the repository.
 
-![blank_user_manage](images/blank_user_manage.png)
+![blank_user](imgs/20160929-092624.png)
 
 Select one of the data collections from the list that appears. Click "Copy to Library" and the collection will be added to your own personal library.
 
