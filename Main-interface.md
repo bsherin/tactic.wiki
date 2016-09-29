@@ -1,3 +1,10 @@
+
+* [The top parts](#the-top-parts)
+* [Working with tiles](#working-with-tiles)
+* [The log](#the-log)
+
+## The top parts
+
 The helpfully-titled "Main" interface is where you do the real work with Tactic. It's what you see when you load a data collection or a project. There is a menu bar at the top. The column menu can be used to hide columns, add new columns, or reorder columns. Note that hiding columns doesn't delete them, and selecting "unhide" from the column menu will make all hidden columns reappear. Hidden columns are also available to tiles.
 
 Use the Project menu to save the current state of a project. You can also export the data table in a few different ways: (1) you can export it as a data collection back to your library, (2) you can export the visible document as a CSV file on your local machine, and (3) you can export all of the documents to an excel file.
@@ -14,7 +21,9 @@ The other menus at the top of the main interface allow you to created analysis t
 
 ![](imgs/20160929-095746.png)
 
-If you then click on the **show/hide options** button, you'll see the options for this tile. Fill these in and click submit to run the tile.
+If you then click on the **show/hide options** button, you'll see the options for this tile. Fill these in and click submit to run the tile. Hint: If you don't see any choices in the tokenizer menu, go back to your library, to the "code" area, and copy some tokenizers from the repository. Another hint: In the "list" area of you resource library, you can also copy some additional word lists from the repository, as well as create your own.
+
+![](imgs/20160929-133108.png)
 
 There are also buttons at the top of a tile. Some of these need some explanation. The **show container log** button displays, within the tile, the log of the docker container within which the tile runs. This will show everything that is written to stderr or stdout. If you use a ```print``` statment the output will appear there. (It's unfortunate that the word "log" means something different in this case.) 
 
@@ -28,8 +37,10 @@ You can reposition tiles by clicking and dragging in the colored area at the top
 
 ## The Log
 
-At the bottom of the main interface is the log. The top of the log looks like this.
+At the bottom of the main interface is the log. The top of the log looks like this. Nice, huh!
 
-![console_top_img](images/console_top_img.png)
+![](imgs/20160929-133646.png)
 
 As mentioned above, if you click the log button on a tile, then the tile will send some sort of information to the log. That's useful for tracking what you're doing over time. The top of the Log has a button the can be used to add an editable text field to the bottom of the console. Note that the content of the Log is saved when a project is saved. In addition, there's a mysterious button that opens the log in a separate browser tab. The purpose of this separate viewer is to make it easier to capture the Log for use in other applications. For example, using Evernote's capture plugins for browsers produces nice results. It is possible to make some changes to the log in this separate tab. However, changes made there are *not* saved when you save the project.
+
+You can also use the log something like a runnable python console. If you click +code you'll get a panel where you can type in some python code. Then click the "run" button and the code will execute. The behavior is not exactly like the jupyter notebook in some important ways. First, will only see output if you explicitly include print statements in your code. Second, the console functions essentially like a tile. That means that you can write any code that you can write in a tile, which means you can test code here, and that you have access to the whole tile API. You can have as many of these little code panels as you like.
