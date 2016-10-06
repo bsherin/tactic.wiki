@@ -304,8 +304,10 @@ ColorMapper is a class for creating mappings between values and colors. ColorMap
 
 -------------------
 
-## Imported libraries
+## Libraries that are available to you in tiles
 
 * nltk
 * numpy
 * matplotlib
+* sklearn
+* gensim
