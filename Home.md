@@ -13,8 +13,9 @@ Using Tactic
 * [Getting Started](Getting-Started.md)
 * Using the resource library and repository
 * Working with the [Main interface](Main-interface)
-* Using the [Module Viewer](Module-Viewer)
+* Using the [Module Viewer](Module-Viewer) or the [Tile Creator](Tile-Creator)
     * [Keyboard Shortcuts](Module-Viewer-Keyboard-Shortcuts)
+    
 * [Which tiles are available when](Which-tiles-are-available-when)
 
 [Running your own Tactic server](Running-your-own-Tactic-server)

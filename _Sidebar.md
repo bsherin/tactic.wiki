@@ -4,6 +4,7 @@ Using Tactic
 * [Main interface](Main interface)
 * [Module Viewer](Module Viewer)
     * [Keyboard Shortcuts](Module Viewer Keyboard Shortcuts)
+* [Tile Creator](Tile-Creator)
 * [Which tiles are available when](Which tiles are available when)
 
 [Running your own Tactic server](Running your own Tactic server)
