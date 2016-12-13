@@ -10,7 +10,7 @@ You might want to start with [Getting Started](Getting Started).
 
 Using Tactic
 
-* [Getting Started](Getting-Started.md)
+* [Getting Started](Getting-Started)
 * Using the resource library and repository
 * Working with the [Main interface](Main-interface)
 * Using the [Module Viewer](Module-Viewer) or the [Tile Creator](Tile-Creator)
