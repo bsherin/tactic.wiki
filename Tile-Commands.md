@@ -207,14 +207,14 @@ MplFigure subclasses that are available now are:
 ```
 Makes a simple line plot.
 
-***
+------------------
 
 ```python
     ArrayHeatmap(data_array, palette_name, **kwargs)
 ```
 Available keyword args are: title, value_range, xticks, xlabels, yticks, labels.
 
-***
+------------------
 
 ```python
     self.create_figure_html(MplFigureInstance)
