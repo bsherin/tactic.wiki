@@ -1,9 +1,12 @@
-Keyboard shortcuts for the module viewer. These are just copied from here: https://codemirror.net/doc/manual.html#commands
+Keyboard shortcuts for the module viewer. These are mosly just copied from here: https://codemirror.net/doc/manual.html#commands
 
 <dl>
 
+      <dt class="command" id="command_autocomplete"><code><strong>autocomplete</strong></code><span class="keybinding">Ctrl-Space (PC), Ctrl-Space (Mac)</span></dt>
+      <dd>Bring up the autocomplete widget.</dd>
+      
       <dt class="command" id="command_search"><code><strong>search</strong></code><span class="keybinding">Ctrl-S (PC), Cmd-S (Mac)</span></dt>
-      <dd>Select the whole content of the editor.</dd>
+      <dd>Search the whole content of the editor.</dd>
 
       <dt class="command" id="command_selectAll"><code><strong>selectAll</strong></code><span class="keybinding">Ctrl-A (PC), Cmd-A (Mac)</span></dt>
       <dd>Select the whole content of the editor.</dd>
