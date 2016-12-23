@@ -2,15 +2,15 @@ Using Tactic
 * [Getting Started](Getting Started)
 * Resource library
 * [Main interface](Main interface)
-* [Module Viewer](Module Viewer)
+* Creating Tiles
+    * [Tile Creator](Tile-Creator)
+        * [Creating the new tile](Tile-Creator#creating-the-new-tile)
+        * [Writing the tile body](Tile-Creator#writing-the-tile-body)
+        * [Specifying tile resources](Tile-Creator#specifying-tile-resources)
+    * [Module Viewer](Module Viewer)
     * [Keyboard Shortcuts](Module Viewer Keyboard Shortcuts)
-* [Tile Creator](Tile-Creator)
-    * [Creating the new tile](Tile-Creator#creating-the-new-tile)
-    * [Writing the tile body](Tile-Creator#writing-the-tile-body)
-    * [Specifying tile resources](Tile-Creator#specifying-tile-resources)
-* [Which tiles are available when](Which tiles are available when)
 
-[Running your own Tactic server](Running your own Tactic server)
+* [Which tiles are available when](Which tiles are available when)
 
 Programming Tiles
 
@@ -32,3 +32,5 @@ Programming Tiles
     * How to use import statements in tiles
 
 [Working With Code Resources](Working-With-Code-Resources)
+
+[Running your own Tactic server](Running your own Tactic server)

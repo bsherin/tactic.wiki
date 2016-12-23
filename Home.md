@@ -13,14 +13,16 @@ Using Tactic
 * [Getting Started](Getting-Started)
 * Using the resource library and repository
 * Working with the [Main interface](Main-interface)
-* Using the [Module Viewer](Module-Viewer) or the [Tile Creator](Tile-Creator)
-    * [Keyboard Shortcuts](Module-Viewer-Keyboard-Shortcuts)
+* Making your own tiles:
+    * The [Tile Creator](Tile-Creator) is a scaffolded interface for building your own tiles.
+    * The [Module Viewer](Module-Viewer) is the tool for building tiles for advanced users. 
+    * The same [Keyboard Shortcuts](Module-Viewer-Keyboard-Shortcuts) work in both.
     
 * [Which tiles are available when](Which-tiles-are-available-when)
 
 [Running your own Tactic server](Running-your-own-Tactic-server)
 
-Programming Tiles
+Some details on programming Tiles
 
 * [Tile Structure](Tile-Structure)
     * [Tile Options](Tile-Structure#options)

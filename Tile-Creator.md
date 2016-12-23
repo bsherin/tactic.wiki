@@ -53,6 +53,8 @@ There is also some help pertaining to these commands built into the Creator wind
 the command documentation. Also, at the very top of the big box for typing your code are popup lists 
 that contain the tile commands. These paste the relevant command directly into your code.
 
+You can use these [Keyboard Shortcuts](Module-Viewer-Keyboard-Shortcuts) within the box containing your code.
+
 ![](imgs/top-render-content.png)
 
 Finally, typing **ctrl-space** while in the code area brings up the autocomplete widget. 
@@ -104,14 +106,14 @@ get contains only the name of the selected resource. To extract the value you ha
 commands described [here](Tile-Commands#other). For example `self.get_user_list(list_name)` returns the actual
 list referred to.
 
+### exports
+You can also specifythe name of variables that will be **exports** for your tile. (Exported variables are 
+available as pipes to other tiles. Note that these must be instance variables assigned values in your code
+in this manner `self.variable_name =  ...`. )
 
-You can also specifythe name of variables that will be **exports** for your tile. (Exported variables are available as pipes
-to other tiles. Note that these must be instance variables assigned values in your code
-in this manner `self.option_name =  ...`. )
+### methods
 
 The **methods** tab displays additional methods defined within a tile class. 
 This is for advanced users. But if you use the tile creator to look at existing 
-tiles they will often have methods that are visible hear.
+tiles they will often have methods that are visible here.
 
-As in the module viewer, you can get a quick view of the API by clicking the "Show API" button. 
-This will give you a little browsable view at the right.
