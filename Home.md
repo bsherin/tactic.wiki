@@ -11,7 +11,7 @@ You might want to start with [Getting Started](Getting Started).
 Using Tactic
 
 * [Getting Started](Getting-Started)
-* Using the resource library and repository
+* Using the resource library and repository [not written yet]
 * Working with the [Main interface](Main-interface)
 * Making your own tiles:
     * The [Tile Creator](Tile-Creator) is a scaffolded interface for building your own tiles.

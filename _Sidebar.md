@@ -1,19 +1,18 @@
-Using Tactic
+Basics
 * [Getting Started](Getting Started)
 * Resource library
 * [Main interface](Main interface)
-* Creating Tiles
-    * [Tile Creator](Tile-Creator)
-        * [Creating the new tile](Tile-Creator#creating-the-new-tile)
-        * [Writing the tile body](Tile-Creator#writing-the-tile-body)
-        * [Specifying tile resources](Tile-Creator#specifying-tile-resources)
+
+Creating Tiles
+* [Tile Creator](Tile-Creator)
+* [Creating the new tile](Tile-Creator#creating-the-new-tile)
+* [Writing the tile body](Tile-Creator#writing-the-tile-body)
+* [Specifying tile resources](Tile-Creator#specifying-tile-resources)
     * [Module Viewer](Module Viewer)
     * [Keyboard Shortcuts](Module Viewer Keyboard Shortcuts)
-
 * [Which tiles are available when](Which tiles are available when)
 
-Programming Tiles
-
+Tile programming details
 * [Tile Structure](Tile-Structure)
     * [Tile Options](Tile-Structure#options)
     * [Category, exports, inits, save_attrs](Tile-Structure#category-exports-inits-save_attrs)
