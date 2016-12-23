@@ -13,9 +13,9 @@ Using Tactic
 * [Getting Started](Getting-Started)
 * Using the resource library and repository [not written yet]
 * Working with the [Main interface](Main-interface)
-* Making your own tiles:
-    * The [Tile Creator](Tile-Creator) is a scaffolded interface for building your own tiles.
-    * The [Module Viewer](Module-Viewer) is the tool for building tiles for advanced users. 
+* [Making](Making-Tiles) your own tiles:
+    * The [Tile Creator](Tile-Creator) is a scaffolded interface for building tiles.
+    * The [Module Viewer](Module-Viewer) is the tool-building tool for more advanced python programmers. 
     * The same [Keyboard Shortcuts](Module-Viewer-Keyboard-Shortcuts) work in both.
     
 * [Which tiles are available when](Which-tiles-are-available-when)

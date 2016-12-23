@@ -3,12 +3,13 @@ Basics
 * Resource library
 * [Main interface](Main interface)
 
-Creating Tiles
+[Making Tiles](Making-Tiles)
 * [Tile Creator](Tile-Creator)
-* [Creating the new tile](Tile-Creator#creating-the-new-tile)
-* [Writing the tile body](Tile-Creator#writing-the-tile-body)
-* [Specifying tile resources](Tile-Creator#specifying-tile-resources)
-    * [Module Viewer](Module Viewer)
+    * [Creating the new tile](Tile-Creator#creating-the-new-tile)
+    * [Writing the tile body](Tile-Creator#writing-the-tile-body)
+    * [Specifying tile resources](Tile-Creator#specifying-tile-resources)
+    * [Creating a matplotlib tile](Tile-Creator#creating-matplotlib-tiles)
+* [Module Viewer](Module Viewer)
     * [Keyboard Shortcuts](Module Viewer Keyboard Shortcuts)
 * [Which tiles are available when](Which tiles are available when)
 

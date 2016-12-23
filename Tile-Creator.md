@@ -117,3 +117,13 @@ The **methods** tab displays additional methods defined within a tile class.
 This is for advanced users. But if you use the tile creator to look at existing 
 tiles they will often have methods that are visible here.
 
+# Creating Matplotlib Tiles
+
+You can use the Tile Creator to make tiles that display matplotlib figures. If you open an existing
+matplotlib figure or create a new one from your resource manager, then the Tile Creator opens
+with a slightly different interface. Rather than having one large box for code on the left, there
+are two. The bottom one holds the code for the `render_content` method. The other holds the
+code for the `draw_plot` method, which all matplotlib tiles must have. 
+
+This is explained a bit [here](Matplotlib-Tiles).
+
