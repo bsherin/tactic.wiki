@@ -1,13 +1,10 @@
-This is an alternative interface to the Module Viewer, which provides a more scaffolded environment
-for creating tiles. Read this warning befor using it.
+# The Tile Creator
 
-**Warning: The Tile Creator is new and can muck up existing tiles.
- When editing an existing tile you should first make a copy of the tile.**
+The Tile Creator is the  editor that provides a more scaffolded environment for creating and
+editing tiles. As explained in the [introduction to making tiles](Making-Tiles), **the tile creator
+is new and can garble existing tiles**. So, use it with care. 
+When editing an existing tile you might wnat to first make a copy of the tile.
 
-Here's the issue: The Tile Creator works by parsing the raw code for a tile class. This won't always work perfectly, 
-and not all elements of existing tile classes are captured. Then, when a tile is saved from the Tile Creator,
-it merges the various elements into the raw code for the tile class. That also doesn't work perfectly
-in all cases.
 
 ## Creating the new tile
 
