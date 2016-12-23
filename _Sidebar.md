@@ -5,6 +5,9 @@ Using Tactic
 * [Module Viewer](Module Viewer)
     * [Keyboard Shortcuts](Module Viewer Keyboard Shortcuts)
 * [Tile Creator](Tile-Creator)
+    * [Creating the new tile](Tile-Creator#creating-the-new-tile)
+    * [Writing the tile body](Tile-Creator#writing-the-tile-body)
+    * [Specifying tile resources](Tile-Creator#specifying-tile-resources)
 * [Which tiles are available when](Which tiles are available when)
 
 [Running your own Tactic server](Running your own Tactic server)

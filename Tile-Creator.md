@@ -9,20 +9,103 @@ and not all elements of existing tile classes are captured. Then, when a tile is
 it merges the various elements into the raw code for the tile class. That also doesn't work perfectly
 in all cases.
 
-A little bit about how to use it:
+## Creating the new tile
 
+With that said, here's how to create a new tile with the creator:
+
+Go to the **tiles** tab of your resource library and click **new in creator: StandardTile**. 
+
+![](imgs/new-in-creator.png)
+
+When prompted give your tile some sort of useful name. Then you should see something that
+looks like this:
+
+![](imgs/creator-first-open.png)
+
+
+## Writing the tile body
 The large box on the left-hand side is where you write the code that will be the `render_content` method
-in your new tile. In short, what you need to understand is that this bit of code must return the html
+in your new tile. In short, what you need to understand is that this bit of python code must return the html
 that will be displayed in your tile. Thus, the last line in the box should be a `return` statement.
+
+So, for example, if you change the content of the box to be:
+
+```python
+new_html = "hello world"
+return new_html
+```
+Then you will have a tile that simply prints "hello world" on its face.
+
+Remember that the text you display can be any valid html and will be displayed as such. 
+So, for example, if you instead write this:
+
+```python
+new_html = "<b>hello world</b>"
+return new_html
+```
+
+Then you'll instead have a tile that display "hello world" in bold text.
+
+In writing your tile, you have access to a number of tactic-specific commands that, for example, give you access
+to your data. These are described in some detail here: [Tile Commands](Tile-Commands). 
+There is also some help pertaining to these commands built into the Creator window. If you click on
+"Show API" at the top fo the Creator view the resource area will be replaced by a compressed version of
+the command documentation. Also, at the very top of the big box for typing your code are popup lists 
+that contain the tile commands. These paste the relevant command directly into your code.
+
+![](imgs/top-render-content.png)
+
+Finally, typing **ctrl-space** while in the code area brings up the autocomplete widget. 
+This will prompt you with various useful possibilities, including the Tile Commands
+
+You can also import and make use of a number of scientific libraries including 
+
+* nltk
+* numpy
+* matplotlib
+* sklearn
+* gensim
+
+Go to the relevant web sites for documentation on these libraries.
+
+## Specifying tile resources
 
 The area on the right-hand side of the interface allows you to create and edit various resources 
 and metadata for your tile.
 
 ![](imgs/creator-right.png)
 
+### metadata
+
+The **metadata** is where you specify a bit of metadata for your tile. 
+The "Category" field determines the menu under which your tile will appear in the main project environment.
+
+### options
+
 The **options** tab is where you specify [Tile Options](Tile-Structure#options) that will appear on 
-back of your tile. These are referred to in your code as `self.option_name`. You can also specify
-the name of variables that will be **exports** for your tile. (Exported variables are available as pipes
+back of your tile. Here I have clicked on the options tab and then used the form at the bottom
+to create an option called "some_user_text".
+
+![](imgs/options-tab.png)
+
+
+These option can now be referred to in the tile code as `self.some_user_text`. 
+So if you then change your code to be:
+
+```python
+new_html = "<b>" + self.some_user_text + "</b>"
+return new_html
+```
+
+There are many different types of options as described here: [Tile Options](Tile-Structure#options). 
+there's an extra step required in making use of some of these options
+(**list_select**,  **pipe_select**, **function_select**, **class_select**). In these options, the variable you 
+get contains only the name of the selected resource. To extract the value you have to use one of the tile 
+commands described [here](Tile-Commands#other). For example `self.get_user_list(list_name)` returns the actual
+list referred to.
+
+
+You can also specifythe name of variables that will be **exports** for your tile. (Exported variables are available as pipes
 to other tiles. Note that these must be instance variables assigned values in your code
 in this manner `self.option_name =  ...`. )
 
