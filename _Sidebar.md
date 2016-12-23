@@ -1,6 +1,8 @@
-[Home](home)
+
 
 Basics
+
+[Home](home)
 * [Getting Started](Getting Started)
 * Resource library
 * [Main interface](Main interface)
