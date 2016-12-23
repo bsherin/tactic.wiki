@@ -1,6 +1,6 @@
 As explained in [the introduction to making tiles](Making-Tiles), this is the tile editor that
-that doesn't have any bells and whistled. It's mainly just a text editor for code. This is 
-mostly pretty self-explanatory, as far as the interface here goes. But when writing your tiles 
+provides minimal scaffolds. It's mainly just a text editor for your tile code. 
+The interface is pretty much self-explanatory. But when writing your tiles 
 you'll want to refer heavily to the relevant sections of this wiki. This mainly means the
 section on [Tile Structure](Tile-Structure) and the section on [Tile Commands](Tile-Commands)
 
