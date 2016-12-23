@@ -20,8 +20,6 @@ Using Tactic
     
 * [Which tiles are available when](Which-tiles-are-available-when)
 
-[Running your own Tactic server](Running-your-own-Tactic-server)
-
 Some details on programming Tiles
 
 * [Tile Structure](Tile-Structure)
@@ -40,6 +38,8 @@ Some details on programming Tiles
 * [Matplotlib Figures](Matplotlib Figures)
 
 [Working With Code Resources](Working-With-Code-Resources)
+
+[Running your own Tactic server](Running-your-own-Tactic-server)
 
 ***
 
