@@ -1,3 +1,5 @@
+[Home](home)
+
 Basics
 * [Getting Started](Getting Started)
 * Resource library
