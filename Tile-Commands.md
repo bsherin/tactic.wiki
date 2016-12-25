@@ -288,9 +288,9 @@ When a tile includes a list, pipe, function, or class as one of the options that
 Returns html for a table given data in the form of a list of lists. 
 The first row is treated as the heading row. 
 A title can optionally be given. `click_type` can be `"word-clickable"`, `"element-clickable"`, or `"row-clickable"`. 
-If it's word-clickable or element-clickable, then every <td> in the table is assigned the corresponding class, 
+If it's word-clickable or element-clickable, then every cell in the table is assigned the corresponding class, 
 and hence will lead to generating a TileWordClick or TileElementClick event when clicked. 
-If the click_type is row-clickable, then the <tr> of each row is assigned a row-clickable 
+If the click_type is row-clickable, then the row is assigned a row-clickable 
 class (and will lead to the generation of TileRowClick events.) These various events can then be handled by the 
 appropriate handlers in a tile: `handled_tile_word_click`, `handle_tile_element_click`, or `handle_tile_row_click`.
 
