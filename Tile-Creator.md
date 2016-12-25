@@ -1,5 +1,3 @@
-# The Tile Creator
-
 The Tile Creator is the  editor that provides a more scaffolded environment for creating and
 editing tiles. As explained in the [introduction to making tiles](Making-Tiles), **the tile creator
 is new and can garble existing tiles**. So, use it with care. 

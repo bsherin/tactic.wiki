@@ -1,4 +1,4 @@
-# Making your own tiles: Introduction
+## Introduction
 You can totally make your own tiles. Tactic tiles are represented as python classes.
 You can, if you want, write the files in the editor of your choice and then upload them to
 your tactic resource library. But most often you will use one of the online editors that are part
