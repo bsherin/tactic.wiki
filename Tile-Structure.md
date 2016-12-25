@@ -1,6 +1,8 @@
-Every user tile is a subclass of `TileBase`, which is itself a subclass of `gevent.Greenlet`. Each tile has a queue to which events are added by the system. It periodically checks this queue to for events to handle.
+Every user tile is a subclass of `TileBase`, which is itself a subclass of `gevent.Greenlet`. 
+Each tile has a queue to which events are added by the system. It periodically checks this queue to for events to handle.
 
-The simplest user tile subclasses `TileBase` and includes a method named `render_content`. This method will be called by the system whenever the tile receives a RefreshTile event from the system.
+The simplest user tile subclasses `TileBase` and includes a method named `render_content`. 
+This method will be called by the system whenever the tile receives a RefreshTile event from the system.
 
 ``` python
     @user_tile
@@ -10,7 +12,7 @@ The simplest user tile subclasses `TileBase` and includes a method named `render
             return new_html
 ```
 
-The method render_template should return html that will be displayed in the body of the tile. The decorator `@user_tile` informs the system that the following class is a tile that should be displayed in the menu of user tiles available for the user.
+The method `render_conent` should return html that will be displayed in the body of the tile. The decorator `@user_tile` informs the system that the following class is a tile that should be displayed in the menu of user tiles available for the user.
 
 A more elaborate tile might look like this:
 
