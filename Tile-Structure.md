@@ -43,6 +43,7 @@ The new ingredient here is options. Each tile can include a property named 'opti
 * *column_select*. Displays a popup list with the names of the columns in the table.
 * *document_select*. Displays a popup list with the names of the documents in the collection.
 * *list_select*. Displays a popup list of the users lists.
+* *collection_select*. Displays a popup list of the users data collection.
 * *palette_select*. Displays a popup list of available matplotlib color palettes. These can be used in tandem with with ColorMapper.
 * *pipe_select*. Displays a popup list of available variables exported by other tiles.
 * *custom_list*. Displays a popup list of special list. Requires an extra attribute in option dict named "special_list."

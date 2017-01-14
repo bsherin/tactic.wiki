@@ -277,8 +277,13 @@ Returns a list of the available user function names or class names. This list ca
     self.get_pipe_value(pipe_name)
     self.get_user_function(function_name)
     self.get_user_class(class_name)
+    self.get_user_collection(collection_name)
 ```
-When a tile includes a list, pipe, function, or class as one of the options that appears on the back of a tile, then update_options places the name of the relevant resource in the attribute made available to the tile. These commands return the object associated with the name.
+When a tile includes a list, pipe, function, class, collection as one of the options that appears on the back of a tile, 
+then update_options places the name of the relevant resource in the attribute made available to the tile. 
+These commands return the object associated with the name.
+
+You can also use these commands on their own if you happen to know, in advance, the name of one of yoru resources.
 
 ------------------
 
