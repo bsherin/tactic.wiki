@@ -100,7 +100,10 @@ I suspect that a large fraction of user tiles will look like the second example 
 * *LogTile*. This event is generated when the user clicks the log button near the top right corner of the tile. When this is generated, TileBase calls `handle_log_tile()`. By default this uses `self.log_it()` to write the current html on the tile's face to the log.
 * *TileTextAreaChange*. This event is generated when the user changes the contents of a textarea DOM element on the front of the tile. When this event is generated, TileBase call 'handle_textarea_change(value)' where value is the current contents of the text area. By default, this does nothing.
 * *CellChange*. This event is generated when the user changes the content of a cell in the table. When it receives this event, it calls `handle_cell_change(column_header, row_index, old_content, new_content, doc_name)`. column\_header is the name of the column; row\_index is the row number; old\_content is the text that was previously in the cell; new\_content is the new text in the cell.
-* *TextSelect*. This event is generated when the user highlights text in a cell. TileBase calls `handle_text_select(selected_text, doc_name, active_row_index)`. By default this does nothing.
+* *TextSelect*. This event is generated when the user highlights text in a cell. 
+TileBase calls `handle_text_select(selected_text)`. By default this does nothing.
+* *DocChange*. This event is generated when the changes the document that is visible in the table. 
+TileBase calls `handle_doc_change(doc_name)`. By default this does nothing.
 * *PipeUpdate*. This event is generated when a pipe property (a tile’s exported property value) is updated. It calls `handle_pipe_update(pipe_name)`. (I think this might not be implemented yet.)
 * *TileWordClick*. This event is generated when the user clicks on a word anywhere on the front of a tile. (I think the text has to be on an element of class .word-clickable.) This calls `handle_tile_word_click(clicked_word, doc_name, active_row_index)`. By default this searches the visible table for any appearances of click\_word and highlights them.
 * *TileRowClick*. Generated when user clicks a table cell on a tile that is of class .row-clickable. This calls `handle_tile_row_click(clicked_row, doc_name, active_row_index)`. clicked_row has a list of text of the cells in the row.
