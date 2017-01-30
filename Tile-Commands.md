@@ -108,7 +108,14 @@ Get all contents of a column as a list. If document_name is not provided or is N
 ```python
     self.get_column_data_dict(column_name)
 ```
-Returns a dictionary. The keys of the dictionary are the document names. Each value is a list corresponding to the values in column_name for the document. (Table documents only.)
+Returns a dictionary. The keys of the dictionary are the document names. Each value is a list corresponding to the 
+values in column_name for the document. (Table documents only.)
+
+------------------
+```python
+    self.get_document_metadata(document_name)
+```
+Returns a the document-level metadata for the given document. Returns a dict.
 
 ------------------
 
@@ -137,6 +144,13 @@ For freeform documents, **new_data** should be a string.
 ```    
 Sets the column in a document using column_data. column_data can be either a dict or a list. If it's a dict, then the keys are interpreted as the row_id. If it's a list, then the ordinal position in the list is interpreted as the row_id. (Table documents only.)
 
+------------------
+```python
+    self.set_document_metadata(document_name, metadata_dict)
+```
+Sets the document_level metadata for the given document. **metadata_dict** should be a dictionary.
+Note that certain keys are reserved and cannot appear as keys in the metadata dict: "_id", "file_id", "name", 
+"my_class_for_recreate", "table_spec", "data_text", "length", "data_rows","header_list", "number_of_rows".
 
 ------------------
 ```python
