@@ -17,7 +17,7 @@ Using Tactic
     * The [Tile Creator](Tile-Creator) is a scaffolded interface for building tiles.
     * The [Module Viewer](Module-Viewer) is the tool-building tool for more advanced python programmers. 
     * The same [Keyboard Shortcuts](Module-Viewer-Keyboard-Shortcuts) work in both.
-    
+    * The [Tile Version History](Tile-Version-History) machinery built into Tactic might save you (if it actually works).
 * [Which tiles are available when](Which-tiles-are-available-when)
 
 Some details on programming Tiles
