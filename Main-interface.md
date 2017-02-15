@@ -37,7 +37,7 @@ You can reposition tiles by clicking and dragging in the colored area at the top
 
 ## The Log
 
-At the bottom of the main interface is the log. The top of the log looks like this. Nice, huh!
+At the bottom of the main interface, on the left, is the log. The top of the log looks like this. Nice, huh!
 
 ![](imgs/20160929-133646.png)
 
@@ -46,3 +46,25 @@ As mentioned above, if you click the log button on a tile, then the tile will se
 You can also use the log something like a runnable python console. If you click +code you'll get a panel where you can type in some python code. Then click the "run" button and the code will execute. (Command-enter also works.) The behavior is not exactly like the jupyter notebook in some important ways. First, will only see output if you explicitly include print statements in your code. Second, the console functions essentially like a tile. That means that you can write any code that you can write in a tile, which means you can test code here, and that you have access to the whole tile API. You can have as many of these little code panels as you like.
 
 Also, like a tile, output here is treated as html. So you might need to add html tags to get the output that you want. This means you might want to wrap your output in *pre* tags.
+
+## The Exports Viewer
+
+At the bottom of the main inteface, on the right, is the exports viewer.
+It is possibly the most useful thing in the entire universe. 
+If you have read about tiles, you'll recall that tiles can declare that some of their variables are 
+available for access by other tiles via pipes. In order to figure out what's going on in a project, it's
+often helpful to be able to poke around inside these exported variables. That's what the exports viewer allows you to do.
+
+![](imgs/export_viewer.png)
+
+The figure above explains what the various parts of the interface do. There's a popup list that lets
+you select which variable you want to view. To actually see it's contents after selecting it,
+you have to click the "Eval" button. The refresh button at the top left refreshes 
+what you see in the heading of the panel. This might be necessary, for example, after running
+the tile in which the selected export appears. Note that you might still need to click Eval to see the
+most current contents of this export.
+
+The text box in the heading allows you to further specify how the variable is evluated. For example, the export
+shown in the figure is a list with 301 elements. But we might only need to see the first element of 
+the list to get a sense for what's there. So we can type a "tail" into the next box, just like you
+might type after the name of the variable in Python code. That's what I've done in the figure.
