@@ -2,6 +2,7 @@
 * [The top parts](#the-top-parts)
 * [Working with tiles](#working-with-tiles)
 * [The log](#the-log)
+* [The exports viewer](#the-exports-viewer)
 
 ## The top parts
 

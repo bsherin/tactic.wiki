@@ -6,6 +6,10 @@ Basics
 * [Getting Started](Getting Started)
 * Resource library
 * [Main interface](Main interface)
+    * [The top parts](Main-interface#the-top-parts)
+    * [Working with tiles](Main-interface#working-with-tiles)
+    * [The log](Main-interface#the-log)
+    * [The exports viewer](Main-interface#the-exports-viewer)
 
 [Making Tiles](Making-Tiles)
 * [Tile Creator](Tile-Creator)
