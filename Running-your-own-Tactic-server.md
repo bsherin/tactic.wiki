@@ -69,9 +69,10 @@ If it starts, but gives an error message or two, count your blessings and go on 
 
 (9) Go to a browser and enter 0.0.0.0:5000. You should see the prompt to log in. 
 Since there aren't any user accounts, you can't log in yet. So, click the "register' button to create an account. 
-The first thing you should do is to create an account with the username "repository" since this is essentially the admin account. 
-If you set ANYONE_CAN_REGISTER=False then the repository user can still create new accounts, but no one else can.
+The first thing you should do is to create an account with the username "admin." That's the administration account. 
+The other special account is called "repository." This is where the shared resources live.
+If you set ANYONE_CAN_REGISTER=False then the admin user can still create new accounts, but no one else can.
 
 (10) One remaining problem is that the repository on your local machine isn't populated. 
 There's no simple fix for this right now. The right fix might be to allow a local server to still use 
-a remote repository.
+a remote repository. But that isn't implemented.
