@@ -122,3 +122,20 @@ code for the `draw_plot` method, which all matplotlib tiles must have.
 
 This is explained a bit [here](Matplotlib-Tiles).
 
+# Creating D3 Tiles
+
+You can also use the Tile Creator to make tiles that display interactive D3 figures. If you open an existing
+D3 figure or create a new one from your resource manager, then the Tile Creator opens
+with a slightly different interface. Rather than having one large box for code on the left, there
+are two. The bottom one holds the `render_content` method. The top one holds a javascript function 
+which must be of the form:
+
+```javascript
+function (selector, w, h, arg_dict) {
+}
+```
+Also, `render_content` must return a dictionary of arguments that will be passed to the javascript
+function in `arg_dict`.
+
+This is explained a bit [here](D3-Tiles).
+
