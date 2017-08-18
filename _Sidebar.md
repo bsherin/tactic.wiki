@@ -21,7 +21,7 @@ Basics
 * [Module Viewer](Module-Viewer)
     * [Keyboard Shortcuts](Module-Viewer-Keyboard-Shortcuts)
 * [Tile Version History](Tile-Version-History)
-* [Which tiles are available when](Which tiles are available when)
+* [Which tiles are available when](Which-tiles-are-available-when)
 
 Tile programming details
 * [Tile Structure](Tile-Structure)
