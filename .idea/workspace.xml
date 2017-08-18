@@ -4,6 +4,7 @@
     <list default="true" id="ffcef146-df1b-436c-b546-e0721a52cc94" name="Default" comment="">
       <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
       <change type="MODIFICATION" beforePath="$PROJECT_DIR$/Making-Tiles.md" afterPath="$PROJECT_DIR$/Making-Tiles.md" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/_Sidebar.md" afterPath="$PROJECT_DIR$/_Sidebar.md" />
     </list>
     <ignored path="tactic.wiki.iws" />
     <ignored path=".idea/workspace.xml" />
@@ -49,12 +50,12 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="Making-Tiles.md" pinned="false" current-in-tab="true">
+      <file leaf-file-name="Making-Tiles.md" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/Making-Tiles.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="240">
-                <caret line="15" column="67" lean-forward="false" selection-start-line="15" selection-start-column="67" selection-end-line="15" selection-end-column="67" />
+              <first_editor relative-caret-position="256">
+                <caret line="16" column="0" lean-forward="true" selection-start-line="16" selection-start-column="0" selection-end-line="16" selection-end-column="0" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -62,12 +63,26 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="Running-your-own-Tactic-server.md" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/Running-your-own-Tactic-server.md">
+      <file leaf-file-name="blank_user_manage.png" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/images/blank_user_manage.png">
+          <provider selected="true" editor-type-id="images">
+            <state />
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="20160826-174452.png" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/imgs/20160826-174452.png">
+          <provider selected="true" editor-type-id="images">
+            <state />
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="Tile-Creator.md" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/Tile-Creator.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="1152">
-                <caret line="72" column="51" lean-forward="false" selection-start-line="72" selection-start-column="51" selection-end-line="72" selection-end-column="51" />
+              <first_editor relative-caret-position="2256">
+                <caret line="141" column="0" lean-forward="true" selection-start-line="141" selection-start-column="0" selection-end-line="141" selection-end-column="0" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -114,25 +129,12 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="Main-interface.md" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/Main-interface.md">
-          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-            <state split_layout="SPLIT">
-              <first_editor relative-caret-position="16">
-                <caret line="1" column="0" lean-forward="false" selection-start-line="1" selection-start-column="0" selection-end-line="4" selection-end-column="43" />
-                <folding />
-              </first_editor>
-              <second_editor />
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file leaf-file-name="_Sidebar.md" pinned="false" current-in-tab="false">
+      <file leaf-file-name="_Sidebar.md" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/_Sidebar.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="304">
-                <caret line="19" column="26" lean-forward="false" selection-start-line="19" selection-start-column="26" selection-end-line="19" selection-end-column="58" />
+              <first_editor relative-caret-position="678">
+                <caret line="46" column="64" lean-forward="true" selection-start-line="46" selection-start-column="64" selection-end-line="46" selection-end-column="64" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -165,11 +167,11 @@
         <option value="$PROJECT_DIR$/Running-your-own-Tactic-server.md" />
         <option value="$PROJECT_DIR$/Module-Viewer-Keyboard-Shortcuts.md" />
         <option value="$PROJECT_DIR$/Matplotlib-Tiles.md" />
-        <option value="$PROJECT_DIR$/_Sidebar.md" />
         <option value="$PROJECT_DIR$/D3-Tiles.md" />
         <option value="$PROJECT_DIR$/Tile-Creator.md" />
         <option value="$PROJECT_DIR$/open-source-resources.md" />
         <option value="$PROJECT_DIR$/Making-Tiles.md" />
+        <option value="$PROJECT_DIR$/_Sidebar.md" />
       </list>
     </option>
   </component>
@@ -180,8 +182,8 @@
     <sorting>DEFINITION_ORDER</sorting>
   </component>
   <component name="ProjectFrameBounds">
-    <option name="x" value="202" />
-    <option name="y" value="225" />
+    <option name="x" value="-12" />
+    <option name="y" value="229" />
     <option name="width" value="2349" />
     <option name="height" value="1206" />
   </component>
@@ -739,7 +741,14 @@
       <option name="project" value="LOCAL" />
       <updated>1503098904112</updated>
     </task>
-    <option name="localTasksCounter" value="39" />
+    <task id="LOCAL-00039" summary="Documented the D3 tile machiner">
+      <created>1503099061160</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1503099061160</updated>
+    </task>
+    <option name="localTasksCounter" value="40" />
     <servers />
   </component>
   <component name="TodoView">
@@ -752,7 +761,7 @@
     </todo-panel>
   </component>
   <component name="ToolWindowManager">
-    <frame x="202" y="225" width="2349" height="1206" extended-state="0" />
+    <frame x="-12" y="229" width="2349" height="1206" extended-state="0" />
     <editor active="true" />
     <layout>
       <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.3430851" sideWeight="0.4973939" order="6" side_tool="false" content_ui="tabs" />
@@ -817,8 +826,6 @@
     <watches-manager />
   </component>
   <component name="editorHistoryManager">
-    <entry file="file://$PROJECT_DIR$/Tile-Structure.md" />
-    <entry file="file://$PROJECT_DIR$/Main-interface.md" />
     <entry file="file://$PROJECT_DIR$/Getting-Started.md" />
     <entry file="file://$PROJECT_DIR$/Tile-Commands.md" />
     <entry file="file://$PROJECT_DIR$/Home.md" />
@@ -975,43 +982,11 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/_Sidebar.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="304">
-            <caret line="19" column="26" lean-forward="false" selection-start-line="19" selection-start-column="26" selection-end-line="19" selection-end-column="58" />
-            <folding />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-      <provider editor-type-id="text-editor">
-        <state relative-caret-position="0">
-          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
-          <folding />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/Getting-Started.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="0">
             <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-      <provider editor-type-id="text-editor">
-        <state relative-caret-position="0">
-          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/Tile-Creator.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="680">
-            <caret line="141" column="0" lean-forward="true" selection-start-line="141" selection-start-column="0" selection-end-line="141" selection-end-column="0" />
           </first_editor>
           <second_editor />
         </state>
@@ -1077,11 +1052,11 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Making-Tiles.md">
+    <entry file="file://$PROJECT_DIR$/Tile-Creator.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="240">
-            <caret line="15" column="67" lean-forward="false" selection-start-line="15" selection-start-column="67" selection-end-line="15" selection-end-column="67" />
+          <first_editor relative-caret-position="2256">
+            <caret line="141" column="0" lean-forward="true" selection-start-line="141" selection-start-column="0" selection-end-line="141" selection-end-column="0" />
             <folding />
           </first_editor>
           <second_editor />
@@ -1090,6 +1065,49 @@
       <provider editor-type-id="text-editor">
         <state relative-caret-position="0">
           <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/Making-Tiles.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="256">
+            <caret line="16" column="0" lean-forward="true" selection-start-line="16" selection-start-column="0" selection-end-line="16" selection-end-column="0" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+      <provider editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/images/blank_user_manage.png">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/imgs/20160826-174452.png">
+      <provider selected="true" editor-type-id="images">
+        <state />
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/_Sidebar.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="678">
+            <caret line="46" column="64" lean-forward="true" selection-start-line="46" selection-start-column="64" selection-end-line="46" selection-end-column="64" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+      <provider editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding />
         </state>
       </provider>
     </entry>

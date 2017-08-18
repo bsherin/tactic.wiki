@@ -3,9 +3,9 @@
 [Home](home)
 
 Basics
-* [Getting Started](Getting Started)
+* [Getting Started](Getting-Started)
 * Resource library
-* [Main interface](Main interface)
+* [Main interface](Main-interface)
     * [The top parts](Main-interface#the-top-parts)
     * [Working with tiles](Main-interface#working-with-tiles)
     * [The log](Main-interface#the-log)
@@ -18,8 +18,8 @@ Basics
     * [Specifying tile resources](Tile-Creator#specifying-tile-resources)
     * [Creating a matplotlib tile](Tile-Creator#creating-matplotlib-tiles)
     * [Creating a D3 tile](Tile-Creator#creating-d3-tiles)
-* [Module Viewer](Module Viewer)
-    * [Keyboard Shortcuts](Module Viewer Keyboard Shortcuts)
+* [Module Viewer](Module-Viewer)
+    * [Keyboard Shortcuts](Module-Viewer-Keyboard-Shortcuts)
 * [Tile Version History](Tile-Version-History)
 * [Which tiles are available when](Which tiles are available when)
 
@@ -44,4 +44,4 @@ Tile programming details
 
 [Working With Code Resources](Working-With-Code-Resources)
 
-[Running your own Tactic server](Running your own Tactic server)
+[Running your own Tactic server](Running-your-own-Tactic-server)

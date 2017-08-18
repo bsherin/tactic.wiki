@@ -12,6 +12,5 @@ with python classes, you might have to use the Module Viewer to fix a tile that 
 by the second editor, which I will describe in the next paragraph.
 
 The second online editor is the [Tile Creator](Tile-Creator). It's designed to provide much more
-scaffolding for the construction of tiles. But it's new and comparatively untested. Be careful with
-it, it can easily garble existing tiles. Also, if you do anything fancy in a tile created in the 
+scaffolding for the construction of tiles. Be careful. If you do anything fancy in a tile created in the 
 module viewer, there's a chance it will be lost if you resave the tile from the Tile Creator.
