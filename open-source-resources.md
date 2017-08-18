@@ -14,6 +14,8 @@ Tactic is built on a foundation of many free resources.
 * nltk
 * numpy
 * scikit-learn
+* gensim
+* beautifulsoup
 
 ### Javascript
 * alertify
