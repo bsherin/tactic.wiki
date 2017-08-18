@@ -5,7 +5,7 @@ your tactic resource library. But most often you will use one of the online edit
 of the tactic system. These online editors have special supports for writing tiles. The specifications for writing 
 a tactic tile class are explained [here](Tile-Structure). 
 
-The first of the online editors is the [Module Viewer](Module Viewer). It presents a tile, in its
+The first of the online editors is the [Module Viewer](Module-Viewer). It presents a tile, in its
 raw form, as a python class. If you're an accomplished python programmer, and comfortable with
 python classes, then you might want to use this editor. In addition, even if you aren't comfortable 
 with python classes, you might have to use the Module Viewer to fix a tile that has been garbled
