@@ -38,7 +38,7 @@ Tile programming details
     * [Filtering and Iteration](Tile-Commands#filtering-and-iteration)
     * [Plots](Tile-Commands#plots)
     * [Other](Tile-Commands#other)
-* [Imported libraries](Tile-Commands#Available-scientific-libraries)
+* [Imported libraries](Tile-Commands#available-scientific-libraries)
     * Available scientific libraries
     * How to use import statements in tiles
 
