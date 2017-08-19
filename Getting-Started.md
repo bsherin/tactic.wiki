@@ -6,7 +6,7 @@ The fastest way to get started with some data is to grab some public data from t
 
 
 
-![blank_user](images/demo_user_library.png)
+![blank_user](images/demo_user_lib.png)
 
 Select one of the data collections from the list that appears. Click "Copy to Library" and the collection will be added to your own personal library.
 
