@@ -10,7 +10,7 @@ The fastest way to get started with some data is to grab some public data from t
 
 Select one of the data collections from the list that appears. Click "Copy to Library" and the collection will be added to your own personal library.
 
-![repo_start](images/repo_start.png)
+![repo_start](images/repository_start.png)
 
 Finally, click Hide Repository" again to go back to your own library.
 
