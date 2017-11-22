@@ -279,6 +279,14 @@ Returns, as a string, the current contents of the container log file. This is th
 ------------------
 
 ```python
+    self.send_tile_message(tile_name, event_name, data=None)
+```
+Sends a message to a tile with the given name. The event_name and data are passed to the named tile, which it can 
+capture by defining a handle_tile_event method. (See [Events and handlers](Tile-Structure#events-and-default-handlers))
+
+------------------
+
+```python
     self.get_function_names(tag=None)
     self.get_class_names(tag=None)
 ```

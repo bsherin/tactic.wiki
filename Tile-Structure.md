@@ -50,6 +50,7 @@ The new ingredient here is options. Each tile can include a property named 'opti
 * *function_select*. Displays a popup list of available user functions. It has an options extract attribute "tag". If tag is given then the list of functions is restricted to those with this tag. 
 * *class_select*. Displays a popup list of available user classes. It has an options extract attribute "tag". If tag is given then the list of classes is restricted to those with this tag. 
 * *boolean*. Displays a checkbox.
+* *tile_select*. Displays a list of the names of all of the tiles in the current project.
 
 By default, when the user clicks “submit” on the back of the tile, the values in each of the fields will be stored as properties in the tile instance. For example, if a user has an option field named “participant,” then the value entered there by the user will be stored in 'self.participant' in the tile (when the user clicks submit). More on this below.
 
@@ -121,7 +122,10 @@ TileBase calls `handle_doc_change(doc_name)`. By default this does nothing.
 * *TileRowClick*. Generated when user clicks a table cell on a tile that is of class .row-clickable. This calls `handle_tile_row_click(clicked_row, doc_name, active_row_index)`. clicked_row has a list of text of the cells in the row.
 * *TileElementClick*. Generated when user on any element on the front of a tile that has a class .element-clickable. This calls `handle_tile_element_click(dataset, doc_name, active_row_index)`. The value of dataset is determined in a very flexible manner; namely, it grabs any data- attributes associated with the clicked element. For example, if the element has attributes `data-somevar="hello"` and `data-anothervar="world"` then dataset will be the dictionary `{"somevar": "hello", "anothervar": "world"}`
 * *TileCellClick*. Generated when user clicks a table cell on a tile that is of class .cell-clickable. This calls `handle_tile_cell_click(clicked_text, doc_name, active_row_index)`. clicked_text is the text content of the cell.
-* *TileSizeChange*. This event is generated when the user changes the size of the tile. By default, when this this event is generated, self.width and self.height are changed to the new values. Then `handle_size_change()` is called.
+* *TileSizeChange*. This event is generated when the user changes the size of the tile. By default, when this event is generated, self.width and self.height are changed to the new values. Then `handle_size_change()` is called.
+* *TileMessage*. This event is generated when a tile sends a message with the send_tile_message command. 
+When this event is generated, then there is a call to the tile method `handle_tile_message(event_name, data)`.
+(See [Tile Commands: Other](Tile-Commands#other))
 
 In addition, there are some events that I think it is unlikely that the user will want to mess with
     
