@@ -32,7 +32,13 @@ The **send to log** button writes a version of the tiles contents to the log, wh
 
 The **log parameters** button displays, in the log at the bottom of the screen, a table containing the values of the various options, as specified on the back of the tile.
 
-The **recreate from library**, refreshes the tile, but it does so by grabbing the current version of the code from the library. Then it reruns the tile, keeping the options the same. This is intended for the situation in which you are making changes to a tile's code, and then wanting to rerun it to see the effects.
+The **recreate from library**, refreshes the tile, but it does so by grabbing the current version of the code from the library. 
+Then it reruns the tile, keeping the values of options the same. 
+This is intended for the situation in which you are making changes to a tile's code, and then wanting to rerun it to see the effects.
+There's a special case: If the set of options has been changed, then the tile isn't rerun.
+Instead, the options panel is displayed so you can enter values for any new options. Clicking submit at that point
+reruns the tile with the new code.
+
 
 You can reposition tiles by clicking and dragging in the colored area at the top. You can also resize tiles by clicking and dragging in the lower right-hand corner.
 
