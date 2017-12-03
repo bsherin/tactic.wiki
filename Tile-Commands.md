@@ -350,7 +350,7 @@ ColorMapper is a class for creating mappings between values and colors. ColorMap
 
 All of these libraries are available for import:
 
-* [nltk](www.nltk.org) (version 3.1)
+* [nltk](http://www.nltk.org) (version 3.1)
 * numpy
 * matplotlib (version 2.1)
 * sklearn
