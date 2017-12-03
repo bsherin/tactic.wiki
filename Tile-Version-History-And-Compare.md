@@ -1,4 +1,4 @@
-# Version History
+## Version History
 
 There is now machinery built into Tactic that helps you to look at and use code from earlier versions of a tile.
 This is partly automatic and partly manual. First the manual part: In the Module Viewer and Tile Creator there
@@ -24,7 +24,7 @@ The popup list at the top right allows you to browse through old versions of the
 Differences are highlighted and you can copy code from old versions to the current tile. 
 (You have to click Save for any changes to be saved.)
 
-# Compare Tiles
+## Compare Tiles
 
 You can also compare two tiles. Clicking on the **Compare** button brings up a window that is similar to the
 history viewer. It has a popup on the right hand side that you can click to choose any tile from your library to 
