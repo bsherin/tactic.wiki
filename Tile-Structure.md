@@ -95,6 +95,7 @@ that you want to be available as pipes to other tiles.
 * *save_attrs*. This specifies the names of the parameters of the tile that will be saved when the project is saved. 
 Tactic automatically adds a number of parameters to this list, including some that are crucial to the functioning of 
 any tile, as well as all of the options for the tile. So you should generally add to this list, rather than replace it wholesale.
+It is usually good practice to all all parameters that are exported to the list of save_attrs. The tile_creator does this.
 
 ## Events and default handlers
 I suspect that a large fraction of user tiles will look like the second example above. But there are more elaborate possibilities. The full list of events handled by tiles follows. When each of these events is received, a method within the tile is called. Each of these events is handled, in some manner, by TileBase (although sometimes it does nothing). But they can also be handled by a user tile to introduce custom behavior.
