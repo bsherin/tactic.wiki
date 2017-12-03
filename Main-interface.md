@@ -46,7 +46,7 @@ You can reposition tiles by clicking and dragging in the colored area at the top
 
 At the bottom of the main interface, on the left, is the log. The top of the log looks like this. Nice, huh!
 
-![](imgs/20160929-133646.png)
+![](imgs/d75c99f0.png)
 
 As mentioned above, if you click the log button on a tile, then the tile will send some sort of information to the log. That's useful for tracking what you're doing over time. The top of the Log has a button the can be used to add an editable text field to the bottom of the console. Note that the content of the Log is saved when a project is saved. In addition, there's a mysterious button that opens the log in a separate browser tab. The purpose of this separate viewer is to make it easier to capture the Log for use in other applications. For example, using Evernote's capture plugins for browsers produces nice results. It is possible to make some changes to the log in this separate tab. However, changes made there are *not* saved when you save the project.
 
@@ -62,7 +62,7 @@ If you have read about tiles, you'll recall that tiles can declare that some of 
 available for access by other tiles via pipes. In order to figure out what's going on in a project, it's
 often helpful to be able to poke around inside these exported variables. That's what the exports viewer allows you to do.
 
-![](imgs/export_viewer.png)
+![](imgs/d0212a9e.png)
 
 The figure above explains what the various parts of the interface do. There's a popup list that lets
 you select which variable you want to view. To actually see it's contents after selecting it,

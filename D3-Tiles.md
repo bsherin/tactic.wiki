@@ -18,14 +18,15 @@ Every Matplotlib tile must have the minimum elements shown here:
         return arg_dict
 ```
 
-Notice that, unlike other tiles, D3 tiles must subclass both `D3tile` and `MplFigure`. 
+Unlike other tiles, D3 tiles must subclass `D3tile`. 
 Every D3Tile must initialize an instance variable, `self.jscript`. This must contain the text of a javascript
 function of the form `function (selector, w, h, arg_dict) {}`. `selector` is a string that gives access to
 the html element where the content of the tile should be placed. `w` and `h` are the width and height of the area
 to be drawn into. `arg_dict` is a dictionary of arguments passed by `render_content`
 
-`render_content` can do other work, but it must return a dictionary, arguments that will be passed to the javascript
-function.
+`render_content` can do other work, but it must return a dictionary that will be passed to the javascript
+function in the variable `arg_dict`. If `arg_dict` contains a key `styles`, then the associated value will be added 
+to the html of the tile within `<style>` tags.
 
 Most of the time, you will [create and edit D3 tiles in the Tile Creator](Tile-Creator#creating-d3-tiles). 
 That hides some of the ugliness.

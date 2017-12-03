@@ -135,15 +135,8 @@ In addition, there are some events that I think it is unlikely that the user wil
 * *RebuildTileForms*. This tells the tile to rebuild the html for the back side of the tile.
 
 ## Working directly with events
-Truly advanced users might want to mess with a tile’s handle_event method. Every time that the tile receives an event it calls `handle_event(event_name, data)`, where event_name is the name of the event, and data is a dictionary containing any associated data. A user tile can have its own handle_event method. If so, in most cases the thing to do will be to pass events on to TileBase, like so:
 
-```python
-    def handle_event(self, event_name, data=None):
-        if event_name == "TextSelect":
-            self.selected_text = data["selected_text"]
-        TileBase.handle_event(self, event_name, data)
-```
-You can also, if you choose, post events directly to a tiles events queue:
+You can, if you choose, post events directly to a tiles events queue:
 
 ```python
   self.post_event(event_name, data=None)
