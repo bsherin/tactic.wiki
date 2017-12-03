@@ -63,7 +63,7 @@ A still more elaborate tile might look like this:
     @user_tile
     class MyTile(TileBase):
         category = "utility"
-        exports = ["result"]
+        exports = [{"name": "result", "tags": ""}]
 
         def __init__(self, main_id, tile_id, tile_name=None):
             TileBase.__init__(self, main_id, tile_id, tile_name)
@@ -89,9 +89,12 @@ A still more elaborate tile might look like this:
 There are several new things here.
 
 * *category*. Specifying the category, as shown above, determines the menu that the tile will appear in. This can be anything you want. If you don't specify anything, it will appear in a menu titled "Basic." 
-* *exports*. This is a list of the names of the tile parameters that you want to make available as pipes to other tiles.
-* *inits*. You can determine the initial value for an option by initializing the relevant variable in the __init__ method. In the above example, this was done for the parameter named 'number_to_show'.
-* *save_attrs*. This specifies the names of the parameters of the tile that will be saved when the project is saved. Tactic automatically adds a number of parameters to this list, including some that are crucial to the functioning of any tile, as well as all of the options for the tile. So you should generally add to this list, rather than replace it wholesale.
+* *exports*. This is a list of dictionaries specifying information about tile parameters 
+that you want to be available as pipes to other tiles.
+* *inits*. You can determine the initial value for an option by initializing the relevant variable in the `__init__` method. In the above example, this was done for the parameter named 'number_to_show'.
+* *save_attrs*. This specifies the names of the parameters of the tile that will be saved when the project is saved. 
+Tactic automatically adds a number of parameters to this list, including some that are crucial to the functioning of 
+any tile, as well as all of the options for the tile. So you should generally add to this list, rather than replace it wholesale.
 
 ## Events and default handlers
 I suspect that a large fraction of user tiles will look like the second example above. But there are more elaborate possibilities. The full list of events handled by tiles follows. When each of these events is received, a method within the tile is called. Each of these events is handled, in some manner, by TileBase (although sometimes it does nothing). But they can also be handled by a user tile to introduce custom behavior.
@@ -137,7 +140,7 @@ In addition, there are some events that I think it is unlikely that the user wil
 
 ## Working directly with events
 
-You can, if you choose, post events directly to a tiles events queue:
+You can, if you choose, post events directly to a tile's events queue:
 
 ```python
   self.post_event(event_name, data=None)
