@@ -10,12 +10,12 @@ With that said, here's how to create a new tile with the creator:
 
 Go to the **tiles** tab of your resource library and click **new in creator: StandardTile**. 
 
-![](imgs/new-in-creator.png)
+![](imgs/99bc09b9.png)
 
 When prompted give your tile some sort of useful name. Then you should see something that
 looks like this:
 
-![](imgs/creator-first-open.png)
+![](imgs/b8a902e0.png)
 
 
 ## Writing the tile body
@@ -50,8 +50,6 @@ that contain the tile commands. These paste the relevant command directly into y
 
 You can use these [Keyboard Shortcuts](Module-Viewer-Keyboard-Shortcuts) within the box containing your code.
 
-![](imgs/top-render-content.png)
-
 Finally, typing **ctrl-space** while in the code area brings up the autocomplete widget. 
 This will prompt you with various useful possibilities, including the Tile Commands
 
@@ -70,7 +68,7 @@ Go to the relevant web sites for documentation on these libraries.
 The area on the right-hand side of the interface allows you to create and edit various resources 
 and metadata for your tile.
 
-![](imgs/creator-right.png)
+![](imgs/eafbfddc.png)
 
 ### metadata
 
@@ -83,7 +81,7 @@ The **options** tab is where you specify [Tile Options](Tile-Structure#options) 
 back of your tile. Here I have clicked on the options tab and then used the form at the bottom
 to create an option called "some_user_text".
 
-![](imgs/options-tab.png)
+![](imgs/4d7d86c4.png)
 
 
 These option can now be referred to in the tile code as `self.some_user_text`. 
@@ -110,7 +108,15 @@ in this manner `self.variable_name =  ...`. )
 
 The **methods** tab displays additional methods defined within a tile class. 
 This is for advanced users. But if you use the tile creator to look at existing 
-tiles they will often have methods that are visible here.
+tiles they will often have methods that are visible here. You can define new methods that will be accessible in
+your tile. For example, you could define a method `my_method` like so:
+
+```python
+def my_method(self, avar):
+    return myvar + 2
+```
+
+All methods that you define need to have `self` as the first argument. 
 
 # Creating Matplotlib Tiles
 

@@ -20,7 +20,9 @@ Basics
     * [Creating a D3 tile](Tile-Creator#creating-d3-tiles)
 * [Module Viewer](Module-Viewer)
     * [Keyboard Shortcuts](Module-Viewer-Keyboard-Shortcuts)
-* [Tile Version History](Tile-Version-History)
+* [Tile Version History and Compare](Tile-Version-History-And-Compare)
+    *[Version History](Tile-Version-History-And-Compare#Version-History)
+    *[Compare tiles](Tile-Version-History-And-Compare#Compare-Tiles)
 * [Which tiles are available when](Which-tiles-are-available-when)
 
 Tile programming details
