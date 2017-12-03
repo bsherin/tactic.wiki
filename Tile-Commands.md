@@ -351,8 +351,8 @@ ColorMapper is a class for creating mappings between values and colors. ColorMap
 All of these libraries are available for import:
 
 * [nltk](http://www.nltk.org) (version 3.1)
-* numpy
-* matplotlib (version 2.1)
-* sklearn
-* gensim (version 2.3.0)
-* beautifulsoup4 (version 4.5.1: from bs4 import BeautifulSoup)
+* [numpy](http://www.numpy.org)
+* [matplotlib](https://matplotlib.org) (version 2.1)
+* [sklearn](http://scikit-learn.org/stable/index.html)
+* [gensim](https://radimrehurek.com/gensim/) (version 2.3.0)
+* [beautifulsoup4](https://www.crummy.com/software/BeautifulSoup/) (version 4.5.1: from bs4 import BeautifulSoup)
