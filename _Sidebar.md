@@ -40,7 +40,7 @@ Tile programming details
     * [Filtering and Iteration](Tile-Commands#filtering-and-iteration)
     * [Plots](Tile-Commands#plots)
     * [Other](Tile-Commands#other)
-* [Python libraries](Tile-Commands#available-scientific-libraries)
+* [Python libraries](Tile-Commands#available-libraries)
     * Available scientific libraries
     * How to use import statements in tiles
 
