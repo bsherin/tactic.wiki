@@ -356,3 +356,4 @@ All of these libraries are available for import:
 * [sklearn](http://scikit-learn.org/stable/index.html)
 * [gensim](https://radimrehurek.com/gensim/) (version 2.3.0)
 * [beautifulsoup4](https://www.crummy.com/software/BeautifulSoup/) (version 4.5.1: from bs4 import BeautifulSoup)
+* networkx
