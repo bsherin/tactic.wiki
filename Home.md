@@ -33,7 +33,7 @@ Some details on programming Tiles
     * [Filtering and Iteration](Tile-Commands#filtering-and-iteration)
     * [Plots](Tile-Commands#plots)
     * [Other](Tile-Commands#other)
-    * [Available libraries] (Tile-Commands#available-libraries)
+    * [Available libraries](Tile-Commands#available-libraries)
 
 * [Matplotlib Figures](Matplotlib Figures)
 
