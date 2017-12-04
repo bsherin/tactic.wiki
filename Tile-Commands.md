@@ -346,7 +346,7 @@ ColorMapper is a class for creating mappings between values and colors. ColorMap
 
 -------------------
 
-## Available libraries
+## Available-libraries
 
 All of these libraries are available for import:
 
