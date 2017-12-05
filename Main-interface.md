@@ -12,6 +12,8 @@ Use the Project menu to save the current state of a project. You can also export
 (1) you can export it as a data collection back to your library, (2) you can export the visible document as a CSV file 
 on your local machine, and (3) you can export all of the documents to an excel file.
 
+The Project menu also has a an option **change_collection** which lets you swap out the data collection in the main data table.
+
 ![](imgs/20160929-094941.png)
 
 There are some useful buttons at the top of the panel that holds the table. In the top-left corner is a button that shrinks the entire table down to a single small icon. This gives you more space to work with tiles. There's also a popup for selecting which document will be visible, and some search buttons.
