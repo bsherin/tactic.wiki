@@ -36,6 +36,7 @@ Some details on programming Tiles
     * [Available libraries](Tile-Commands#available-libraries)
 
 * [Matplotlib Tiles](Matplotlib-Tiles)
+* [D3 Tiles](D3-Tiles)
 
 [Working With Code Resources](Working-With-Code-Resources)
 
