@@ -15,7 +15,7 @@ Using Tactic
 * Working with the [Main interface](Main-interface)
 * [Making](Making-Tiles) your own tiles:
     * The [Tile Creator](Tile-Creator) is a scaffolded interface for building tiles.
-    * The [Module Viewer](Module-Viewer) is the tool-building tool for more advanced python programmers. 
+    * The [Module Viewer](Module-Viewer) is the tile-building tool for more advanced python programmers. 
     * The same [Keyboard Shortcuts](Module-Viewer-Keyboard-Shortcuts) work in both.
     * The [Tile Version History](Tile-Version-History) machinery built into Tactic might save you (if it actually works).
 * [Which tiles are available when](Which-tiles-are-available-when)
