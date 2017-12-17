@@ -2,7 +2,7 @@ Welcome to the TacticText wiki, a place of wonder and enjoyment.
 
 You can navigate the documentation that exists with the links below or the sidebar at the right.
 
-You might want to start with [Getting Started](Getting Started).
+You might want to start with [Getting Started](Getting-Started).
 
 ***
 
