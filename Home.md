@@ -35,7 +35,7 @@ Some details on programming Tiles
     * [Other](Tile-Commands#other)
     * [Available libraries](Tile-Commands#available-libraries)
 
-* [Matplotlib Figures](Matplotlib Figures)
+* [Matplotlib Figures](Matplotlib-Figures)
 
 [Working With Code Resources](Working-With-Code-Resources)
 
