@@ -212,28 +212,23 @@ Applies the specified func to each row. func should expect a dict corresponding 
 
 ## Plots
 
-Matplotlib figures are subclasses of MplFigure. See the documentation on MplFigure classes. MplFigure has a single method available: convert_figure_to_image().
-
-MplFigure subclasses that are available now are:
+These commands are only available in [Matplotlib Tiles](Matplotlib-Tiles) (i.e., those that subclass MplFigure)
 
 ```python
-    GraphList(value_list, xlabels=None)
+    self.init_mpl_figure(figsize=(self.width/80, self.height/80), dpi=80, facecolor=None, edgecolor=None, linewidth=0.0, frameon=None, subplotpars=None, tight_layout=None))
 ```
-Makes a simple line plot.
+This reinitializes the figure contained in a MatplotlibTile. 
+It's equivalent to calling `MplFigure.__init__(self, kwargs).`
+The kwargs are the same as for [Matplotlib's Figure class](https://matplotlib.org/api/_as_gen/matplotlib.figure.Figure.html). 
+But the default values are different for `figsize` and `dpi`.
 
-------------------
-
-```python
-    ArrayHeatmap(data_array, palette_name, **kwargs)
-```
-Available keyword args are: title, value_range, xticks, xlabels, yticks, labels.
-
-------------------
+-------------------
 
 ```python
-    self.create_figure_html(MplFigureInstance)
+    self.create_figure_html()
 ```
 Given a MplFigure instance this generates html that can be included in a tile to display the figure.
+
 
 -------------------
 

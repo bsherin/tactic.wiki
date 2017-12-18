@@ -4,16 +4,27 @@ Tactic includes support for building tiles that display matplotlib images. Every
     @user_tile
     class MyTile(TileBase, MplFigure):
 
-    def draw_plot(self):
-        MplFigure.__init__(self)
-        # user code here
+        def draw_plot(self):
+            self.init_mpl_figure()
+            # user code here
 
-    def render_content(self):
-        self.draw_plot()
-        return self.create_figure_html()
+        def render_content(self):
+            self.draw_plot()
+            return self.create_figure_html()
 ```
 
-Notice that, unlike other tiles, matplotlib tiles must subclass both `TileBase` and `MplFigure`. `MplFigure` is a subclass of matplotlib's `Figure` class. In addition, every Matplotlib tile should have a method `draw_plot` that draws directly into the tile instance as it would a matplotlib figure. `render_content` can do other work, but it must call 'draw_plot', and then 'create_figure_html' to generate the html for the tile. Note that 'draw_plot' will also be called each time the user resizes the tile. 
+Notice that, unlike other tiles, matplotlib tiles must subclass both `TileBase` and `MplFigure`. 
+`MplFigure` is a subclass of matplotlib's `Figure` class. 
+In addition, every Matplotlib tile should have a method `draw_plot` that draws directly into the tile instance as it would a matplotlib figure. 
+`render_content` can do other work, but it must call 'draw_plot', and then 'create_figure_html' to generate the html for the tile. 
+Note that 'draw_plot' will also be called each time the user resizes the tile. 
+
+The [Tile Creator](Tile-Creator#creating-matplotlib-tiles) knows how to deal with MatplotlibTiles.
+
+In most cases, you'll want the first line of `draw_plot` to be [`self.init_mpl_figure()`](Tile-Commands#plots). This initializes the Figure class
+and must be called at least once before drawing into the Figure. If you draw into the Figure without initializing again
+then you'll be adding to an existing figure. So, since `draw_plot` is supposed to redraw the figure for new conditions
+(i.e., a new tile size) you'll normally want to reinitialize at the top of `draw_plot`.
 
 Here is example code for a tile that graphs a simple list of numbers:
 
