@@ -258,11 +258,18 @@ Returns the text currently highlighted by the user
 ------------------
 
 ```python
-    self.log_it(html_string)
-    self.dm(html_string)
-    self.display_message(html_string)
+    self.log_it(html_string, force_open=True, is_error=False)
+    self.dm(html_string, force_open=True, is_error=False)
+    self.display_message(html_string, message_string, force_open=True, is_error=False)
 ```
-Adds the given html to the log (formerly called the console). These commands all do the same thing. `display_message` and `dm` are the old names. `log_it` is the new name of the command that was added when the name of the console was change to log.
+Adds the given html to the log (formerly called the console). 
+These commands all do the same thing. `display_message` and `dm` are the old names. 
+`log_it` is the new name of the command that was added when the name of the console was change to log.
+
+if `force_open` is True then the Log will be opened if it was closed.
+If `is_error` is True then the new panel that is created in the Log will be an error panel. 
+This means it will have a red header. It also means that, if the user resets the log, then the panel will be
+deleted.
 
 ------------------
 
