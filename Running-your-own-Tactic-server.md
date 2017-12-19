@@ -54,16 +54,6 @@ export LONG_SLEEP_PERIOD=.1
 ```
 You'll have to edit the first and last lines so that they contain the correct paths for your own machine.
 
-Also, if you're running on the mac you need an extra environment variable:
-
-```export USE_FORWARDER=True```
-
-This is because the mac implementation of Docker currently doesn't allow the host computer to access the Docker 
-"bridge" network. As a workaround, when USE_FORWARDER is True, the system creates a special container 
-to mediate communication between the host and the other containers. This is a bit of a kluge, but my assumption is that
-the macs will only be used for development or personal use, not for running a Tactic server intended for use 
-by many people.
-
 (8) Execute this script. If you have lived a good life to this point, then the Tactic server will start. 
 If it starts, but gives an error message or two, count your blessings and go on to step (9).
 
