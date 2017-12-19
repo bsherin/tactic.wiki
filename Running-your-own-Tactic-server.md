@@ -1,7 +1,7 @@
 This is some preliminary documentation for running your own Tactic server. 
 I haven't tried following these instruction myself, so it very well might not work. But this should get you started.
 
-I have so far gotten this to work on Linux and under OS X.
+I have so far gotten run Tactic on Linux and under OS X.
 
 (1) Install and start a MongoDb server. I have a note to myself that says: "Have to edit mongodb.conf 
 so that it listens on all interfaces (comment out the bindIp line)." But I didn't do this when recently creating an
