@@ -21,7 +21,7 @@ Click "Copy to Library" and the collection will be added to your own personal li
 
 Finally, click "Hide Repository" again to go back to your own library.
 
-Alternatively, you can [upload one of your own datasets](Uploading Data)
+Alternatively, you can [upload one of your own datasets](Uploading-Data)
 
 Also, before you try to do anything, you should head over to the "code" tab your resource library and make sure there
 are some tokenizers there. If there aren't, import some of the tokenizers from the repository.
