@@ -5,6 +5,7 @@
 Basics
 * [Getting Started](Getting-Started)
 * Resource library
+    * [Uploading Data](Uploading-Data)
 * [Main interface](Main-interface)
     * [The top parts](Main-interface#the-top-parts)
     * [Working with tiles](Main-interface#working-with-tiles)
