@@ -50,7 +50,7 @@ You can reposition tiles by clicking and dragging in the colored area at the top
 
 At the bottom of the main interface, on the left, is the log. The top of the log looks like this. Nice, huh!
 
-![](imgs/9bb0a709.png)
+![](imgs/f204521d.png)
 
 As mentioned above, if you click the log button on a tile, then the tile will send some sort of information to the log. 
 That's useful for tracking what you're doing over time. The top of the Log has a button the can be used to add an 
