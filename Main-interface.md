@@ -61,7 +61,7 @@ There's more about the the log and the standalone notebook [here](Log-And-Notebo
 
 ## The Exports Viewer
 
-At the bottom of the main inteface, on the right, is the exports viewer.
+At the bottom of the main interface, on the right, is the exports viewer.
 It is possibly the most useful thing in the entire universe. 
 If you have read about tiles, you'll recall that tiles can declare that some of their variables are 
 available for access by other tiles via pipes. In order to figure out what's going on in a project, it's

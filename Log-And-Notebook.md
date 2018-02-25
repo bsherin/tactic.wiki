@@ -40,8 +40,8 @@ You create a code field by clicking the **+code** button:
 The top two buttons here do the same thing as for text fields. The two new buttons execute the code and clear any output
 that was generated on previous runs.
 
-In many ways, code fields in Logs and Notebooks function  
-like a tile. You can write any code that you can write in a tile, which means you can test code here, 
+In many ways, code fields in Logs and Notebooks function like a tile. 
+You can write any code that you can write in a tile, which means you can test code here, 
 and that you have access to the whole tile API. (However, some of these commands won't make sense in Notebooks.)
 
 Any local variables you introduce within a code field are added to the global namespace. This means that
