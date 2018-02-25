@@ -9,9 +9,9 @@ Basics
 * [Main interface](Main-interface)
     * [The top parts](Main-interface#the-top-parts)
     * [Working with tiles](Main-interface#working-with-tiles)
-    * [The log](Main-interface#the-log)
+    * [The log in brief](Main-interface#the-log-in-brief)
     * [The exports viewer](Main-interface#the-exports-viewer)
-
+* [The Log and Notebook Projects](Log-And-Notebook)
 [Making Tiles](Making-Tiles)
 * [Tile Creator](Tile-Creator)
     * [Creating the new tile](Tile-Creator#creating-the-new-tile)

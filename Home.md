@@ -13,6 +13,7 @@ Using Tactic
 * [Getting Started](Getting-Started)
 * Using the resource library and repository [not written yet]
 * Working with the [Main interface](Main-interface)
+* Using [Logs and Notebooks](Log-And-Notebook)
 * [Making](Making-Tiles) your own tiles:
     * The [Tile Creator](Tile-Creator) is a scaffolded interface for building tiles.
     * The [Module Viewer](Module-Viewer) is the tile-building tool for more advanced python programmers. 
