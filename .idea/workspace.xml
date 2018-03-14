@@ -1,18 +1,81 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="ffcef146-df1b-436c-b546-e0721a52cc94" name="Default" comment="">
-      <change beforePath="" afterPath="$PROJECT_DIR$/imgs/4d7d86c4.png" />
-      <change beforePath="" afterPath="$PROJECT_DIR$/imgs/5cd5d987.png" />
-      <change beforePath="" afterPath="$PROJECT_DIR$/imgs/99bc09b9.png" />
-      <change beforePath="" afterPath="$PROJECT_DIR$/imgs/9c27d3dd.png" />
-      <change beforePath="" afterPath="$PROJECT_DIR$/imgs/b8a902e0.png" />
-      <change beforePath="" afterPath="$PROJECT_DIR$/imgs/eafbfddc.png" />
+    <list default="true" id="ffcef146-df1b-436c-b546-e0721a52cc94" name="Default" comment="fixes">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
-      <change beforePath="$PROJECT_DIR$/Tile-Creator.md" afterPath="$PROJECT_DIR$/Tile-Creator.md" />
-      <change beforePath="$PROJECT_DIR$/Tile-Version-History.md" afterPath="$PROJECT_DIR$/Tile-Version-History-And-Compare.md" />
-      <change beforePath="$PROJECT_DIR$/_Sidebar.md" afterPath="$PROJECT_DIR$/_Sidebar.md" />
-      <change beforePath="$PROJECT_DIR$/imgs/new-in-creator.png" afterPath="" />
+      <change beforePath="$PROJECT_DIR$/D3-Tiles.md" afterPath="$PROJECT_DIR$/old_unused/D3-Tiles.md" />
+      <change beforePath="$PROJECT_DIR$/Getting-Started.md" afterPath="$PROJECT_DIR$/old_unused/Getting-Started.md" />
+      <change beforePath="$PROJECT_DIR$/Home.md" afterPath="$PROJECT_DIR$/Home.md" />
+      <change beforePath="$PROJECT_DIR$/Log-And-Notebook.md" afterPath="$PROJECT_DIR$/old_unused/Log-And-Notebook.md" />
+      <change beforePath="$PROJECT_DIR$/Main-interface.md" afterPath="$PROJECT_DIR$/old_unused/Main-interface.md" />
+      <change beforePath="$PROJECT_DIR$/Making-Tiles.md" afterPath="$PROJECT_DIR$/old_unused/Making-Tiles.md" />
+      <change beforePath="$PROJECT_DIR$/Matplotlib-Tiles.md" afterPath="$PROJECT_DIR$/old_unused/Matplotlib-Tiles.md" />
+      <change beforePath="$PROJECT_DIR$/Module-Viewer-Keyboard-Shortcuts.md" afterPath="$PROJECT_DIR$/old_unused/Module-Viewer-Keyboard-Shortcuts.md" />
+      <change beforePath="$PROJECT_DIR$/Module-Viewer.md" afterPath="$PROJECT_DIR$/old_unused/Module-Viewer.md" />
+      <change beforePath="$PROJECT_DIR$/Running-your-own-Tactic-server.md" afterPath="$PROJECT_DIR$/old_unused/Running-your-own-Tactic-server.md" />
+      <change beforePath="$PROJECT_DIR$/Tile-Commands.md" afterPath="$PROJECT_DIR$/old_unused/Tile-Commands.md" />
+      <change beforePath="$PROJECT_DIR$/Tile-Creator.md" afterPath="$PROJECT_DIR$/old_unused/Tile-Creator.md" />
+      <change beforePath="$PROJECT_DIR$/Tile-Structure.md" afterPath="$PROJECT_DIR$/old_unused/Tile-Structure.md" />
+      <change beforePath="$PROJECT_DIR$/Tile-Version-History-And-Compare.md" afterPath="$PROJECT_DIR$/old_unused/Tile-Version-History-And-Compare.md" />
+      <change beforePath="$PROJECT_DIR$/Uploading-Data.md" afterPath="$PROJECT_DIR$/old_unused/Uploading-Data.md" />
+      <change beforePath="$PROJECT_DIR$/Which-tiles-are-available-when.md" afterPath="$PROJECT_DIR$/old_unused/Which-tiles-are-available-when.md" />
+      <change beforePath="$PROJECT_DIR$/Working-With-Code-Resources.md" afterPath="$PROJECT_DIR$/old_unused/Working-With-Code-Resources.md" />
+      <change beforePath="$PROJECT_DIR$/_Sidebar.md" afterPath="$PROJECT_DIR$/old_unused/_Sidebar.md" />
+      <change beforePath="$PROJECT_DIR$/images/blank_user_manage.png" afterPath="$PROJECT_DIR$/old_unused/images/blank_user_manage.png" />
+      <change beforePath="$PROJECT_DIR$/images/console_top_img.png" afterPath="$PROJECT_DIR$/old_unused/images/console_top_img.png" />
+      <change beforePath="$PROJECT_DIR$/images/demo_user_start.png" afterPath="$PROJECT_DIR$/old_unused/images/demo_user_start.png" />
+      <change beforePath="$PROJECT_DIR$/images/load_coll.png" afterPath="$PROJECT_DIR$/old_unused/images/load_coll.png" />
+      <change beforePath="$PROJECT_DIR$/images/load_collection.png" afterPath="$PROJECT_DIR$/old_unused/images/load_collection.png" />
+      <change beforePath="$PROJECT_DIR$/images/mainwindow_top_img.png" afterPath="$PROJECT_DIR$/old_unused/images/mainwindow_top_img.png" />
+      <change beforePath="$PROJECT_DIR$/images/repo_start.png" afterPath="$PROJECT_DIR$/old_unused/images/repo_start.png" />
+      <change beforePath="$PROJECT_DIR$/images/repository_start.png" afterPath="$PROJECT_DIR$/old_unused/images/repository_start.png" />
+      <change beforePath="$PROJECT_DIR$/images/tile_top_img.png" afterPath="$PROJECT_DIR$/old_unused/images/tile_top_img.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/06ca6226.png" afterPath="$PROJECT_DIR$/old_unused/imgs/06ca6226.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/12cb1854.png" afterPath="$PROJECT_DIR$/old_unused/imgs/12cb1854.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/20160826-174452.png" afterPath="$PROJECT_DIR$/old_unused/imgs/20160826-174452.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/20160826-174600.png" afterPath="$PROJECT_DIR$/old_unused/imgs/20160826-174600.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/20160826-174834.png" afterPath="$PROJECT_DIR$/old_unused/imgs/20160826-174834.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/20160826-174851.png" afterPath="$PROJECT_DIR$/old_unused/imgs/20160826-174851.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/20160829-122449.png" afterPath="$PROJECT_DIR$/old_unused/imgs/20160829-122449.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/20160929-092545.png" afterPath="$PROJECT_DIR$/old_unused/imgs/20160929-092545.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/20160929-092624.png" afterPath="$PROJECT_DIR$/old_unused/imgs/20160929-092624.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/20160929-094053.png" afterPath="$PROJECT_DIR$/old_unused/imgs/20160929-094053.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/20160929-094107.png" afterPath="$PROJECT_DIR$/old_unused/imgs/20160929-094107.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/20160929-094320.png" afterPath="$PROJECT_DIR$/old_unused/imgs/20160929-094320.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/20160929-094930.png" afterPath="$PROJECT_DIR$/old_unused/imgs/20160929-094930.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/20160929-094941.png" afterPath="$PROJECT_DIR$/old_unused/imgs/20160929-094941.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/20160929-095723.png" afterPath="$PROJECT_DIR$/old_unused/imgs/20160929-095723.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/20160929-095746.png" afterPath="$PROJECT_DIR$/old_unused/imgs/20160929-095746.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/20160929-133108.png" afterPath="$PROJECT_DIR$/old_unused/imgs/20160929-133108.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/20160929-133646.png" afterPath="$PROJECT_DIR$/old_unused/imgs/20160929-133646.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/4d7d86c4.png" afterPath="$PROJECT_DIR$/old_unused/imgs/4d7d86c4.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/55cbd9bd.png" afterPath="$PROJECT_DIR$/old_unused/imgs/55cbd9bd.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/59bba4c7.png" afterPath="$PROJECT_DIR$/old_unused/imgs/59bba4c7.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/5cd5d987.png" afterPath="$PROJECT_DIR$/old_unused/imgs/5cd5d987.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/663fd636.png" afterPath="$PROJECT_DIR$/old_unused/imgs/663fd636.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/883c05a2.png" afterPath="$PROJECT_DIR$/old_unused/imgs/883c05a2.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/953e6bd6.png" afterPath="$PROJECT_DIR$/old_unused/imgs/953e6bd6.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/99bc09b9.png" afterPath="$PROJECT_DIR$/old_unused/imgs/99bc09b9.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/9bb0a709.png" afterPath="$PROJECT_DIR$/old_unused/imgs/9bb0a709.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/9c27d3dd.png" afterPath="$PROJECT_DIR$/old_unused/imgs/9c27d3dd.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/a6aa511c.png" afterPath="$PROJECT_DIR$/old_unused/imgs/a6aa511c.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/b8a902e0.png" afterPath="$PROJECT_DIR$/old_unused/imgs/b8a902e0.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/c80978dc.png" afterPath="$PROJECT_DIR$/old_unused/imgs/c80978dc.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/creator-first-open.png" afterPath="$PROJECT_DIR$/old_unused/imgs/creator-first-open.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/creator-right.png" afterPath="$PROJECT_DIR$/old_unused/imgs/creator-right.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/d0212a9e.png" afterPath="$PROJECT_DIR$/old_unused/imgs/d0212a9e.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/d75c99f0.png" afterPath="$PROJECT_DIR$/old_unused/imgs/d75c99f0.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/e64e7678.png" afterPath="$PROJECT_DIR$/old_unused/imgs/e64e7678.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/e6a11be3.png" afterPath="$PROJECT_DIR$/old_unused/imgs/e6a11be3.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/eafbfddc.png" afterPath="$PROJECT_DIR$/old_unused/imgs/eafbfddc.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/export_viewer.png" afterPath="$PROJECT_DIR$/old_unused/imgs/export_viewer.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/f204521d.png" afterPath="$PROJECT_DIR$/old_unused/imgs/f204521d.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/fe3f1fe0.png" afterPath="$PROJECT_DIR$/old_unused/imgs/fe3f1fe0.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/history-viewer.png" afterPath="$PROJECT_DIR$/old_unused/imgs/history-viewer.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/history_buttons.png" afterPath="$PROJECT_DIR$/old_unused/imgs/history_buttons.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/options-tab.png" afterPath="$PROJECT_DIR$/old_unused/imgs/options-tab.png" />
+      <change beforePath="$PROJECT_DIR$/imgs/top-render-content.png" afterPath="$PROJECT_DIR$/old_unused/imgs/top-render-content.png" />
+      <change beforePath="$PROJECT_DIR$/open-source-resources.md" afterPath="$PROJECT_DIR$/old_unused/open-source-resources.md" />
     </list>
     <ignored path="tactic.wiki.iws" />
     <ignored path=".idea/workspace.xml" />
@@ -32,27 +95,12 @@
   </component>
   <component name="FileEditorManager">
     <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
-      <file leaf-file-name="Tile-Creator.md" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/Tile-Creator.md">
+      <file leaf-file-name="Main-interface.md" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/old_unused/Main-interface.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="462">
-                <caret line="144" column="0" lean-forward="true" selection-start-line="144" selection-start-column="0" selection-end-line="144" selection-end-column="0" />
-                <folding>
-                  <marker date="1512324231852" expanded="true" signature="5734:5737" ph="{...}" />
-                </folding>
-              </first_editor>
-              <second_editor />
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file leaf-file-name="Tile-Version-History-And-Compare.md" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/Tile-Version-History-And-Compare.md">
-          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-            <state split_layout="SPLIT">
-              <first_editor relative-caret-position="416">
-                <caret line="26" column="11" lean-forward="false" selection-start-line="26" selection-start-column="11" selection-end-line="26" selection-end-column="11" />
+              <first_editor relative-caret-position="496">
+                <caret line="31" column="0" lean-forward="false" selection-start-line="31" selection-start-column="0" selection-end-line="31" selection-end-column="0" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -60,12 +108,103 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="Tile-Commands.md" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/Tile-Commands.md">
+      <file leaf-file-name="Log-And-Notebook.md" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/old_unused/Log-And-Notebook.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="574">
-                <caret line="278" column="18" lean-forward="false" selection-start-line="278" selection-start-column="18" selection-end-line="278" selection-end-column="18" />
+              <first_editor relative-caret-position="81">
+                <caret line="20" column="14" lean-forward="false" selection-start-line="20" selection-start-column="14" selection-end-line="20" selection-end-column="14" />
+                <folding />
+              </first_editor>
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="Home.md" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/Home.md">
+          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+            <state split_layout="SPLIT">
+              <first_editor relative-caret-position="64">
+                <caret line="4" column="42" lean-forward="false" selection-start-line="4" selection-start-column="42" selection-end-line="4" selection-end-column="42" />
+                <folding />
+              </first_editor>
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="Module-Viewer.md" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/old_unused/Module-Viewer.md">
+          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+            <state split_layout="SPLIT">
+              <first_editor relative-caret-position="0">
+                <caret line="0" column="57" lean-forward="false" selection-start-line="0" selection-start-column="57" selection-end-line="0" selection-end-column="57" />
+                <folding />
+              </first_editor>
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="Making-Tiles.md" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/old_unused/Making-Tiles.md">
+          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+            <state split_layout="SPLIT">
+              <first_editor relative-caret-position="256">
+                <caret line="16" column="0" lean-forward="false" selection-start-line="16" selection-start-column="0" selection-end-line="16" selection-end-column="0" />
+                <folding />
+              </first_editor>
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="Running-your-own-Tactic-server.md" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/old_unused/Running-your-own-Tactic-server.md">
+          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+            <state split_layout="SPLIT">
+              <first_editor relative-caret-position="48">
+                <caret line="3" column="13" lean-forward="false" selection-start-line="3" selection-start-column="13" selection-end-line="3" selection-end-column="13" />
+                <folding />
+              </first_editor>
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="Getting-Started.md" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/old_unused/Getting-Started.md">
+          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+            <state split_layout="SPLIT">
+              <first_editor relative-caret-position="384">
+                <caret line="24" column="0" lean-forward="false" selection-start-line="24" selection-start-column="0" selection-end-line="24" selection-end-column="0" />
+                <folding />
+              </first_editor>
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="Uploading-Data.md" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/old_unused/Uploading-Data.md">
+          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+            <state split_layout="SPLIT">
+              <first_editor relative-caret-position="368">
+                <caret line="23" column="13" lean-forward="false" selection-start-line="23" selection-start-column="13" selection-end-line="23" selection-end-column="13" />
+                <folding />
+              </first_editor>
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="Matplotlib-Tiles.md" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/old_unused/Matplotlib-Tiles.md">
+          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+            <state split_layout="SPLIT">
+              <first_editor relative-caret-position="384">
+                <caret line="24" column="48" lean-forward="false" selection-start-line="24" selection-start-column="48" selection-end-line="24" selection-end-column="48" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -74,11 +213,11 @@
         </entry>
       </file>
       <file leaf-file-name="_Sidebar.md" pinned="false" current-in-tab="true">
-        <entry file="file://$PROJECT_DIR$/_Sidebar.md">
+        <entry file="file://$PROJECT_DIR$/old_unused/_Sidebar.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="69">
-                <caret line="13" column="28" lean-forward="true" selection-start-line="13" selection-start-column="28" selection-end-line="13" selection-end-column="28" />
+              <first_editor relative-caret-position="224">
+                <caret line="14" column="30" lean-forward="false" selection-start-line="14" selection-start-column="30" selection-end-line="14" selection-end-column="30" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -93,6 +232,8 @@
       <find>get_user_lise</find>
       <find>Data access</find>
       <find>filtering_a</find>
+      <find>project</find>
+      <find>matplotlib</find>
     </findStrings>
     <replaceStrings>
       <replace>\n</replace>
@@ -105,21 +246,25 @@
     <option name="CHANGED_PATHS">
       <list>
         <option value="$PROJECT_DIR$/Module-Viewer.md" />
-        <option value="$PROJECT_DIR$/Home.md" />
-        <option value="$PROJECT_DIR$/Running-your-own-Tactic-server.md" />
         <option value="$PROJECT_DIR$/Module-Viewer-Keyboard-Shortcuts.md" />
-        <option value="$PROJECT_DIR$/Matplotlib-Tiles.md" />
         <option value="$PROJECT_DIR$/open-source-resources.md" />
         <option value="$PROJECT_DIR$/Making-Tiles.md" />
-        <option value="$PROJECT_DIR$/Getting-Started.md" />
-        <option value="$PROJECT_DIR$/Tile-Commands.md" />
         <option value="$PROJECT_DIR$/D3-Tiles.md" />
-        <option value="$PROJECT_DIR$/Tile-Structure.md" />
-        <option value="$PROJECT_DIR$/Main-interface.md" />
         <option value="$PROJECT_DIR$/Tile-Creator.md" />
         <option value="$PROJECT_DIR$/Tile-Version-History.md" />
         <option value="$PROJECT_DIR$/Tile-Version-History-And-Compare.md" />
+        <option value="$PROJECT_DIR$/Which-tiles-are-available-when.md" />
+        <option value="$PROJECT_DIR$/Tile-Structure.md" />
+        <option value="$PROJECT_DIR$/Matplotlib-Tiles.md" />
+        <option value="$PROJECT_DIR$/Tile-Commands.md" />
+        <option value="$PROJECT_DIR$/Running-your-own-Tactic-server.md" />
+        <option value="$PROJECT_DIR$/Uploading-Data.md" />
+        <option value="$PROJECT_DIR$/Getting-Started.md" />
+        <option value="$PROJECT_DIR$/Tile-And-Notebook.md" />
         <option value="$PROJECT_DIR$/_Sidebar.md" />
+        <option value="$PROJECT_DIR$/Main-interface.md" />
+        <option value="$PROJECT_DIR$/Log-And-Notebook.md" />
+        <option value="$PROJECT_DIR$/Home.md" />
       </list>
     </option>
   </component>
@@ -130,8 +275,8 @@
     <sorting>DEFINITION_ORDER</sorting>
   </component>
   <component name="ProjectFrameBounds">
-    <option name="x" value="283" />
-    <option name="y" value="69" />
+    <option name="x" value="388" />
+    <option name="y" value="203" />
     <option name="width" value="2172" />
     <option name="height" value="1179" />
   </component>
@@ -170,7 +315,6 @@
     </navigator>
     <panes>
       <pane id="Scratches" />
-      <pane id="Scope" />
       <pane id="ProjectPane">
         <subPane>
           <expand>
@@ -181,17 +325,13 @@
             <path>
               <item name="tactic.wiki" type="b2602c69:ProjectViewProjectNode" />
               <item name="tactic.wiki" type="462c0819:PsiDirectoryNode" />
-              <item name="images" type="462c0819:PsiDirectoryNode" />
-            </path>
-            <path>
-              <item name="tactic.wiki" type="b2602c69:ProjectViewProjectNode" />
-              <item name="tactic.wiki" type="462c0819:PsiDirectoryNode" />
-              <item name="imgs" type="462c0819:PsiDirectoryNode" />
+              <item name="old_unused" type="462c0819:PsiDirectoryNode" />
             </path>
           </expand>
           <select />
         </subPane>
       </pane>
+      <pane id="Scope" />
     </panes>
   </component>
   <component name="PropertiesComponent">
@@ -202,12 +342,13 @@
     <property name="js.eslint.eslintPackage" value="" />
   </component>
   <component name="RecentsManager">
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/imgs" />
-      <recent name="$PROJECT_DIR$/images" />
-    </key>
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/old_unused" />
+      <recent name="$PROJECT_DIR$/imgs" />
+      <recent name="$PROJECT_DIR$/images" />
     </key>
   </component>
   <component name="RunDashboard">
@@ -319,7 +460,7 @@
       <envs />
       <method />
     </configuration>
-    <configuration default="true" type="tests" factoryName="Doctests">
+    <configuration default="true" type="tests" factoryName="Attests">
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
       <envs />
@@ -339,57 +480,7 @@
       <option name="USE_PATTERN" value="false" />
       <method />
     </configuration>
-    <configuration default="true" type="tests" factoryName="Nosetests">
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <module name="tactic.wiki" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
-      <option name="_new_regexPattern" value="&quot;&quot;" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;.&quot;" />
-      <option name="_new_targetType" value="&quot;PATH&quot;" />
-      <method />
-    </configuration>
-    <configuration default="true" type="tests" factoryName="Unittests">
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <module name="tactic.wiki" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;.&quot;" />
-      <option name="_new_targetType" value="&quot;PATH&quot;" />
-      <method />
-    </configuration>
-    <configuration default="true" type="tests" factoryName="py.test">
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <module name="tactic.wiki" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
-      <option name="_new_keywords" value="&quot;&quot;" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;.&quot;" />
-      <option name="_new_targetType" value="&quot;PATH&quot;" />
-      <method />
-    </configuration>
-    <configuration default="true" type="tests" factoryName="Attests">
+    <configuration default="true" type="tests" factoryName="Doctests">
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
       <envs />
@@ -417,6 +508,53 @@
       <arguments />
       <envs />
     </configuration>
+    <configuration default="true" type="tests" factoryName="Nosetests">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="tactic.wiki" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="_new_regexPattern" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;.&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Unittests">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="tactic.wiki" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;.&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="py.test">
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="tactic.wiki" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" enabled="false" sample_coverage="true" runner="coverage.py" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;.&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+    </configuration>
   </component>
   <component name="ShelveChangesManager" show_recycled="false">
     <option name="remove_strategy" value="false" />
@@ -431,146 +569,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1471545303161</updated>
-    </task>
-    <task id="LOCAL-00003" summary="Starting on updates for classes and functions">
-      <created>1471972783484</created>
-      <option name="number" value="00003" />
-      <option name="presentableId" value="LOCAL-00003" />
-      <option name="project" value="LOCAL" />
-      <updated>1471972783484</updated>
-    </task>
-    <task id="LOCAL-00004" summary="Moving images to the wiki project">
-      <created>1472234262788</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
-      <option name="project" value="LOCAL" />
-      <updated>1472234262788</updated>
-    </task>
-    <task id="LOCAL-00005" summary="Moving images to the wiki project&#10;Updating images">
-      <created>1472248225213</created>
-      <option name="number" value="00005" />
-      <option name="presentableId" value="LOCAL-00005" />
-      <option name="project" value="LOCAL" />
-      <updated>1472248225213</updated>
-    </task>
-    <task id="LOCAL-00006" summary="Moving images to the wiki project&#10;Updating images">
-      <created>1472248393937</created>
-      <option name="number" value="00006" />
-      <option name="presentableId" value="LOCAL-00006" />
-      <option name="project" value="LOCAL" />
-      <updated>1472248393937</updated>
-    </task>
-    <task id="LOCAL-00007" summary="Added a little documentation for the tile creator.">
-      <created>1481655605501</created>
-      <option name="number" value="00007" />
-      <option name="presentableId" value="LOCAL-00007" />
-      <option name="project" value="LOCAL" />
-      <updated>1481655605501</updated>
-    </task>
-    <task id="LOCAL-00008" summary="Fixed problem in tile-commands">
-      <created>1482202327174</created>
-      <option name="number" value="00008" />
-      <option name="presentableId" value="LOCAL-00008" />
-      <option name="project" value="LOCAL" />
-      <updated>1482202327174</updated>
-    </task>
-    <task id="LOCAL-00009" summary="added keyboard shortcut for auto complete">
-      <created>1482206496191</created>
-      <option name="number" value="00009" />
-      <option name="presentableId" value="LOCAL-00009" />
-      <option name="project" value="LOCAL" />
-      <updated>1482206496191</updated>
-    </task>
-    <task id="LOCAL-00010" summary="added keyboard shortcut for auto complete">
-      <created>1482525734455</created>
-      <option name="number" value="00010" />
-      <option name="presentableId" value="LOCAL-00010" />
-      <option name="project" value="LOCAL" />
-      <updated>1482525734455</updated>
-    </task>
-    <task id="LOCAL-00011" summary="added keyboard shortcut for auto complete">
-      <created>1482525783758</created>
-      <option name="number" value="00011" />
-      <option name="presentableId" value="LOCAL-00011" />
-      <option name="project" value="LOCAL" />
-      <updated>1482525783758</updated>
-    </task>
-    <task id="LOCAL-00012" summary="added keyboard shortcut for auto complete">
-      <created>1482526540468</created>
-      <option name="number" value="00012" />
-      <option name="presentableId" value="LOCAL-00012" />
-      <option name="project" value="LOCAL" />
-      <updated>1482526540468</updated>
-    </task>
-    <task id="LOCAL-00013" summary="added keyboard shortcut for auto complete">
-      <created>1482526794596</created>
-      <option name="number" value="00013" />
-      <option name="presentableId" value="LOCAL-00013" />
-      <option name="project" value="LOCAL" />
-      <updated>1482526794596</updated>
-    </task>
-    <task id="LOCAL-00014" summary="finishing up tile creator documentation">
-      <created>1482526913433</created>
-      <option name="number" value="00014" />
-      <option name="presentableId" value="LOCAL-00014" />
-      <option name="project" value="LOCAL" />
-      <updated>1482526913433</updated>
-    </task>
-    <task id="LOCAL-00015" summary="finishing up tile creator documentation">
-      <created>1482536386028</created>
-      <option name="number" value="00015" />
-      <option name="presentableId" value="LOCAL-00015" />
-      <option name="project" value="LOCAL" />
-      <updated>1482536386028</updated>
-    </task>
-    <task id="LOCAL-00016" summary="finishing up tile creator documentation">
-      <created>1482536937406</created>
-      <option name="number" value="00016" />
-      <option name="presentableId" value="LOCAL-00016" />
-      <option name="project" value="LOCAL" />
-      <updated>1482536937406</updated>
-    </task>
-    <task id="LOCAL-00017" summary="finishing up tile creator documentation">
-      <created>1482537039228</created>
-      <option name="number" value="00017" />
-      <option name="presentableId" value="LOCAL-00017" />
-      <option name="project" value="LOCAL" />
-      <updated>1482537039228</updated>
-    </task>
-    <task id="LOCAL-00018" summary="finishing up tile creator documentation">
-      <created>1482537187857</created>
-      <option name="number" value="00018" />
-      <option name="presentableId" value="LOCAL-00018" />
-      <option name="project" value="LOCAL" />
-      <updated>1482537187857</updated>
-    </task>
-    <task id="LOCAL-00019" summary="finishing up tile creator documentation">
-      <created>1482537250395</created>
-      <option name="number" value="00019" />
-      <option name="presentableId" value="LOCAL-00019" />
-      <option name="project" value="LOCAL" />
-      <updated>1482537250395</updated>
-    </task>
-    <task id="LOCAL-00020" summary="finishing up tile creator documentation">
-      <created>1482537287123</created>
-      <option name="number" value="00020" />
-      <option name="presentableId" value="LOCAL-00020" />
-      <option name="project" value="LOCAL" />
-      <updated>1482537287123</updated>
-    </task>
-    <task id="LOCAL-00021" summary="improved documentation for build_html_table_from_data_list">
-      <created>1482624547364</created>
-      <option name="number" value="00021" />
-      <option name="presentableId" value="LOCAL-00021" />
-      <option name="project" value="LOCAL" />
-      <updated>1482624547364</updated>
-    </task>
-    <task id="LOCAL-00022" summary="improved documentation for build_html_table_from_data_list">
-      <created>1482624703237</created>
-      <option name="number" value="00022" />
-      <option name="presentableId" value="LOCAL-00022" />
-      <option name="project" value="LOCAL" />
-      <updated>1482624703237</updated>
     </task>
     <task id="LOCAL-00023" summary="improved documentation for build_html_table_from_data_list">
       <created>1482624894437</created>
@@ -775,7 +773,147 @@
       <option name="project" value="LOCAL" />
       <updated>1512319785954</updated>
     </task>
-    <option name="localTasksCounter" value="52" />
+    <task id="LOCAL-00052" summary="fixes">
+      <created>1512324880221</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1512324880221</updated>
+    </task>
+    <task id="LOCAL-00053" summary="fixes">
+      <created>1512324938762</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1512324938762</updated>
+    </task>
+    <task id="LOCAL-00054" summary="fixes">
+      <created>1512325006911</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1512325006911</updated>
+    </task>
+    <task id="LOCAL-00055" summary="fixes">
+      <created>1512325800360</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1512325800360</updated>
+    </task>
+    <task id="LOCAL-00056" summary="fixes">
+      <created>1512341269285</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1512341269286</updated>
+    </task>
+    <task id="LOCAL-00057" summary="fixes">
+      <created>1512341314480</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1512341314480</updated>
+    </task>
+    <task id="LOCAL-00058" summary="fixes">
+      <created>1512341567880</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1512341567880</updated>
+    </task>
+    <task id="LOCAL-00059" summary="fixes">
+      <created>1512341618607</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1512341618607</updated>
+    </task>
+    <task id="LOCAL-00060" summary="fixes">
+      <created>1512341913604</created>
+      <option name="number" value="00060" />
+      <option name="presentableId" value="LOCAL-00060" />
+      <option name="project" value="LOCAL" />
+      <updated>1512341913604</updated>
+    </task>
+    <task id="LOCAL-00061" summary="fixes">
+      <created>1512342216007</created>
+      <option name="number" value="00061" />
+      <option name="presentableId" value="LOCAL-00061" />
+      <option name="project" value="LOCAL" />
+      <updated>1512342216007</updated>
+    </task>
+    <task id="LOCAL-00062" summary="fixes">
+      <created>1512342282681</created>
+      <option name="number" value="00062" />
+      <option name="presentableId" value="LOCAL-00062" />
+      <option name="project" value="LOCAL" />
+      <updated>1512342282681</updated>
+    </task>
+    <task id="LOCAL-00063" summary="fixes">
+      <created>1512689009899</created>
+      <option name="number" value="00063" />
+      <option name="presentableId" value="LOCAL-00063" />
+      <option name="project" value="LOCAL" />
+      <updated>1512689009899</updated>
+    </task>
+    <task id="LOCAL-00064" summary="fixes">
+      <created>1513639512652</created>
+      <option name="number" value="00064" />
+      <option name="presentableId" value="LOCAL-00064" />
+      <option name="project" value="LOCAL" />
+      <updated>1513639512652</updated>
+    </task>
+    <task id="LOCAL-00065" summary="fixes">
+      <created>1513639814782</created>
+      <option name="number" value="00065" />
+      <option name="presentableId" value="LOCAL-00065" />
+      <option name="project" value="LOCAL" />
+      <updated>1513639814782</updated>
+    </task>
+    <task id="LOCAL-00066" summary="fixes">
+      <created>1517451205161</created>
+      <option name="number" value="00066" />
+      <option name="presentableId" value="LOCAL-00066" />
+      <option name="project" value="LOCAL" />
+      <updated>1517451205161</updated>
+    </task>
+    <task id="LOCAL-00067" summary="fixes">
+      <created>1517451305600</created>
+      <option name="number" value="00067" />
+      <option name="presentableId" value="LOCAL-00067" />
+      <option name="project" value="LOCAL" />
+      <updated>1517451305600</updated>
+    </task>
+    <task id="LOCAL-00068" summary="fixes">
+      <created>1519595588299</created>
+      <option name="number" value="00068" />
+      <option name="presentableId" value="LOCAL-00068" />
+      <option name="project" value="LOCAL" />
+      <updated>1519595588300</updated>
+    </task>
+    <task id="LOCAL-00069" summary="fixes">
+      <created>1519598838596</created>
+      <option name="number" value="00069" />
+      <option name="presentableId" value="LOCAL-00069" />
+      <option name="project" value="LOCAL" />
+      <updated>1519598838596</updated>
+    </task>
+    <task id="LOCAL-00070" summary="fixes">
+      <created>1519598918833</created>
+      <option name="number" value="00070" />
+      <option name="presentableId" value="LOCAL-00070" />
+      <option name="project" value="LOCAL" />
+      <updated>1519598918833</updated>
+    </task>
+    <task id="LOCAL-00071" summary="fixes">
+      <created>1519600491719</created>
+      <option name="number" value="00071" />
+      <option name="presentableId" value="LOCAL-00071" />
+      <option name="project" value="LOCAL" />
+      <updated>1519600491719</updated>
+    </task>
+    <option name="localTasksCounter" value="72" />
     <servers />
   </component>
   <component name="TodoView">
@@ -788,12 +926,12 @@
     </todo-panel>
   </component>
   <component name="ToolWindowManager">
-    <frame x="283" y="69" width="2172" height="1179" extended-state="0" />
+    <frame x="388" y="203" width="2172" height="1179" extended-state="0" />
     <layout>
       <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.3430851" sideWeight="0.4973939" order="6" side_tool="false" content_ui="tabs" />
-      <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.32949087" sideWeight="0.5021299" order="7" side_tool="true" content_ui="tabs" />
+      <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.39391145" sideWeight="0.5089202" order="7" side_tool="true" content_ui="tabs" />
       <window_info id="Run" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
-      <window_info id="Version Control" active="true" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.39391145" sideWeight="0.4914803" order="7" side_tool="false" content_ui="tabs" />
+      <window_info id="Version Control" active="true" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.39391145" sideWeight="0.4910798" order="7" side_tool="false" content_ui="tabs" />
       <window_info id="Python Console" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="false" content_ui="tabs" />
       <window_info id="Mongo Explorer" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
       <window_info id="Terminal" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.41051662" sideWeight="0.4978701" order="7" side_tool="false" content_ui="tabs" />
@@ -816,6 +954,32 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="1" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="RECENTLY_FILTERED_USER_GROUPS">
+                <collection />
+              </option>
+              <option name="RECENTLY_FILTERED_BRANCH_GROUPS">
+                <collection />
+              </option>
+              <option name="COLUMN_ORDER">
+                <list>
+                  <option value="0" />
+                  <option value="1" />
+                  <option value="2" />
+                  <option value="3" />
+                </list>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="Vcs.Log.UiProperties">
     <option name="RECENTLY_FILTERED_USER_GROUPS">
@@ -854,32 +1018,28 @@
     <watches-manager />
   </component>
   <component name="editorHistoryManager">
-    <entry file="file://$PROJECT_DIR$/Home.md" />
-    <entry file="file://$PROJECT_DIR$/_Sidebar.md" />
-    <entry file="file://$PROJECT_DIR$/Module-Viewer.md" />
-    <entry file="file://$PROJECT_DIR$/Module-Viewer-Keyboard-Shortcuts.md" />
-    <entry file="file://$PROJECT_DIR$/Tile-Structure.md" />
-    <entry file="file://$PROJECT_DIR$/Main-interface.md" />
-    <entry file="file://$PROJECT_DIR$/Getting-Started.md" />
-    <entry file="file://$PROJECT_DIR$/Tile-Commands.md" />
-    <entry file="file://$PROJECT_DIR$/Home.md" />
-    <entry file="file://$PROJECT_DIR$/_Sidebar.md" />
-    <entry file="file://$PROJECT_DIR$/Module-Viewer.md" />
-    <entry file="file://$PROJECT_DIR$/Module-Viewer-Keyboard-Shortcuts.md" />
-    <entry file="file://$PROJECT_DIR$/Tile-Structure.md" />
-    <entry file="file://$PROJECT_DIR$/Main-interface.md" />
-    <entry file="file://$PROJECT_DIR$/Getting-Started.md" />
-    <entry file="file://$PROJECT_DIR$/Tile-Commands.md" />
-    <entry file="file://$PROJECT_DIR$/Tile-Commands.md" />
-    <entry file="file://$PROJECT_DIR$/Tile-Commands.md" />
-    <entry file="file://$PROJECT_DIR$/Tile-Commands.md" />
+    <entry file="file://$PROJECT_DIR$/old_unused/Tile-Structure.md" />
+    <entry file="file://$PROJECT_DIR$/old_unused/Main-interface.md" />
+    <entry file="file://$PROJECT_DIR$/old_unused/Getting-Started.md" />
+    <entry file="file://$PROJECT_DIR$/old_unused/Tile-Commands.md" />
+    <entry file="file://$PROJECT_DIR$/../tactic/Docs/index.md" />
+    <entry file="file://$PROJECT_DIR$/old_unused/_Sidebar.md" />
+    <entry file="file://$PROJECT_DIR$/old_unused/Module-Viewer.md" />
+    <entry file="file://$PROJECT_DIR$/old_unused/Module-Viewer-Keyboard-Shortcuts.md" />
+    <entry file="file://$PROJECT_DIR$/old_unused/Tile-Structure.md" />
+    <entry file="file://$PROJECT_DIR$/old_unused/Main-interface.md" />
+    <entry file="file://$PROJECT_DIR$/old_unused/Getting-Started.md" />
+    <entry file="file://$PROJECT_DIR$/old_unused/Tile-Commands.md" />
+    <entry file="file://$PROJECT_DIR$/old_unused/Tile-Commands.md" />
+    <entry file="file://$PROJECT_DIR$/old_unused/Tile-Commands.md" />
+    <entry file="file://$PROJECT_DIR$/old_unused/Tile-Commands.md" />
     <entry file="file:///usr/lib/python2.7/dist-packages/reportlab/platypus/tableofcontents.py" />
-    <entry file="file://$PROJECT_DIR$/imgs/creator-right.png">
+    <entry file="file://$PROJECT_DIR$/old_unused/imgs/creator-right.png">
       <provider selected="true" editor-type-id="images">
         <state />
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Working-With-Code-Resources.md">
+    <entry file="file://$PROJECT_DIR$/old_unused/Working-With-Code-Resources.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="368">
@@ -894,47 +1054,12 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Module-Viewer.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="192">
-            <caret line="12" column="7" lean-forward="false" selection-start-line="12" selection-start-column="7" selection-end-line="12" selection-end-column="7" />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-      <provider editor-type-id="text-editor">
-        <state relative-caret-position="0">
-          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/imgs/history-viewer.png">
+    <entry file="file://$PROJECT_DIR$/old_unused/imgs/history-viewer.png">
       <provider selected="true" editor-type-id="images">
         <state />
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Running-your-own-Tactic-server.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="1152">
-            <caret line="72" column="51" lean-forward="false" selection-start-line="72" selection-start-column="51" selection-end-line="72" selection-end-column="51" />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/Matplotlib-Tiles.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="96">
-            <caret line="6" column="24" lean-forward="false" selection-start-line="6" selection-start-column="24" selection-end-line="6" selection-end-column="24" />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/Module-Viewer-Keyboard-Shortcuts.md">
+    <entry file="file://$PROJECT_DIR$/old_unused/Module-Viewer-Keyboard-Shortcuts.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="560">
@@ -949,37 +1074,7 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Making-Tiles.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="256">
-            <caret line="16" column="0" lean-forward="true" selection-start-line="16" selection-start-column="0" selection-end-line="16" selection-end-column="0" />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-      <provider editor-type-id="text-editor">
-        <state relative-caret-position="0">
-          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/Which-tiles-are-available-when.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="0">
-            <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-      <provider editor-type-id="text-editor">
-        <state relative-caret-position="0">
-          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/open-source-resources.md">
+    <entry file="file://$PROJECT_DIR$/old_unused/open-source-resources.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="288">
@@ -989,94 +1084,44 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Home.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="528">
-            <caret line="33" column="34" lean-forward="false" selection-start-line="33" selection-start-column="34" selection-end-line="33" selection-end-column="34" />
-            <folding />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-      <provider editor-type-id="text-editor">
-        <state relative-caret-position="0">
-          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
-          <folding />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/imgs/20160929-092624.png">
+    <entry file="file://$PROJECT_DIR$/old_unused/imgs/20160929-092624.png">
       <provider selected="true" editor-type-id="images">
         <state />
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/images/blank_user_manage.png">
+    <entry file="file://$PROJECT_DIR$/old_unused/images/blank_user_manage.png">
       <provider selected="true" editor-type-id="images">
         <state />
       </provider>
     </entry>
     <entry file="file://$PROJECT_DIR$/images/demo_user_library.png" />
     <entry file="file://$PROJECT_DIR$/images/demo_user_lib.png" />
-    <entry file="file://$PROJECT_DIR$/imgs/20160826-174600.png">
+    <entry file="file://$PROJECT_DIR$/old_unused/imgs/20160826-174600.png">
       <provider selected="true" editor-type-id="images">
         <state />
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/imgs/20160826-174834.png">
+    <entry file="file://$PROJECT_DIR$/old_unused/imgs/20160826-174834.png">
       <provider selected="true" editor-type-id="images">
         <state />
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/images/repo_start.png">
+    <entry file="file://$PROJECT_DIR$/old_unused/images/repo_start.png">
       <provider selected="true" editor-type-id="images">
         <state />
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Getting-Started.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="432">
-            <caret line="27" column="88" lean-forward="false" selection-start-line="27" selection-start-column="88" selection-end-line="27" selection-end-column="88" />
-            <folding />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-      <provider editor-type-id="text-editor">
-        <state relative-caret-position="0">
-          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/D3-Tiles.md">
+    <entry file="file://$PROJECT_DIR$/old_unused/D3-Tiles.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="112">
             <caret line="7" column="25" lean-forward="false" selection-start-line="7" selection-start-column="25" selection-end-line="7" selection-end-column="25" />
-            <folding />
           </first_editor>
           <second_editor />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Tile-Structure.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="1424">
-            <caret line="89" column="106" lean-forward="false" selection-start-line="89" selection-start-column="106" selection-end-line="89" selection-end-column="106" />
-            <folding />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-      <provider editor-type-id="text-editor">
-        <state relative-caret-position="0">
-          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/images/repository_start.png">
+    <entry file="file://$PROJECT_DIR$/old_unused/images/repository_start.png">
       <provider selected="true" editor-type-id="images">
         <state />
       </provider>
@@ -1086,27 +1131,26 @@
         <state />
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/images/load_coll.png">
+    <entry file="file://$PROJECT_DIR$/old_unused/images/load_coll.png">
       <provider selected="true" editor-type-id="images">
         <state />
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/imgs/20160826-174452.png">
+    <entry file="file://$PROJECT_DIR$/old_unused/imgs/20160826-174452.png">
       <provider selected="true" editor-type-id="images">
         <state />
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/imgs/top-render-content.png">
+    <entry file="file://$PROJECT_DIR$/old_unused/imgs/top-render-content.png">
       <provider selected="true" editor-type-id="images">
         <state />
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Main-interface.md">
+    <entry file="file://$PROJECT_DIR$/old_unused/Which-tiles-are-available-when.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="41">
-            <caret line="20" column="73" lean-forward="true" selection-start-line="20" selection-start-column="73" selection-end-line="20" selection-end-column="73" />
-            <folding />
+          <first_editor relative-caret-position="544">
+            <caret line="34" column="63" lean-forward="false" selection-start-line="34" selection-start-column="63" selection-end-line="34" selection-end-column="63" />
           </first_editor>
           <second_editor />
         </state>
@@ -1117,56 +1161,191 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Tile-Creator.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="462">
-            <caret line="144" column="0" lean-forward="true" selection-start-line="144" selection-start-column="0" selection-end-line="144" selection-end-column="0" />
-            <folding>
-              <marker date="1512324231852" expanded="true" signature="5734:5737" ph="{...}" />
-            </folding>
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-      <provider editor-type-id="text-editor">
-        <state relative-caret-position="0">
-          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
-        </state>
+    <entry file="file://$PROJECT_DIR$/old_unused/imgs/953e6bd6.png">
+      <provider selected="true" editor-type-id="images">
+        <state />
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Tile-Commands.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="574">
-            <caret line="278" column="18" lean-forward="false" selection-start-line="278" selection-start-column="18" selection-end-line="278" selection-end-column="18" />
-            <folding />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-      <provider editor-type-id="text-editor">
-        <state relative-caret-position="0">
-          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/Tile-Version-History-And-Compare.md">
+    <entry file="file://$PROJECT_DIR$/old_unused/Tile-Version-History-And-Compare.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="416">
-            <caret line="26" column="11" lean-forward="false" selection-start-line="26" selection-start-column="11" selection-end-line="26" selection-end-column="11" />
+            <caret line="26" column="2" lean-forward="false" selection-start-line="26" selection-start-column="0" selection-end-line="26" selection-end-column="2" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/old_unused/Tile-Creator.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="2304">
+            <caret line="144" column="0" lean-forward="false" selection-start-line="144" selection-start-column="0" selection-end-line="144" selection-end-column="0" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+      <provider editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/old_unused/Tile-Structure.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="1552">
+            <caret line="97" column="122" lean-forward="false" selection-start-line="97" selection-start-column="122" selection-end-line="97" selection-end-column="122" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+      <provider editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/old_unused/Tile-Commands.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="4032">
+            <caret line="252" column="9" lean-forward="true" selection-start-line="252" selection-start-column="9" selection-end-line="252" selection-end-column="9" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+      <provider editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/old_unused/Running-your-own-Tactic-server.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="48">
+            <caret line="3" column="13" lean-forward="false" selection-start-line="3" selection-start-column="13" selection-end-line="3" selection-end-column="13" />
             <folding />
           </first_editor>
           <second_editor />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/_Sidebar.md">
+    <entry file="file://$PROJECT_DIR$/old_unused/Getting-Started.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="69">
-            <caret line="13" column="28" lean-forward="true" selection-start-line="13" selection-start-column="28" selection-end-line="13" selection-end-column="28" />
+          <first_editor relative-caret-position="384">
+            <caret line="24" column="0" lean-forward="false" selection-start-line="24" selection-start-column="0" selection-end-line="24" selection-end-column="0" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+      <provider editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/old_unused/Uploading-Data.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="368">
+            <caret line="23" column="13" lean-forward="false" selection-start-line="23" selection-start-column="13" selection-end-line="23" selection-end-column="13" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/old_unused/Matplotlib-Tiles.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="384">
+            <caret line="24" column="48" lean-forward="false" selection-start-line="24" selection-start-column="48" selection-end-line="24" selection-end-column="48" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/old_unused/Making-Tiles.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="256">
+            <caret line="16" column="0" lean-forward="false" selection-start-line="16" selection-start-column="0" selection-end-line="16" selection-end-column="0" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+      <provider editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/old_unused/Module-Viewer.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="0">
+            <caret line="0" column="57" lean-forward="false" selection-start-line="0" selection-start-column="57" selection-end-line="0" selection-end-column="57" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+      <provider editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/../tactic/Docs/index.md" />
+    <entry file="file://$PROJECT_DIR$/old_unused/Main-interface.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="496">
+            <caret line="31" column="0" lean-forward="false" selection-start-line="31" selection-start-column="0" selection-end-line="31" selection-end-column="0" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+      <provider editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/old_unused/Log-And-Notebook.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="81">
+            <caret line="20" column="14" lean-forward="false" selection-start-line="20" selection-start-column="14" selection-end-line="20" selection-end-column="14" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/Home.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="64">
+            <caret line="4" column="42" lean-forward="false" selection-start-line="4" selection-start-column="42" selection-end-line="4" selection-end-column="42" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/old_unused/_Sidebar.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="224">
+            <caret line="14" column="30" lean-forward="false" selection-start-line="14" selection-start-column="30" selection-end-line="14" selection-end-column="30" />
             <folding />
           </first_editor>
           <second_editor />
